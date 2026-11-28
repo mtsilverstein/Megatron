@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 12,
   "data_through": "2026-wk11",
-  "generated_at": "2026-11-27T15:16:39+00:00",
-  "batch_id": "2026-11-27T15:16:39+00:00|2026-wk11|w12",
+  "generated_at": "2026-11-28T14:20:43+00:00",
+  "batch_id": "2026-11-28T14:20:43+00:00|2026-wk11|w12",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -12,7 +12,7 @@
     "scoring": "PPR"
   },
   "crosswalk": {
-    "matched_gsis": 130,
+    "matched_gsis": 131,
     "matched_crosswalk": 529,
     "matched_name": 8,
     "unmatched": 1
@@ -676,6 +676,18 @@
       "ecr": null,
       "identity_only": false,
       "reason": null,
+      "match": "gsis"
+    },
+    {
+      "player_id": "00-0033662",
+      "sleeper_id": "4574",
+      "name": "Cooper Rush",
+      "team": "TB",
+      "position": "QB",
+      "bye": 10,
+      "ecr": null,
+      "identity_only": true,
+      "reason": "team_disagrees",
       "match": "gsis"
     },
     {
@@ -1822,9 +1834,9 @@
       "player_id": "00-0036261",
       "sleeper_id": "6803",
       "name": "Brandon Aiyuk",
-      "team": "SF",
+      "team": "WAS",
       "position": null,
-      "bye": 8,
+      "bye": 7,
       "ecr": 317,
       "identity_only": true,
       "reason": "no_projection",
@@ -3961,18 +3973,6 @@
       "team": "LV",
       "position": "RB",
       "bye": 13,
-      "ecr": null,
-      "identity_only": false,
-      "reason": null,
-      "match": "crosswalk"
-    },
-    {
-      "player_id": "00-0038465",
-      "sleeper_id": "11210",
-      "name": "Malik Heath",
-      "team": "WAS",
-      "position": "WR",
-      "bye": 7,
       "ecr": null,
       "identity_only": false,
       "reason": null,
@@ -6917,6 +6917,18 @@
       "identity_only": true,
       "reason": "no_projection",
       "match": null
+    },
+    {
+      "player_id": "00-0040311",
+      "sleeper_id": "12860",
+      "name": "Theo Wease Jr.",
+      "team": "LAC",
+      "position": "WR",
+      "bye": 7,
+      "ecr": 495,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
     },
     {
       "player_id": "00-0040323",
