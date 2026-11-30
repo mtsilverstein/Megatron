@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 12,
   "data_through": "2026-wk11",
-  "generated_at": "2026-11-29T23:13:03+00:00",
-  "batch_id": "2026-11-29T23:13:03+00:00|2026-wk11|w12",
+  "generated_at": "2026-11-30T17:07:05+00:00",
+  "batch_id": "2026-11-30T17:07:05+00:00|2026-wk11|w12",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -13,7 +13,7 @@
   },
   "crosswalk": {
     "matched_gsis": 131,
-    "matched_crosswalk": 529,
+    "matched_crosswalk": 525,
     "matched_name": 8,
     "unmatched": 1
   },
@@ -1651,18 +1651,6 @@
       "match": "gsis"
     },
     {
-      "player_id": "00-0035891",
-      "sleeper_id": "7039",
-      "name": "Cody White",
-      "team": "LV",
-      "position": "WR",
-      "bye": 13,
-      "ecr": null,
-      "identity_only": true,
-      "reason": "team_disagrees",
-      "match": "crosswalk"
-    },
-    {
       "player_id": "00-0035993",
       "sleeper_id": "7083",
       "name": "Tyler Huntley",
@@ -1756,18 +1744,6 @@
       "ecr": 455,
       "identity_only": false,
       "reason": null,
-      "match": "crosswalk"
-    },
-    {
-      "player_id": "00-0036212",
-      "sleeper_id": "6768",
-      "name": "Tua Tagovailoa",
-      "team": "ATL",
-      "position": "QB",
-      "bye": 11,
-      "ecr": 269,
-      "identity_only": true,
-      "reason": "team_disagrees",
       "match": "crosswalk"
     },
     {
@@ -4015,18 +3991,6 @@
       "match": "crosswalk"
     },
     {
-      "player_id": "00-0038492",
-      "sleeper_id": "11311",
-      "name": "Jason Brownlee",
-      "team": "TEN",
-      "position": "WR",
-      "bye": 9,
-      "ecr": null,
-      "identity_only": true,
-      "reason": "team_disagrees",
-      "match": "crosswalk"
-    },
-    {
       "player_id": "00-0038496",
       "sleeper_id": "11306",
       "name": "Xavier Gipson",
@@ -4528,18 +4492,6 @@
       "ecr": null,
       "identity_only": false,
       "reason": null,
-      "match": "crosswalk"
-    },
-    {
-      "player_id": "00-0038794",
-      "sleeper_id": "11439",
-      "name": "Jaleel McLaughlin",
-      "team": "CLE",
-      "position": "RB",
-      "bye": 11,
-      "ecr": 322,
-      "identity_only": true,
-      "reason": "team_disagrees",
       "match": "crosswalk"
     },
     {
