@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "week": 12,
-  "data_through": "2026-wk11",
-  "generated_at": "2026-11-30T17:07:05+00:00",
-  "batch_id": "2026-11-30T17:07:05+00:00|2026-wk11|w12",
+  "week": 13,
+  "data_through": "2026-wk12",
+  "generated_at": "2026-12-02T14:30:46+00:00",
+  "batch_id": "2026-12-02T14:30:46+00:00|2026-wk12|w13",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -13,7 +13,7 @@
   },
   "crosswalk": {
     "matched_gsis": 131,
-    "matched_crosswalk": 525,
+    "matched_crosswalk": 533,
     "matched_name": 8,
     "unmatched": 1
   },
@@ -676,18 +676,6 @@
       "ecr": null,
       "identity_only": false,
       "reason": null,
-      "match": "gsis"
-    },
-    {
-      "player_id": "00-0033662",
-      "sleeper_id": "4574",
-      "name": "Cooper Rush",
-      "team": "TB",
-      "position": "QB",
-      "bye": 10,
-      "ecr": null,
-      "identity_only": true,
-      "reason": "team_disagrees",
       "match": "gsis"
     },
     {
@@ -1639,6 +1627,18 @@
       "match": "gsis"
     },
     {
+      "player_id": "00-0035710",
+      "sleeper_id": "5870",
+      "name": "Daniel Jones",
+      "team": "ATL",
+      "position": "QB",
+      "bye": 11,
+      "ecr": 139,
+      "identity_only": false,
+      "reason": null,
+      "match": "gsis"
+    },
+    {
       "player_id": "00-0035719",
       "sleeper_id": "5872",
       "name": "Deebo Samuel Sr.",
@@ -1649,6 +1649,18 @@
       "identity_only": false,
       "reason": null,
       "match": "gsis"
+    },
+    {
+      "player_id": "00-0035891",
+      "sleeper_id": "7039",
+      "name": "Cody White",
+      "team": "MIN",
+      "position": "WR",
+      "bye": 6,
+      "ecr": null,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
     },
     {
       "player_id": "00-0035993",
@@ -1699,6 +1711,18 @@
       "match": "crosswalk"
     },
     {
+      "player_id": "00-0036133",
+      "sleeper_id": "6957",
+      "name": "James Proche II",
+      "team": "TEN",
+      "position": "WR",
+      "bye": 9,
+      "ecr": null,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
+    },
+    {
       "player_id": "00-0036139",
       "sleeper_id": "7021",
       "name": "Rico Dowdle",
@@ -1718,6 +1742,18 @@
       "position": "RB",
       "bye": 10,
       "ecr": 102,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0036165",
+      "sleeper_id": "6920",
+      "name": "Isaiah Hodgins",
+      "team": "PIT",
+      "position": "WR",
+      "bye": 9,
+      "ecr": null,
       "identity_only": false,
       "reason": null,
       "match": "crosswalk"
@@ -1795,18 +1831,6 @@
       "match": "crosswalk"
     },
     {
-      "player_id": "00-0036259",
-      "sleeper_id": "7049",
-      "name": "Jauan Jennings",
-      "team": "MIN",
-      "position": "WR",
-      "bye": 6,
-      "ecr": 172,
-      "identity_only": false,
-      "reason": null,
-      "match": "crosswalk"
-    },
-    {
       "player_id": "00-0036261",
       "sleeper_id": "6803",
       "name": "Brandon Aiyuk",
@@ -1826,18 +1850,6 @@
       "position": "QB",
       "bye": 11,
       "ecr": 116,
-      "identity_only": false,
-      "reason": null,
-      "match": "crosswalk"
-    },
-    {
-      "player_id": "00-0036265",
-      "sleeper_id": "6828",
-      "name": "AJ Dillon",
-      "team": "CAR",
-      "position": "RB",
-      "bye": 5,
-      "ecr": 435,
       "identity_only": false,
       "reason": null,
       "match": "crosswalk"
@@ -1903,12 +1915,12 @@
       "match": "crosswalk"
     },
     {
-      "player_id": "00-0036331",
-      "sleeper_id": "6847",
-      "name": "Devin Duvernay",
-      "team": "ARI",
-      "position": "WR",
-      "bye": 14,
+      "player_id": "00-0036332",
+      "sleeper_id": "7050",
+      "name": "Josiah Deguara",
+      "team": "SF",
+      "position": "TE",
+      "bye": 8,
       "ecr": null,
       "identity_only": false,
       "reason": null,
@@ -2302,12 +2314,12 @@
       "player_id": "00-0036741",
       "sleeper_id": "7946",
       "name": "Jack Stoll",
-      "team": "SF",
+      "team": "LA",
       "position": "TE",
-      "bye": 8,
+      "bye": 11,
       "ecr": null,
-      "identity_only": true,
-      "reason": "team_disagrees",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
@@ -3002,6 +3014,18 @@
       "position": "RB",
       "bye": 7,
       "ecr": 109,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0037258",
+      "sleeper_id": "8129",
+      "name": "Dameon Pierce",
+      "team": "CHI",
+      "position": "RB",
+      "bye": 10,
+      "ecr": 425,
       "identity_only": false,
       "reason": null,
       "match": "crosswalk"
@@ -4195,6 +4219,18 @@
       "match": "crosswalk"
     },
     {
+      "player_id": "00-0038582",
+      "sleeper_id": "10217",
+      "name": "Clayton Tune",
+      "team": "BUF",
+      "position": "QB",
+      "bye": 7,
+      "ecr": null,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
+    },
+    {
       "player_id": "00-0038589",
       "sleeper_id": "10212",
       "name": "Josh Whyle",
@@ -4490,6 +4526,18 @@
       "position": "TE",
       "bye": 10,
       "ecr": null,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0038794",
+      "sleeper_id": "11439",
+      "name": "Jaleel McLaughlin",
+      "team": "LAC",
+      "position": "RB",
+      "bye": 7,
+      "ecr": 322,
       "identity_only": false,
       "reason": null,
       "match": "crosswalk"
@@ -5642,8 +5690,8 @@
       "position": "RB",
       "bye": 10,
       "ecr": null,
-      "identity_only": true,
-      "reason": "team_disagrees",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
@@ -6241,6 +6289,18 @@
       "team": "SEA",
       "position": "RB",
       "bye": 11,
+      "ecr": null,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0040075",
+      "sleeper_id": "12699",
+      "name": "LaJohntay Wester",
+      "team": "NYG",
+      "position": "WR",
+      "bye": 8,
       "ecr": null,
       "identity_only": false,
       "reason": null,
@@ -7222,9 +7282,9 @@
       "player_id": "00-0040534",
       "sleeper_id": "12971",
       "name": "Ke'Shawn Williams",
-      "team": "CIN",
+      "team": "ARI",
       "position": "WR",
-      "bye": 6,
+      "bye": 14,
       "ecr": null,
       "identity_only": false,
       "reason": null,
@@ -7382,18 +7442,6 @@
       "position": "TE",
       "bye": 9,
       "ecr": 213,
-      "identity_only": false,
-      "reason": null,
-      "match": "crosswalk"
-    },
-    {
-      "player_id": "00-0040586",
-      "sleeper_id": "12457",
-      "name": "Jaydon Blue",
-      "team": "PHI",
-      "position": "RB",
-      "bye": 10,
-      "ecr": 305,
       "identity_only": false,
       "reason": null,
       "match": "crosswalk"
@@ -8675,11 +8723,11 @@
       "sleeper_id": "13554",
       "name": "CJ Williams",
       "team": "JAX",
-      "position": null,
+      "position": "WR",
       "bye": 7,
       "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
@@ -8711,11 +8759,11 @@
       "sleeper_id": "13295",
       "name": "Behren Morton",
       "team": "NE",
-      "position": null,
+      "position": "QB",
       "bye": 11,
       "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
@@ -8735,11 +8783,11 @@
       "sleeper_id": "13403",
       "name": "Jam Miller",
       "team": "ATL",
-      "position": null,
+      "position": "RB",
       "bye": 11,
       "ecr": 432,
-      "identity_only": true,
-      "reason": "no_projection",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
@@ -9059,11 +9107,11 @@
       "sleeper_id": "13339",
       "name": "Davon Booth",
       "team": "IND",
-      "position": null,
+      "position": "RB",
       "bye": 13,
       "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
@@ -9106,9 +9154,9 @@
       "player_id": "00-0041299",
       "sleeper_id": null,
       "name": null,
-      "team": "DEN",
+      "team": "KC",
       "position": null,
-      "bye": 10,
+      "bye": 5,
       "ecr": null,
       "identity_only": true,
       "reason": "no_projection",
@@ -9226,9 +9274,9 @@
       "player_id": "00-0041342",
       "sleeper_id": "13621",
       "name": "Dillon Bell",
-      "team": "MIN",
+      "team": "CLE",
       "position": null,
-      "bye": 6,
+      "bye": 11,
       "ecr": null,
       "identity_only": true,
       "reason": "no_projection",

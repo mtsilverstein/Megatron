@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "week": 12,
-  "generated_at": "2026-11-30T17:07:00+00:00",
+  "week": 13,
+  "generated_at": "2026-12-02T14:30:38+00:00",
   "teams": [
     "ARI",
     "ATL",
@@ -39,83 +39,73 @@
   "games": [
     {
       "home": "LA",
-      "away": "GB",
-      "kickoff": "2026-11-26T01:00:00+00:00"
-    },
-    {
-      "home": "DET",
-      "away": "CHI",
-      "kickoff": "2026-11-26T18:00:00+00:00"
-    },
-    {
-      "home": "DAL",
-      "away": "PHI",
-      "kickoff": "2026-11-26T21:30:00+00:00"
-    },
-    {
-      "home": "BUF",
       "away": "KC",
-      "kickoff": "2026-11-27T01:20:00+00:00"
+      "kickoff": "2026-12-04T01:15:00+00:00"
     },
     {
-      "home": "PIT",
-      "away": "DEN",
-      "kickoff": "2026-11-27T20:00:00+00:00"
+      "home": "ATL",
+      "away": "DET",
+      "kickoff": "2026-12-06T18:00:00+00:00"
     },
     {
-      "home": "CIN",
-      "away": "NO",
-      "kickoff": "2026-11-29T18:00:00+00:00"
-    },
-    {
-      "home": "HOU",
-      "away": "BAL",
-      "kickoff": "2026-11-29T18:00:00+00:00"
-    },
-    {
-      "home": "IND",
-      "away": "NYG",
-      "kickoff": "2026-11-29T18:00:00+00:00"
-    },
-    {
-      "home": "JAX",
-      "away": "TEN",
-      "kickoff": "2026-11-29T18:00:00+00:00"
-    },
-    {
-      "home": "MIA",
-      "away": "NYJ",
-      "kickoff": "2026-11-29T18:00:00+00:00"
-    },
-    {
-      "home": "MIN",
-      "away": "ATL",
-      "kickoff": "2026-11-29T18:00:00+00:00"
-    },
-    {
-      "home": "LAC",
-      "away": "NE",
-      "kickoff": "2026-11-29T21:05:00+00:00"
-    },
-    {
-      "home": "ARI",
-      "away": "WAS",
-      "kickoff": "2026-11-29T21:25:00+00:00"
-    },
-    {
-      "home": "SF",
-      "away": "SEA",
-      "kickoff": "2026-11-29T21:25:00+00:00"
+      "home": "CHI",
+      "away": "JAX",
+      "kickoff": "2026-12-06T18:00:00+00:00"
     },
     {
       "home": "CLE",
-      "away": "LV",
-      "kickoff": "2026-11-30T01:20:00+00:00"
+      "away": "CIN",
+      "kickoff": "2026-12-06T18:00:00+00:00"
+    },
+    {
+      "home": "NO",
+      "away": "GB",
+      "kickoff": "2026-12-06T18:00:00+00:00"
+    },
+    {
+      "home": "NYG",
+      "away": "SF",
+      "kickoff": "2026-12-06T18:00:00+00:00"
     },
     {
       "home": "TB",
+      "away": "LAC",
+      "kickoff": "2026-12-06T18:00:00+00:00"
+    },
+    {
+      "home": "TEN",
+      "away": "WAS",
+      "kickoff": "2026-12-06T18:00:00+00:00"
+    },
+    {
+      "home": "ARI",
+      "away": "PHI",
+      "kickoff": "2026-12-06T21:05:00+00:00"
+    },
+    {
+      "home": "DEN",
+      "away": "MIA",
+      "kickoff": "2026-12-06T21:05:00+00:00"
+    },
+    {
+      "home": "MIN",
       "away": "CAR",
-      "kickoff": "2026-12-01T01:15:00+00:00"
+      "kickoff": "2026-12-06T21:25:00+00:00"
+    },
+    {
+      "home": "NE",
+      "away": "BUF",
+      "kickoff": "2026-12-06T21:25:00+00:00"
+    },
+    {
+      "home": "PIT",
+      "away": "HOU",
+      "kickoff": "2026-12-07T01:20:00+00:00"
+    },
+    {
+      "home": "SEA",
+      "away": "DAL",
+      "kickoff": "2026-12-08T01:15:00+00:00"
     }
   ],
   "source": "https://nflreadr.nflverse.com/articles/dictionary_schedules.html"

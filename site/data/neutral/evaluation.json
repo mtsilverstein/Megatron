@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "week": 12,
-  "data_through": "2026-wk11",
-  "generated_at": "2026-11-30T17:07:05+00:00",
-  "batch_id": "2026-11-30T17:07:05+00:00|2026-wk11|w12",
+  "week": 13,
+  "data_through": "2026-wk12",
+  "generated_at": "2026-12-02T14:30:46+00:00",
+  "batch_id": "2026-12-02T14:30:46+00:00|2026-wk12|w13",
   "schema_version": 1,
   "kind": "neutral_evaluation",
   "records": [
