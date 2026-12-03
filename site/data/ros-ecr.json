@@ -6,7 +6,7 @@
   "season": 2026,
   "snapshot_at": "2026-11-27",
   "snapshot_precision": "date",
-  "retrieved_at": "2026-12-02T14:32:41.522631+00:00",
+  "retrieved_at": "2026-12-03T18:56:15.657974+00:00",
   "source": "FantasyPros via nflverse free rankings mirror",
   "source_url": "https://www.fantasypros.com/nfl/rankings/ros-ppr-overall.php",
   "players": [
@@ -179,17 +179,17 @@
       "ros_rank": 27.0
     },
     {
-      "player_id": "00-0037247",
-      "name": "George Pickens",
-      "position": "WR",
-      "team": "DAL",
-      "ros_rank": 28.8
-    },
-    {
       "player_id": "00-0039064",
       "name": "Zay Flowers",
       "position": "WR",
       "team": "BAL",
+      "ros_rank": 28.8
+    },
+    {
+      "player_id": "00-0037247",
+      "name": "George Pickens",
+      "position": "WR",
+      "team": "DAL",
       "ros_rank": 28.8
     },
     {
@@ -235,13 +235,6 @@
       "ros_rank": 34.8
     },
     {
-      "player_id": "00-0040735",
-      "name": "Luther Burden III",
-      "position": "WR",
-      "team": "CHI",
-      "ros_rank": 35.6
-    },
-    {
       "player_id": "00-0036223",
       "name": "Jonathan Taylor",
       "position": "RB",
@@ -249,17 +242,24 @@
       "ros_rank": 35.6
     },
     {
-      "player_id": "00-0037840",
-      "name": "Kyren Williams",
-      "position": "RB",
-      "team": "LA",
-      "ros_rank": 37.2
+      "player_id": "00-0040735",
+      "name": "Luther Burden III",
+      "position": "WR",
+      "team": "CHI",
+      "ros_rank": 35.6
     },
     {
       "player_id": "00-0037228",
       "name": "Jaylen Warren",
       "position": "RB",
       "team": "PIT",
+      "ros_rank": 37.2
+    },
+    {
+      "player_id": "00-0037840",
+      "name": "Kyren Williams",
+      "position": "RB",
+      "team": "LA",
       "ros_rank": 37.2
     },
     {
@@ -305,17 +305,17 @@
       "ros_rank": 45.4
     },
     {
-      "player_id": "00-0041438",
-      "name": "Carnell Tate",
-      "position": "WR",
-      "team": "TEN",
-      "ros_rank": 46.4
-    },
-    {
       "player_id": "00-0031408",
       "name": "Mike Evans",
       "position": "WR",
       "team": "SF",
+      "ros_rank": 46.4
+    },
+    {
+      "player_id": "00-0041438",
+      "name": "Carnell Tate",
+      "position": "WR",
+      "team": "TEN",
       "ros_rank": 46.4
     },
     {
@@ -354,17 +354,17 @@
       "ros_rank": 53.0
     },
     {
-      "player_id": "00-0036912",
-      "name": "DeVonta Smith",
-      "position": "WR",
-      "team": "PHI",
-      "ros_rank": 53.6
-    },
-    {
       "player_id": "00-0039918",
       "name": "Caleb Williams",
       "position": "QB",
       "team": "CHI",
+      "ros_rank": 53.6
+    },
+    {
+      "player_id": "00-0036912",
+      "name": "DeVonta Smith",
+      "position": "WR",
+      "team": "PHI",
       "ros_rank": 53.6
     },
     {
@@ -375,17 +375,17 @@
       "ros_rank": 55.2
     },
     {
-      "player_id": "00-0033077",
-      "name": "Dak Prescott",
-      "position": "QB",
-      "team": "DAL",
-      "ros_rank": 56.4
-    },
-    {
       "player_id": "00-0036971",
       "name": "Trevor Lawrence",
       "position": "QB",
       "team": "JAX",
+      "ros_rank": 56.4
+    },
+    {
+      "player_id": "00-0033077",
+      "name": "Dak Prescott",
+      "position": "QB",
+      "team": "DAL",
       "ros_rank": 56.4
     },
     {
@@ -592,17 +592,17 @@
       "ros_rank": 85.8
     },
     {
-      "player_id": "00-0039165",
-      "name": "Zach Charbonnet",
-      "position": "RB",
-      "team": "SEA",
-      "ros_rank": 86.2
-    },
-    {
       "player_id": "00-0041523",
       "name": "Caleb Douglas",
       "position": "WR",
       "team": "MIA",
+      "ros_rank": 86.2
+    },
+    {
+      "player_id": "00-0039165",
+      "name": "Zach Charbonnet",
+      "position": "RB",
+      "team": "SEA",
       "ros_rank": 86.2
     },
     {
@@ -655,17 +655,17 @@
       "ros_rank": 95.0
     },
     {
-      "player_id": "00-0040663",
-      "name": "Harold Fannin Jr.",
-      "position": "TE",
-      "team": "CLE",
-      "ros_rank": 95.2
-    },
-    {
       "player_id": "00-0040867",
       "name": "Makai Lemon",
       "position": "WR",
       "team": "PHI",
+      "ros_rank": 95.2
+    },
+    {
+      "player_id": "00-0040663",
+      "name": "Harold Fannin Jr.",
+      "position": "TE",
+      "team": "CLE",
       "ros_rank": 95.2
     },
     {
@@ -802,13 +802,6 @@
       "ros_rank": 117.0
     },
     {
-      "player_id": "00-0036970",
-      "name": "Kyle Pitts Sr.",
-      "position": "TE",
-      "team": "ATL",
-      "ros_rank": 119.4
-    },
-    {
       "player_id": "00-0037809",
       "name": "Chig Okonkwo",
       "position": "TE",
@@ -820,6 +813,13 @@
       "name": "Xavier Hutchinson",
       "position": "WR",
       "team": "HOU",
+      "ros_rank": 119.4
+    },
+    {
+      "player_id": "00-0036970",
+      "name": "Kyle Pitts Sr.",
+      "position": "TE",
+      "team": "ATL",
       "ros_rank": 119.4
     },
     {
@@ -1278,17 +1278,17 @@
       "ros_rank": 184.4
     },
     {
-      "player_id": "00-0040729",
-      "name": "Jack Bech",
-      "position": "WR",
-      "team": "LV",
-      "ros_rank": 184.8
-    },
-    {
       "player_id": "00-0038611",
       "name": "Chris Rodriguez Jr.",
       "position": "RB",
       "team": "JAX",
+      "ros_rank": 184.8
+    },
+    {
+      "player_id": "00-0040729",
+      "name": "Jack Bech",
+      "position": "WR",
+      "team": "LV",
       "ros_rank": 184.8
     },
     {
@@ -1418,17 +1418,17 @@
       "ros_rank": 216.2
     },
     {
-      "player_id": "00-0032464",
-      "name": "Kalif Raymond",
-      "position": "WR",
-      "team": "CHI",
-      "ros_rank": 217.6
-    },
-    {
       "player_id": "00-0037157",
       "name": "Bam Knight",
       "position": "RB",
       "team": "ARI",
+      "ros_rank": 217.6
+    },
+    {
+      "player_id": "00-0032464",
+      "name": "Kalif Raymond",
+      "position": "WR",
+      "team": "CHI",
       "ros_rank": 217.6
     },
     {
@@ -1502,17 +1502,17 @@
       "ros_rank": 230.6
     },
     {
-      "player_id": "00-0033555",
-      "name": "Mack Hollins",
-      "position": "WR",
-      "team": "NE",
-      "ros_rank": 231.4
-    },
-    {
       "player_id": "00-0033908",
       "name": "Cooper Kupp",
       "position": "WR",
       "team": "SEA",
+      "ros_rank": 231.4
+    },
+    {
+      "player_id": "00-0033555",
+      "name": "Mack Hollins",
+      "position": "WR",
+      "team": "NE",
       "ros_rank": 231.4
     },
     {
@@ -1628,17 +1628,17 @@
       "ros_rank": 245.4
     },
     {
-      "player_id": "00-0033699",
-      "name": "Austin Ekeler",
-      "position": "RB",
-      "team": "WAS",
-      "ros_rank": 245.6
-    },
-    {
       "player_id": "00-0039746",
       "name": "Will Shipley",
       "position": "RB",
       "team": "PHI",
+      "ros_rank": 245.6
+    },
+    {
+      "player_id": "00-0033699",
+      "name": "Austin Ekeler",
+      "position": "RB",
+      "team": "WAS",
       "ros_rank": 245.6
     },
     {
@@ -1880,17 +1880,17 @@
       "ros_rank": 276.6
     },
     {
-      "player_id": "00-0038951",
-      "name": "Sean Tucker",
-      "position": "RB",
-      "team": "TB",
-      "ros_rank": 276.8
-    },
-    {
       "player_id": "00-0041044",
       "name": "Zachariah Branch",
       "position": "WR",
       "team": "ATL",
+      "ros_rank": 276.8
+    },
+    {
+      "player_id": "00-0038951",
+      "name": "Sean Tucker",
+      "position": "RB",
+      "team": "TB",
       "ros_rank": 276.8
     },
     {
@@ -1908,17 +1908,17 @@
       "ros_rank": 277.2
     },
     {
-      "player_id": "00-0040886",
-      "name": "Nicholas Singleton",
-      "position": "RB",
-      "team": "TEN",
-      "ros_rank": 278.0
-    },
-    {
       "player_id": "00-0038976",
       "name": "Marvin Mims Jr.",
       "position": "WR",
       "team": "DEN",
+      "ros_rank": 278.0
+    },
+    {
+      "player_id": "00-0040886",
+      "name": "Nicholas Singleton",
+      "position": "RB",
+      "team": "TEN",
       "ros_rank": 278.0
     },
     {
@@ -1957,17 +1957,17 @@
       "ros_rank": 283.0
     },
     {
-      "player_id": "00-0040237",
-      "name": "Tez Johnson",
-      "position": "WR",
-      "team": "TB",
-      "ros_rank": 284.0
-    },
-    {
       "player_id": "00-0036212",
       "name": "Tua Tagovailoa",
       "position": "QB",
       "team": "ATL",
+      "ros_rank": 284.0
+    },
+    {
+      "player_id": "00-0040237",
+      "name": "Tez Johnson",
+      "position": "WR",
+      "team": "TB",
       "ros_rank": 284.0
     },
     {
@@ -2076,17 +2076,17 @@
       "ros_rank": 291.4
     },
     {
-      "player_id": "00-0036988",
-      "name": "Joshua Palmer",
-      "position": "WR",
-      "team": "BUF",
-      "ros_rank": 293.0
-    },
-    {
       "player_id": "00-0040208",
       "name": "Tahj Brooks",
       "position": "RB",
       "team": "CIN",
+      "ros_rank": 293.0
+    },
+    {
+      "player_id": "00-0036988",
+      "name": "Joshua Palmer",
+      "position": "WR",
+      "team": "BUF",
       "ros_rank": 293.0
     },
     {
@@ -2216,17 +2216,17 @@
       "ros_rank": 312.67
     },
     {
+      "player_id": "00-0038389",
+      "name": "Israel Abanikanda",
+      "position": "RB",
+      "team": "DAL",
+      "ros_rank": 313.0
+    },
+    {
       "player_id": "00-0040692",
       "name": "Jarquez Hunter",
       "position": "RB",
       "team": "FA",
-      "ros_rank": 313.0
-    },
-    {
-      "player_id": "00-0036637",
-      "name": "Noah Gray",
-      "position": "TE",
-      "team": "KC",
       "ros_rank": 313.0
     },
     {
@@ -2237,24 +2237,24 @@
       "ros_rank": 313.0
     },
     {
-      "player_id": "00-0038389",
-      "name": "Israel Abanikanda",
-      "position": "RB",
-      "team": "DAL",
+      "player_id": "00-0036637",
+      "name": "Noah Gray",
+      "position": "TE",
+      "team": "KC",
       "ros_rank": 313.0
-    },
-    {
-      "player_id": "00-0040021",
-      "name": "Phil Mafah",
-      "position": "RB",
-      "team": "NYG",
-      "ros_rank": 316.0
     },
     {
       "player_id": "00-0040894",
       "name": "Malik Benson",
       "position": "WR",
       "team": "LV",
+      "ros_rank": 316.0
+    },
+    {
+      "player_id": "00-0040021",
+      "name": "Phil Mafah",
+      "position": "RB",
+      "team": "NYG",
       "ros_rank": 316.0
     },
     {
@@ -2300,6 +2300,13 @@
       "ros_rank": 319.5
     },
     {
+      "player_id": "00-0038896",
+      "name": "Jacob Saylors",
+      "position": "RB",
+      "team": "DET",
+      "ros_rank": 320.0
+    },
+    {
       "player_id": "00-0039405",
       "name": "Jawhar Jordan",
       "position": "RB",
@@ -2311,13 +2318,6 @@
       "name": "Mac Jones",
       "position": "QB",
       "team": "SF",
-      "ros_rank": 320.0
-    },
-    {
-      "player_id": "00-0038896",
-      "name": "Jacob Saylors",
-      "position": "RB",
-      "team": "DET",
       "ros_rank": 320.0
     },
     {
@@ -2363,17 +2363,17 @@
       "ros_rank": 327.25
     },
     {
-      "player_id": "00-0035689",
-      "name": "Dawson Knox",
-      "position": "TE",
-      "team": "BUF",
-      "ros_rank": 328.0
-    },
-    {
       "player_id": "00-0038416",
       "name": "Tyson Bagent",
       "position": "QB",
       "team": "CHI",
+      "ros_rank": 328.0
+    },
+    {
+      "player_id": "00-0035689",
+      "name": "Dawson Knox",
+      "position": "TE",
+      "team": "BUF",
       "ros_rank": 328.0
     },
     {
@@ -2412,17 +2412,17 @@
       "ros_rank": 331.0
     },
     {
-      "player_id": "00-0041550",
-      "name": "Brenen Thompson",
-      "position": "WR",
-      "team": "LAC",
-      "ros_rank": 331.5
-    },
-    {
       "player_id": "00-0041490",
       "name": "Eli Heidenreich",
       "position": "RB",
       "team": "PIT",
+      "ros_rank": 331.5
+    },
+    {
+      "player_id": "00-0041550",
+      "name": "Brenen Thompson",
+      "position": "WR",
+      "team": "LAC",
       "ros_rank": 331.5
     },
     {
