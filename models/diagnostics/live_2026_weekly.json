@@ -16,7 +16,7 @@
    "2023": "41c8c755a8a663e4e8eec5e99e601178c874501ae1e6e094b7ffb638d1d3be3a",
    "2024": "9864778de3e163d5a2ca0bbb8eaac43d2b87a1d48df56215c1dc9c93f05e1aa2",
    "2025": "0959d1d4c8b16e8bdfccae7f71308d05a06dd53265a89b9ea7174b0964b1ce17",
-   "2026": "be61c961840bf99f918fa07ab03483a805954a62031e51b35010eb509353f348"
+   "2026": "dfa0a346579b4b5e339d1b2745ef08b2c087b21cc15d0bd75b7d3f36cdcc0b53"
   },
   "archive_blobs": {
    "2026-w04-2026-09-30-220d00155877a0a7.json": "220d00155877a0a71cf83e2cbdb7553065bf4d364753ffad271d9d3bafcb7b8e",
@@ -116,10 +116,14 @@
     [
      "-inf",
      "2026-12-02T14:12:29Z"
+    ],
+    [
+     "-inf",
+     "2026-12-03T16:06:55Z"
     ]
    ],
-   "events": 392,
-   "sha256": "83e26549505abca117a88f0862ad137d6ca7013467b3f1bb1fd516567905efda"
+   "events": 394,
+   "sha256": "181b4c9c40dd377d7fb4fc343f44643bfaa695e84a073359cb02ed24716d5cb7"
   },
   "rankings_raw": "ae3012605eee9adab43e840b45732cfcd6bbaa576469b556e3d62ed1247eb9f7",
   "schedules": "171790970785af50e40cf80f4f2ec0dd79a2005c714cfdcf6ab7d0a8959a35f6"
@@ -497,12 +501,12 @@
   "transformer_mae_2023_25": 4.324723397524363
  },
  "run": {
-  "as_of_date": "2026-12-02",
-  "main_sha": "f9673a0ea79269e5ad3770ae3ed60b49b916fded",
+  "as_of_date": "2026-12-03",
+  "main_sha": "b3051b2ca56ab6d8169309909bde7f57b4d413e0",
   "provisional_weeks": [
    12
   ],
-  "run_at": "2026-12-02T14:12:29Z"
+  "run_at": "2026-12-03T16:06:55Z"
  },
  "season": 2026,
  "weeks": {
