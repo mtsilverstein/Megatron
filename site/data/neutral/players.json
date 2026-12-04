@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 13,
   "data_through": "2026-wk12",
-  "generated_at": "2026-12-03T18:55:07+00:00",
-  "batch_id": "2026-12-03T18:55:07+00:00|2026-wk12|w13",
+  "generated_at": "2026-12-04T14:03:27+00:00",
+  "batch_id": "2026-12-04T14:03:27+00:00|2026-wk12|w13",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -1869,7 +1869,7 @@
     {
       "player_id": "00-0036265",
       "sleeper_id": "6828",
-      "name": "AJ Dillon",
+      "name": "A.J. Dillon",
       "team": "PHI",
       "position": "RB",
       "bye": 10,
@@ -4792,18 +4792,6 @@
       "ecr": 85,
       "identity_only": false,
       "reason": null,
-      "match": "crosswalk"
-    },
-    {
-      "player_id": "00-0038998",
-      "sleeper_id": "10215",
-      "name": "Jake Haener",
-      "team": "NYG",
-      "position": null,
-      "bye": 8,
-      "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
       "match": "crosswalk"
     },
     {
@@ -9181,18 +9169,6 @@
       "team": "KC",
       "position": null,
       "bye": 5,
-      "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
-      "match": null
-    },
-    {
-      "player_id": "00-0041307",
-      "sleeper_id": null,
-      "name": null,
-      "team": "HOU",
-      "position": null,
-      "bye": 8,
       "ecr": null,
       "identity_only": true,
       "reason": "no_projection",
