@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 13,
   "data_through": "2026-wk12",
-  "generated_at": "2026-12-04T14:03:27+00:00",
-  "batch_id": "2026-12-04T14:03:27+00:00|2026-wk12|w13",
+  "generated_at": "2026-12-04T23:59:37+00:00",
+  "batch_id": "2026-12-04T23:59:37+00:00|2026-wk12|w13",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -4418,8 +4418,8 @@
       "position": "QB",
       "bye": 11,
       "ecr": null,
-      "identity_only": false,
-      "reason": null,
+      "identity_only": true,
+      "reason": "team_disagrees",
       "match": "crosswalk"
     },
     {
