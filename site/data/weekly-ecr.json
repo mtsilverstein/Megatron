@@ -4,9 +4,9 @@
   "rank_scope": "position",
   "season": 2026,
   "week": 13,
-  "snapshot_at": "2026-12-06",
+  "snapshot_at": "2026-12-07",
   "snapshot_precision": "date",
-  "retrieved_at": "2026-12-06T23:30:12.249967+00:00",
+  "retrieved_at": "2026-12-07T17:15:38.704349+00:00",
   "source": "FantasyPros via DynastyProcess/nflverse free weekly mirror",
   "source_url": "https://github.com/dynastyprocess/data/blob/master/files/fp_latest_weekly.csv",
   "period_attribution": "inferred_from_schedule_opponents",
@@ -361,13 +361,6 @@
       "position": "QB",
       "team": "PIT",
       "ecr": 55.0
-    },
-    {
-      "player_id": "00-0041565",
-      "name": "Drew Allar",
-      "position": "QB",
-      "team": "PIT",
-      "ecr": 48.75
     },
     {
       "player_id": "00-0038400",
@@ -2176,13 +2169,6 @@
       "ecr": 161.0
     },
     {
-      "player_id": "00-0041397",
-      "name": "Kaden Wetjen",
-      "position": "WR",
-      "team": "PIT",
-      "ecr": 162.5
-    },
-    {
       "player_id": "00-0038576",
       "name": "Charlie Jones",
       "position": "WR",
@@ -2954,7 +2940,7 @@
     }
   ],
   "coverage": {
-    "matched": 420,
+    "matched": 418,
     "unmatched": [
       {
         "name": "Gregory Desrosiers",
