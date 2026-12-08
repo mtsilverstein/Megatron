@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "week": 13,
-  "data_through": "2026-wk12",
-  "generated_at": "2026-12-07T17:14:30+00:00",
-  "batch_id": "2026-12-07T17:14:30+00:00|2026-wk12|w13",
+  "week": 14,
+  "data_through": "2026-wk13",
+  "generated_at": "2026-12-08T05:44:30+00:00",
+  "batch_id": "2026-12-08T05:44:30+00:00|2026-wk13|w14",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -13,9 +13,9 @@
   },
   "crosswalk": {
     "matched_gsis": 133,
-    "matched_crosswalk": 531,
-    "matched_name": 8,
-    "unmatched": 1
+    "matched_crosswalk": 534,
+    "matched_name": 10,
+    "unmatched": 2
   },
   "players": [
     {
@@ -1955,11 +1955,11 @@
       "sleeper_id": "7066",
       "name": "K.J. Osborn",
       "team": "TEN",
-      "position": null,
+      "position": "WR",
       "bye": 9,
       "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
@@ -2771,11 +2771,11 @@
       "sleeper_id": "8162",
       "name": "Sam Howell",
       "team": "DAL",
-      "position": null,
+      "position": "QB",
       "bye": 14,
       "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
@@ -5925,13 +5925,13 @@
     {
       "player_id": "00-0039843",
       "sleeper_id": null,
-      "name": null,
+      "name": "Qadir Ismail",
       "team": "CHI",
-      "position": null,
+      "position": "TE",
       "bye": 10,
       "ecr": null,
       "identity_only": true,
-      "reason": "no_projection",
+      "reason": "no_catalog_match",
       "match": null
     },
     {
@@ -6272,15 +6272,15 @@
     },
     {
       "player_id": "00-0040049",
-      "sleeper_id": null,
-      "name": null,
+      "sleeper_id": "12848",
+      "name": "Josh Kelly",
       "team": "HOU",
-      "position": null,
+      "position": "WR",
       "bye": 8,
       "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
-      "match": null
+      "identity_only": false,
+      "reason": null,
+      "match": "name"
     },
     {
       "player_id": "00-0040058",
@@ -9224,15 +9224,15 @@
     },
     {
       "player_id": "00-0041317",
-      "sleeper_id": null,
-      "name": null,
+      "sleeper_id": "13963",
+      "name": "Nick DeGennaro",
       "team": "WAS",
-      "position": null,
+      "position": "WR",
       "bye": 7,
       "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
-      "match": null
+      "identity_only": false,
+      "reason": null,
+      "match": "name"
     },
     {
       "player_id": "00-0041318",
@@ -9623,11 +9623,11 @@
       "sleeper_id": "13278",
       "name": "Max Klare",
       "team": "LA",
-      "position": null,
+      "position": "TE",
       "bye": 11,
       "ecr": 363,
-      "identity_only": true,
-      "reason": "no_projection",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
