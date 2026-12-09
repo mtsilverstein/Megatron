@@ -2,7 +2,7 @@
   "schema_version": 1,
   "season": 2026,
   "before_week": 14,
-  "generated_at": "2026-12-08T05:44:25+00:00",
+  "generated_at": "2026-12-09T02:46:13+00:00",
   "through_week": 13,
   "status": "observed",
   "completed_team_games": 386,
@@ -1186,7 +1186,7 @@
         "targets": 0.0,
         "carries": 4.0,
         "target_share": 0.0,
-        "snap_pct": null,
+        "snap_pct": 0.86,
         "carry_share": 0.1481
       },
       "baseline": {
@@ -1200,7 +1200,7 @@
         "targets": 0.0,
         "carries": 0.6667,
         "target_share": 0.0,
-        "snap_pct": null,
+        "snap_pct": -0.14,
         "carry_share": 0.0301
       },
       "flags": []
@@ -2244,7 +2244,7 @@
         "targets": 1.0,
         "carries": 0.0,
         "target_share": 0.0769,
-        "snap_pct": null,
+        "snap_pct": 0.37,
         "carry_share": 0.0
       },
       "baseline": {
@@ -2258,7 +2258,7 @@
         "targets": -2.3333,
         "carries": 0.0,
         "target_share": -0.0598,
-        "snap_pct": null,
+        "snap_pct": -0.3467,
         "carry_share": 0.0
       },
       "flags": []
@@ -3150,7 +3150,7 @@
         "targets": 0.0,
         "carries": 1.0,
         "target_share": 0.0,
-        "snap_pct": null,
+        "snap_pct": 1.0,
         "carry_share": 0.0244
       },
       "baseline": {
@@ -5229,7 +5229,7 @@
         "targets": 9.0,
         "carries": 0.0,
         "target_share": 0.3333,
-        "snap_pct": null,
+        "snap_pct": 0.77,
         "carry_share": 0.0
       },
       "baseline": {
@@ -5243,7 +5243,7 @@
         "targets": -2.6667,
         "carries": 0.0,
         "target_share": 0.0046,
-        "snap_pct": null,
+        "snap_pct": -0.1,
         "carry_share": 0.0
       },
       "flags": [
@@ -7043,7 +7043,7 @@
         "targets": 3.0,
         "carries": 14.0,
         "target_share": 0.1111,
-        "snap_pct": null,
+        "snap_pct": 0.61,
         "carry_share": 0.5185
       },
       "baseline": {
@@ -7057,7 +7057,7 @@
         "targets": 0.6667,
         "carries": -7.0,
         "target_share": 0.0383,
-        "snap_pct": null,
+        "snap_pct": -0.1233,
         "carry_share": -0.165
       },
       "flags": [
@@ -7149,7 +7149,7 @@
         "targets": 0.0,
         "carries": 0.0,
         "target_share": 0.0,
-        "snap_pct": null,
+        "snap_pct": 0.14,
         "carry_share": 0.0
       },
       "baseline": {
@@ -7650,7 +7650,7 @@
         "targets": 5.0,
         "carries": 0.0,
         "target_share": 0.1852,
-        "snap_pct": null,
+        "snap_pct": 0.73,
         "carry_share": 0.0
       },
       "baseline": {
@@ -7664,7 +7664,7 @@
         "targets": -7.3333,
         "carries": -0.3333,
         "target_share": -0.1454,
-        "snap_pct": null,
+        "snap_pct": -0.0733,
         "carry_share": -0.0111
       },
       "flags": []
@@ -8421,7 +8421,7 @@
         "targets": 3.0,
         "carries": 0.0,
         "target_share": 0.2308,
-        "snap_pct": null,
+        "snap_pct": 0.52,
         "carry_share": 0.0
       },
       "baseline": {
@@ -8772,7 +8772,7 @@
         "targets": 1.0,
         "carries": 0.0,
         "target_share": 0.0769,
-        "snap_pct": null,
+        "snap_pct": 0.05,
         "carry_share": 0.0
       },
       "baseline": {
@@ -10003,7 +10003,7 @@
         "targets": 0.0,
         "carries": 0.0,
         "target_share": 0.0,
-        "snap_pct": null,
+        "snap_pct": 0.0,
         "carry_share": 0.0
       },
       "baseline": {
@@ -10217,7 +10217,7 @@
         "targets": 3.0,
         "carries": 0.0,
         "target_share": 0.2308,
-        "snap_pct": null,
+        "snap_pct": 0.62,
         "carry_share": 0.0
       },
       "baseline": {
@@ -10231,7 +10231,7 @@
         "targets": -6.3333,
         "carries": 0.0,
         "target_share": -0.1954,
-        "snap_pct": null,
+        "snap_pct": -0.2133,
         "carry_share": 0.0
       },
       "flags": []
@@ -10288,7 +10288,7 @@
         "targets": 1.0,
         "carries": 0.0,
         "target_share": 0.037,
-        "snap_pct": null,
+        "snap_pct": 0.18,
         "carry_share": 0.0
       },
       "baseline": {
@@ -10320,7 +10320,7 @@
         "targets": 0.0,
         "carries": 7.0,
         "target_share": 0.0,
-        "snap_pct": null,
+        "snap_pct": 0.21,
         "carry_share": 0.2593
       },
       "baseline": {
@@ -11139,7 +11139,7 @@
         "targets": 0.0,
         "carries": 1.0,
         "target_share": 0.0,
-        "snap_pct": null,
+        "snap_pct": 0.29,
         "carry_share": 0.037
       },
       "baseline": {
@@ -11153,7 +11153,7 @@
         "targets": -0.6667,
         "carries": 0.6667,
         "target_share": -0.0187,
-        "snap_pct": null,
+        "snap_pct": 0.0233,
         "carry_share": 0.0231
       },
       "flags": []
@@ -11275,7 +11275,7 @@
         "targets": 1.0,
         "carries": 14.0,
         "target_share": 0.0769,
-        "snap_pct": null,
+        "snap_pct": 0.32,
         "carry_share": 0.3415
       },
       "baseline": {
@@ -12443,7 +12443,7 @@
         "targets": 2.0,
         "carries": 23.0,
         "target_share": 0.1538,
-        "snap_pct": null,
+        "snap_pct": 0.57,
         "carry_share": 0.561
       },
       "baseline": {
@@ -12457,7 +12457,7 @@
         "targets": 0.3333,
         "carries": 6.0,
         "target_share": 0.0883,
-        "snap_pct": null,
+        "snap_pct": -0.07,
         "carry_share": 0.0089
       },
       "flags": [
@@ -13118,7 +13118,7 @@
         "targets": 5.0,
         "carries": 0.0,
         "target_share": 0.1852,
-        "snap_pct": null,
+        "snap_pct": 0.79,
         "carry_share": 0.0
       },
       "baseline": {
@@ -13362,7 +13362,7 @@
         "targets": 3.0,
         "carries": 1.0,
         "target_share": 0.1111,
-        "snap_pct": null,
+        "snap_pct": 0.77,
         "carry_share": 0.037
       },
       "baseline": {
@@ -13376,7 +13376,7 @@
         "targets": 1.0,
         "carries": 1.0,
         "target_share": 0.0586,
-        "snap_pct": null,
+        "snap_pct": 0.0767,
         "carry_share": 0.037
       },
       "flags": []
@@ -13882,7 +13882,7 @@
         "targets": 2.0,
         "carries": 3.0,
         "target_share": 0.1538,
-        "snap_pct": null,
+        "snap_pct": 0.9,
         "carry_share": 0.0732
       },
       "baseline": {
@@ -13896,7 +13896,7 @@
         "targets": -2.3333,
         "carries": 2.0,
         "target_share": -0.036,
-        "snap_pct": null,
+        "snap_pct": 0.0467,
         "carry_share": 0.0429
       },
       "flags": []
@@ -15081,7 +15081,7 @@
         "targets": 0.0,
         "carries": 0.0,
         "target_share": 0.0,
-        "snap_pct": null,
+        "snap_pct": 0.46,
         "carry_share": 0.0
       },
       "baseline": {
@@ -18739,7 +18739,7 @@
         "targets": 1.0,
         "carries": 0.0,
         "target_share": 0.037,
-        "snap_pct": null,
+        "snap_pct": 0.27,
         "carry_share": 0.0
       },
       "baseline": {

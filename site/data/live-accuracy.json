@@ -1,5 +1,5 @@
 {
- "as_of_date": "2026-12-03",
+ "as_of_date": "2026-12-09",
  "caveats": [
   "Projections = the bot pipeline's latest publication on main before K_N 00:00 UTC, proven by GitHub push records; Vercel deployment is not verified.",
   "Players who recorded no stat line (including on-field weeks with no recorded stat) are outside the estimand.",
@@ -8,18 +8,18 @@
  ],
  "kind": "live_accuracy",
  "overall": {
-  "above_p90": 0.10974987238386932,
-  "below_p10": 0.091628381827463,
-  "coverage_p10_p90": 0.7986217457886677,
-  "mae": 4.293021949974478,
-  "n": 3918,
-  "naive_mae": 4.61172537008678
+  "above_p90": 0.10838252656434474,
+  "below_p10": 0.09114521841794569,
+  "coverage_p10_p90": 0.8004722550177096,
+  "mae": 4.28274852420307,
+  "n": 4235,
+  "naive_mae": 4.599687131050768
  },
  "protocol_version": "live-accuracy-v1",
  "provisional_weeks": [
-  12
+  13
  ],
- "run_at": "2026-12-03T16:06:55Z",
+ "run_at": "2026-12-09T02:12:31Z",
  "schema_version": 1,
  "scoring": "ppr",
  "season": 2026,
@@ -154,8 +154,19 @@
    "mae": 4.316090651558073,
    "n": 353,
    "naive_mae": 4.648966005665723,
-   "provisional": true,
+   "provisional": false,
    "week": 12
+  },
+  {
+   "above_p90": 0.0914826498422713,
+   "below_p10": 0.08517350157728706,
+   "coverage_p10_p90": 0.8233438485804416,
+   "last_game": "2026-12-07",
+   "mae": 4.155772870662461,
+   "n": 317,
+   "naive_mae": 4.45089905362776,
+   "provisional": true,
+   "week": 13
   }
  ],
  "weeks_skipped": []
