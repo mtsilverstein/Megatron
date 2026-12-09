@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 14,
   "data_through": "2026-wk13",
-  "generated_at": "2026-12-09T02:46:17+00:00",
-  "batch_id": "2026-12-09T02:46:17+00:00|2026-wk13|w14",
+  "generated_at": "2026-12-09T19:06:59+00:00",
+  "batch_id": "2026-12-09T19:06:59+00:00|2026-wk13|w14",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -12,8 +12,8 @@
     "scoring": "PPR"
   },
   "crosswalk": {
-    "matched_gsis": 133,
-    "matched_crosswalk": 534,
+    "matched_gsis": 134,
+    "matched_crosswalk": 537,
     "matched_name": 10,
     "unmatched": 2
   },
@@ -361,6 +361,18 @@
       "team": "BAL",
       "position": "WR",
       "bye": 13,
+      "ecr": null,
+      "identity_only": false,
+      "reason": null,
+      "match": "gsis"
+    },
+    {
+      "player_id": "00-0032434",
+      "sleeper_id": "3357",
+      "name": "Brandon Allen",
+      "team": "NE",
+      "position": "QB",
+      "bye": 11,
       "ecr": null,
       "identity_only": false,
       "reason": null,
@@ -1759,6 +1771,18 @@
       "match": "crosswalk"
     },
     {
+      "player_id": "00-0036158",
+      "sleeper_id": "6806",
+      "name": "J.K. Dobbins",
+      "team": "JAX",
+      "position": "RB",
+      "bye": 7,
+      "ecr": 102,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
+    },
+    {
       "player_id": "00-0036165",
       "sleeper_id": "6920",
       "name": "Isaiah Hodgins",
@@ -1766,18 +1790,6 @@
       "position": "WR",
       "bye": 9,
       "ecr": null,
-      "identity_only": false,
-      "reason": null,
-      "match": "crosswalk"
-    },
-    {
-      "player_id": "00-0036182",
-      "sleeper_id": "7496",
-      "name": "Nick Westbrook-Ikhine",
-      "team": "IND",
-      "position": "WR",
-      "bye": 13,
-      "ecr": 419,
       "identity_only": false,
       "reason": null,
       "match": "crosswalk"
@@ -1934,6 +1946,18 @@
       "position": "WR",
       "bye": 6,
       "ecr": 8,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0036331",
+      "sleeper_id": "6847",
+      "name": "Devin Duvernay",
+      "team": "BAL",
+      "position": "WR",
+      "bye": 13,
+      "ecr": null,
       "identity_only": false,
       "reason": null,
       "match": "crosswalk"
@@ -2254,9 +2278,9 @@
       "player_id": "00-0036635",
       "sleeper_id": "7559",
       "name": "Ihmir Smith-Marsette",
-      "team": "CAR",
+      "team": "BAL",
       "position": null,
-      "bye": 5,
+      "bye": 13,
       "ecr": null,
       "identity_only": true,
       "reason": "no_projection",
@@ -4263,7 +4287,7 @@
       "bye": 10,
       "ecr": null,
       "identity_only": true,
-      "reason": "position_disagrees",
+      "reason": "team_disagrees",
       "match": "crosswalk"
     },
     {
@@ -5137,6 +5161,18 @@
       "team": "WAS",
       "position": "TE",
       "bye": 7,
+      "ecr": null,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0039325",
+      "sleeper_id": "11582",
+      "name": "Carson Steele",
+      "team": "PHI",
+      "position": "RB",
+      "bye": 10,
       "ecr": null,
       "identity_only": false,
       "reason": null,
@@ -7202,6 +7238,18 @@
       "position": "RB",
       "bye": 11,
       "ecr": 371,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0040476",
+      "sleeper_id": "12826",
+      "name": "Ulysses Bentley IV",
+      "team": "CLE",
+      "position": "RB",
+      "bye": 11,
+      "ecr": null,
       "identity_only": false,
       "reason": null,
       "match": "crosswalk"
@@ -9331,6 +9379,18 @@
       "match": null
     },
     {
+      "player_id": "00-0041366",
+      "sleeper_id": null,
+      "name": null,
+      "team": "MIA",
+      "position": null,
+      "bye": 6,
+      "ecr": null,
+      "identity_only": true,
+      "reason": "no_projection",
+      "match": null
+    },
+    {
       "player_id": "00-0041368",
       "sleeper_id": "13670",
       "name": "Harrison Wallace III",
@@ -9365,6 +9425,18 @@
       "identity_only": false,
       "reason": null,
       "match": "name"
+    },
+    {
+      "player_id": "00-0041384",
+      "sleeper_id": null,
+      "name": null,
+      "team": "NO",
+      "position": null,
+      "bye": 8,
+      "ecr": null,
+      "identity_only": true,
+      "reason": "no_projection",
+      "match": null
     },
     {
       "player_id": "00-0041395",
@@ -9701,6 +9773,18 @@
       "identity_only": false,
       "reason": null,
       "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0041542",
+      "sleeper_id": null,
+      "name": null,
+      "team": "MIA",
+      "position": null,
+      "bye": 6,
+      "ecr": null,
+      "identity_only": true,
+      "reason": "no_projection",
+      "match": null
     },
     {
       "player_id": "00-0041547",
