@@ -2,7 +2,7 @@
   "schema_version": 1,
   "season": 2026,
   "before_week": 14,
-  "generated_at": "2026-12-09T19:06:55+00:00",
+  "generated_at": "2026-12-10T21:00:41+00:00",
   "through_week": 13,
   "status": "observed",
   "completed_team_games": 386,
@@ -4422,7 +4422,7 @@
         "targets": 0.0,
         "carries": 0.0,
         "target_share": 0.0,
-        "snap_pct": null,
+        "snap_pct": 0.63,
         "carry_share": 0.0
       },
       "baseline": {
@@ -17071,14 +17071,14 @@
         "targets": 0.0,
         "carries": 0.0,
         "target_share": 0.0,
-        "snap_pct": null,
+        "snap_pct": 0.0,
         "carry_share": 0.0
       },
       "baseline": {
         "targets": 0.0,
         "carries": 1.5,
         "target_share": 0.0,
-        "snap_pct": null,
+        "snap_pct": 0.08,
         "carry_share": 0.0532
       },
       "delta": {

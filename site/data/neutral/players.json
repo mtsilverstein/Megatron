@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 14,
   "data_through": "2026-wk13",
-  "generated_at": "2026-12-09T19:06:59+00:00",
-  "batch_id": "2026-12-09T19:06:59+00:00|2026-wk13|w14",
+  "generated_at": "2026-12-10T21:00:47+00:00",
+  "batch_id": "2026-12-10T21:00:47+00:00|2026-wk13|w14",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -13,7 +13,7 @@
   },
   "crosswalk": {
     "matched_gsis": 134,
-    "matched_crosswalk": 537,
+    "matched_crosswalk": 536,
     "matched_name": 10,
     "unmatched": 2
   },
@@ -4279,18 +4279,6 @@
       "match": "crosswalk"
     },
     {
-      "player_id": "00-0038590",
-      "sleeper_id": "9489",
-      "name": "Justin Shorter",
-      "team": "PHI",
-      "position": "TE",
-      "bye": 10,
-      "ecr": null,
-      "identity_only": true,
-      "reason": "team_disagrees",
-      "match": "crosswalk"
-    },
-    {
       "player_id": "00-0038597",
       "sleeper_id": "9224",
       "name": "Chase Brown",
@@ -8417,18 +8405,6 @@
       "identity_only": true,
       "reason": "no_projection",
       "match": "crosswalk"
-    },
-    {
-      "player_id": "00-0041001",
-      "sleeper_id": null,
-      "name": null,
-      "team": "NO",
-      "position": null,
-      "bye": 8,
-      "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
-      "match": null
     },
     {
       "player_id": "00-0041004",
