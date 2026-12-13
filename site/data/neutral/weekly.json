@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 14,
   "data_through": "2026-wk13",
-  "generated_at": "2026-12-12T20:53:25+00:00",
-  "batch_id": "2026-12-12T20:53:25+00:00|2026-wk13|w14",
+  "generated_at": "2026-12-13T20:03:35+00:00",
+  "batch_id": "2026-12-13T20:03:35+00:00|2026-wk13|w14",
   "schema_version": 1,
   "kind": "neutral_weekly",
   "model": "transformer",
@@ -29342,75 +29342,6 @@
       }
     },
     {
-      "player_id": "00-0040311",
-      "name": "Theo Wease Jr.",
-      "team": "LAC",
-      "opponent": "LV",
-      "position": "WR",
-      "is_home": false,
-      "stat_quantiles": {
-        "p10": {
-          "passing_yards": -0.23967732906840222,
-          "passing_tds": -0.017613073201533935,
-          "passing_interceptions": -0.008966349693042192,
-          "carries": -0.03291761733558041,
-          "rushing_yards": -0.07716032536482498,
-          "rushing_tds": -0.01124151364986678,
-          "targets": 0.3199860304848343,
-          "receptions": 0.07586927556754652,
-          "receiving_yards": 0.7539452740294905,
-          "receiving_tds": -0.011600214478996895,
-          "fumbles_lost": -0.01813096213588744,
-          "passing_pick_sixes": 0.0
-        },
-        "p50": {
-          "passing_yards": -0.07822954654693604,
-          "passing_tds": -0.0019954100716859102,
-          "passing_interceptions": -0.0010265499586239457,
-          "carries": -0.004864916671067476,
-          "rushing_yards": -0.025412173941731453,
-          "rushing_tds": -0.0012287994613870978,
-          "targets": 1.298111915588379,
-          "receptions": 0.6957677006721497,
-          "receiving_yards": 5.5737457275390625,
-          "receiving_tds": 0.002883305074647069,
-          "fumbles_lost": -0.0034288347233086824,
-          "passing_pick_sixes": 0.0
-        },
-        "p90": {
-          "passing_yards": 0.22754146166535055,
-          "passing_tds": 0.007415713847936175,
-          "passing_interceptions": 0.005464284749275522,
-          "carries": 0.0570826685406536,
-          "rushing_yards": 0.10877053554044841,
-          "rushing_tds": 0.018468576608644916,
-          "targets": 3.4136404264150073,
-          "receptions": 2.3162769030605466,
-          "receiving_yards": 28.085848181189597,
-          "receiving_tds": 0.2536770759833261,
-          "fumbles_lost": 0.015083969742101268,
-          "passing_pick_sixes": 0.0
-        }
-      },
-      "points": {
-        "ppr": {
-          "p10": -0.11,
-          "p50": 1.26,
-          "p90": 6.86
-        },
-        "half_ppr": {
-          "p10": -0.15,
-          "p50": 0.91,
-          "p90": 5.7
-        },
-        "standard": {
-          "p10": -0.19,
-          "p50": 0.56,
-          "p90": 4.55
-        }
-      }
-    },
-    {
       "player_id": "00-0032392",
       "name": "Austin Hooper",
       "team": "ATL",
@@ -30856,6 +30787,75 @@
           "p10": -0.16,
           "p50": 0.39,
           "p90": 3.55
+        }
+      }
+    },
+    {
+      "player_id": "00-0035406",
+      "name": "Lil'Jordan Humphrey",
+      "team": "DEN",
+      "opponent": "NYJ",
+      "position": "WR",
+      "is_home": false,
+      "stat_quantiles": {
+        "p10": {
+          "passing_yards": -0.22943690732599498,
+          "passing_tds": -0.017382415729948697,
+          "passing_interceptions": -0.009422495462615255,
+          "carries": -0.02591472565270181,
+          "rushing_yards": -0.06508781790936291,
+          "rushing_tds": -0.011900417897659499,
+          "targets": 0.24195341621442523,
+          "receptions": 0.06110888087986943,
+          "receiving_yards": 0.541357798447649,
+          "receiving_tds": -0.011691916177161477,
+          "fumbles_lost": -0.017500107775008378,
+          "passing_pick_sixes": 0.0
+        },
+        "p50": {
+          "passing_yards": -0.045301515609025955,
+          "passing_tds": -0.002367687178775668,
+          "passing_interceptions": 0.0004803193733096123,
+          "carries": -0.006408861372619867,
+          "rushing_yards": -0.015487846918404102,
+          "rushing_tds": -0.0025891996920108795,
+          "targets": 1.0694565773010254,
+          "receptions": 0.5933741927146912,
+          "receiving_yards": 4.119950771331787,
+          "receiving_tds": 0.001880474272184074,
+          "fumbles_lost": -0.0027169578243047,
+          "passing_pick_sixes": 0.0
+        },
+        "p90": {
+          "passing_yards": 0.24844462118843386,
+          "passing_tds": 0.0074249775489303935,
+          "passing_interceptions": 0.005610709717673301,
+          "carries": 0.11133185490894594,
+          "rushing_yards": 0.24454571792209645,
+          "rushing_tds": 0.017654459792797905,
+          "targets": 2.9605054318019697,
+          "receptions": 2.078045348583072,
+          "receiving_yards": 23.457548209438343,
+          "receiving_tds": 0.20573137525892932,
+          "fumbles_lost": 0.015861058657282944,
+          "passing_pick_sixes": 0.0
+        }
+      },
+      "points": {
+        "ppr": {
+          "p10": -0.15,
+          "p50": 0.99,
+          "p90": 5.88
+        },
+        "half_ppr": {
+          "p10": -0.19,
+          "p50": 0.7,
+          "p90": 4.84
+        },
+        "standard": {
+          "p10": -0.22,
+          "p50": 0.4,
+          "p90": 3.8
         }
       }
     },
@@ -32650,75 +32650,6 @@
           "p10": -0.23,
           "p50": 0.3,
           "p90": 3.54
-        }
-      }
-    },
-    {
-      "player_id": "00-0041376",
-      "name": "Gregory Desrosiers",
-      "team": "NYG",
-      "opponent": "SEA",
-      "position": "RB",
-      "is_home": false,
-      "stat_quantiles": {
-        "p10": {
-          "passing_yards": -0.18850276339893077,
-          "passing_tds": -0.02064012625940249,
-          "passing_interceptions": -0.012835045781331086,
-          "carries": 0.408533481831864,
-          "rushing_yards": 0.8522445318703245,
-          "rushing_tds": -0.013503084605277018,
-          "targets": 0.13004224648608442,
-          "receptions": 0.053269357396892314,
-          "receiving_yards": 0.0861489270467975,
-          "receiving_tds": -0.011596221006925946,
-          "fumbles_lost": -0.014895241452076532,
-          "passing_pick_sixes": 0.0
-        },
-        "p50": {
-          "passing_yards": -0.009035468101501465,
-          "passing_tds": -0.0005305229569785297,
-          "passing_interceptions": 0.004184298682957888,
-          "carries": 1.472494125366211,
-          "rushing_yards": 4.286008834838867,
-          "rushing_tds": -0.0014387195697054267,
-          "targets": 0.44519689679145813,
-          "receptions": 0.2411540299654007,
-          "receiving_yards": 0.442760705947876,
-          "receiving_tds": 0.00026103947311639786,
-          "fumbles_lost": 0.0032829742413014174,
-          "passing_pick_sixes": 0.0
-        },
-        "p90": {
-          "passing_yards": 0.38398390730757903,
-          "passing_tds": 0.010755495701048667,
-          "passing_interceptions": 0.008618185527460728,
-          "carries": 5.285903321079232,
-          "rushing_yards": 22.696607501294352,
-          "rushing_tds": 0.16156371174729633,
-          "targets": 1.6249258560692112,
-          "receptions": 1.3571930236839762,
-          "receiving_yards": 9.326298605285075,
-          "receiving_tds": 0.07398210257514815,
-          "fumbles_lost": 0.01997723607335139,
-          "passing_pick_sixes": 0.0
-        }
-      },
-      "points": {
-        "ppr": {
-          "p10": -0.15,
-          "p50": 0.69,
-          "p90": 6.09
-        },
-        "half_ppr": {
-          "p10": -0.18,
-          "p50": 0.57,
-          "p90": 5.41
-        },
-        "standard": {
-          "p10": -0.2,
-          "p50": 0.45,
-          "p90": 4.73
         }
       }
     },
@@ -40447,75 +40378,6 @@
           "p10": -0.29,
           "p50": 0.01,
           "p90": 2.22
-        }
-      }
-    },
-    {
-      "player_id": "00-0038590",
-      "name": "Justin Shorter",
-      "team": "PHI",
-      "opponent": "IND",
-      "position": "TE",
-      "is_home": true,
-      "stat_quantiles": {
-        "p10": {
-          "passing_yards": -0.2510258769555242,
-          "passing_tds": -0.01691523643387368,
-          "passing_interceptions": -0.01112189677611965,
-          "carries": -0.03200864285826547,
-          "rushing_yards": -0.07199936034229576,
-          "rushing_tds": -0.01317669974094813,
-          "targets": 0.04499616415141819,
-          "receptions": -4.916145184438725e-05,
-          "receiving_yards": 0.0023205075426715738,
-          "receiving_tds": -0.0122789444963872,
-          "fumbles_lost": -0.01897118579238459,
-          "passing_pick_sixes": 0.0
-        },
-        "p50": {
-          "passing_yards": -0.08851415663957596,
-          "passing_tds": -0.002786090597510338,
-          "passing_interceptions": 0.0019372034585103393,
-          "carries": -0.010687245987355709,
-          "rushing_yards": -0.04116111621260643,
-          "rushing_tds": -0.0008337211911566556,
-          "targets": 0.21711845695972443,
-          "receptions": 0.12893059849739075,
-          "receiving_yards": 0.22876407206058502,
-          "receiving_tds": -0.00030074952519498765,
-          "fumbles_lost": -0.001571051892824471,
-          "passing_pick_sixes": 0.0
-        },
-        "p90": {
-          "passing_yards": 0.3255102222508679,
-          "passing_tds": 0.011302391811729762,
-          "passing_interceptions": 0.006223372596116869,
-          "carries": 0.19798796981272826,
-          "rushing_yards": 0.48944345240099274,
-          "rushing_tds": 0.019789235416463713,
-          "targets": 1.2029934933310145,
-          "receptions": 0.9800436357153579,
-          "receiving_yards": 8.763256442117836,
-          "receiving_tds": 0.10659825106072773,
-          "fumbles_lost": 0.018434470347544085,
-          "passing_pick_sixes": 0.0
-        }
-      },
-      "points": {
-        "ppr": {
-          "p10": -0.29,
-          "p50": 0.13,
-          "p90": 2.78
-        },
-        "half_ppr": {
-          "p10": -0.29,
-          "p50": 0.06,
-          "p90": 2.29
-        },
-        "standard": {
-          "p10": -0.29,
-          "p50": -0.0,
-          "p90": 1.8
         }
       }
     },
