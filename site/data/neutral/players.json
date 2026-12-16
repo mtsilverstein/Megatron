@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 15,
   "data_through": "2026-wk14",
-  "generated_at": "2026-12-16T01:22:36+00:00",
-  "batch_id": "2026-12-16T01:22:36+00:00|2026-wk14|w15",
+  "generated_at": "2026-12-16T16:07:59+00:00",
+  "batch_id": "2026-12-16T16:07:59+00:00|2026-wk14|w15",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -14,8 +14,8 @@
   "crosswalk": {
     "matched_gsis": 134,
     "matched_crosswalk": 538,
-    "matched_name": 8,
-    "unmatched": 2
+    "matched_name": 9,
+    "unmatched": 1
   },
   "players": [
     {
@@ -5972,15 +5972,15 @@
     },
     {
       "player_id": "00-0039843",
-      "sleeper_id": null,
+      "sleeper_id": "12267",
       "name": "Qadir Ismail",
       "team": "CHI",
       "position": "TE",
       "bye": 10,
       "ecr": null,
-      "identity_only": true,
-      "reason": "no_catalog_match",
-      "match": null
+      "identity_only": false,
+      "reason": null,
+      "match": "name"
     },
     {
       "player_id": "00-0039847",
