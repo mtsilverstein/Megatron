@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:29:09+00:00",
+  "generated_at": "2026-12-17T11:47:58+00:00",
   "data_through": "2026-wk14",
   "season": 2026,
   "week": 15,
@@ -23077,93 +23077,6 @@
       }
     },
     {
-      "player_id": "00-0038098",
-      "name": "Pierre Strong",
-      "team": "GB",
-      "opponent": "MIA",
-      "position": "RB",
-      "is_home": true,
-      "points": {
-        "ppr": {
-          "p10": 1.0,
-          "p50": 3.61,
-          "p90": 13.89
-        },
-        "half_ppr": {
-          "p10": 0.78,
-          "p50": 2.92,
-          "p90": 12.32
-        },
-        "standard": {
-          "p10": 0.56,
-          "p50": 2.24,
-          "p90": 10.74
-        },
-        "league": {
-          "p10": 0.94,
-          "p50": 3.61,
-          "p90": 13.91
-        }
-      },
-      "stat_quantiles": {
-        "p10": {
-          "passing_yards": -0.14252280262474962,
-          "passing_tds": -0.02681525645970254,
-          "passing_interceptions": -0.012794324680300301,
-          "carries": 2.0724058660689213,
-          "rushing_yards": 6.270886261224266,
-          "rushing_tds": -0.010260760360130149,
-          "targets": 0.7742797023000179,
-          "receptions": 0.44094228630670484,
-          "receiving_yards": 2.2454310802070587,
-          "receiving_tds": -0.008020994255149821,
-          "fumbles_lost": -0.014809340346593237,
-          "passing_pick_sixes": 0.0
-        },
-        "p50": {
-          "passing_yards": 0.04573172703385353,
-          "passing_tds": 0.0004221734998282045,
-          "passing_interceptions": 0.0029770098626613617,
-          "carries": 4.338287830352783,
-          "rushing_yards": 15.59875202178955,
-          "rushing_tds": -0.003086598590016365,
-          "targets": 1.9655036926269531,
-          "receptions": 1.3638262748718262,
-          "receiving_yards": 7.013021469116211,
-          "receiving_tds": 0.0013567953137680888,
-          "fumbles_lost": 0.0028631824534386396,
-          "passing_pick_sixes": 0.0
-        },
-        "p90": {
-          "passing_yards": 0.41776956143536204,
-          "passing_tds": 0.010034075205194726,
-          "passing_interceptions": 0.009656682724337201,
-          "carries": 9.284255742887595,
-          "rushing_yards": 42.66612678955744,
-          "rushing_tds": 0.40035440417106827,
-          "targets": 3.9312850249557556,
-          "receptions": 3.1502698379584544,
-          "receiving_yards": 25.029665820912044,
-          "receiving_tds": 0.24336040651862323,
-          "fumbles_lost": 0.027108917477296823,
-          "passing_pick_sixes": 0.0
-        }
-      },
-      "stats_p50": {
-        "passing_yards": 0.05,
-        "passing_tds": 0.0,
-        "passing_interceptions": 0.0,
-        "carries": 4.34,
-        "rushing_yards": 15.6,
-        "rushing_tds": -0.0,
-        "targets": 1.97,
-        "receptions": 1.36,
-        "receiving_yards": 7.01,
-        "receiving_tds": 0.0,
-        "fumbles_lost": 0.0
-      }
-    },
-    {
       "player_id": "00-0039894",
       "name": "Xavier Worthy",
       "team": "KC",
@@ -32473,6 +32386,93 @@
       }
     },
     {
+      "player_id": "00-0034418",
+      "name": "Cedrick Wilson Jr.",
+      "team": "DET",
+      "opponent": "MIN",
+      "position": "WR",
+      "is_home": false,
+      "points": {
+        "ppr": {
+          "p10": 0.02,
+          "p50": 2.04,
+          "p90": 8.74
+        },
+        "half_ppr": {
+          "p10": -0.05,
+          "p50": 1.5,
+          "p90": 7.33
+        },
+        "standard": {
+          "p10": -0.13,
+          "p50": 0.95,
+          "p90": 5.92
+        },
+        "league": {
+          "p10": -0.02,
+          "p50": 2.04,
+          "p90": 8.75
+        }
+      },
+      "stat_quantiles": {
+        "p10": {
+          "passing_yards": -0.21827020086704785,
+          "passing_tds": -0.01730110839308746,
+          "passing_interceptions": -0.007227756080926975,
+          "carries": -0.028975395607272136,
+          "rushing_yards": -0.07341643829135114,
+          "rushing_tds": -0.011067853065246075,
+          "targets": 0.581622933214966,
+          "receptions": 0.14423478602968132,
+          "receiving_yards": 1.3115232879909797,
+          "receiving_tds": -0.01051484349614712,
+          "fumbles_lost": -0.018111776176566285,
+          "passing_pick_sixes": 0.0
+        },
+        "p50": {
+          "passing_yards": -0.06804598122835159,
+          "passing_tds": -0.0034800078719854355,
+          "passing_interceptions": -0.0013351434608921409,
+          "carries": -0.004151954781264067,
+          "rushing_yards": -0.0100626889616251,
+          "rushing_tds": -0.0011126771569252014,
+          "targets": 1.8544563055038452,
+          "receptions": 1.0904345512390137,
+          "receiving_yards": 9.509739875793457,
+          "receiving_tds": 0.0036225689109414816,
+          "fumbles_lost": -0.001178208738565445,
+          "passing_pick_sixes": 0.0
+        },
+        "p90": {
+          "passing_yards": 0.16836933717097569,
+          "passing_tds": 0.007342846077046444,
+          "passing_interceptions": 0.005075044354968321,
+          "carries": 0.08185896985926014,
+          "rushing_yards": 0.16033766805357122,
+          "rushing_tds": 0.018563801172529842,
+          "targets": 4.122959077372972,
+          "receptions": 2.8209151995292476,
+          "receiving_yards": 33.29461234609351,
+          "receiving_tds": 0.39550727102261246,
+          "fumbles_lost": 0.016459770118205003,
+          "passing_pick_sixes": 0.0
+        }
+      },
+      "stats_p50": {
+        "passing_yards": -0.07,
+        "passing_tds": -0.0,
+        "passing_interceptions": -0.0,
+        "carries": -0.0,
+        "rushing_yards": -0.01,
+        "rushing_tds": -0.0,
+        "targets": 1.85,
+        "receptions": 1.09,
+        "receiving_yards": 9.51,
+        "receiving_tds": 0.0,
+        "fumbles_lost": -0.0
+      }
+    },
+    {
       "player_id": "00-0037614",
       "name": "John Metchie III",
       "team": "CAR",
@@ -36209,6 +36209,93 @@
         "targets": 1.51,
         "receptions": 0.94,
         "receiving_yards": 7.12,
+        "receiving_tds": 0.0,
+        "fumbles_lost": -0.0
+      }
+    },
+    {
+      "player_id": "00-0040311",
+      "name": "Theo Wease Jr.",
+      "team": "LAC",
+      "opponent": "SF",
+      "position": "WR",
+      "is_home": true,
+      "points": {
+        "ppr": {
+          "p10": -0.06,
+          "p50": 1.65,
+          "p90": 8.12
+        },
+        "half_ppr": {
+          "p10": -0.11,
+          "p50": 1.23,
+          "p90": 6.84
+        },
+        "standard": {
+          "p10": -0.16,
+          "p50": 0.81,
+          "p90": 5.56
+        },
+        "league": {
+          "p10": -0.09,
+          "p50": 1.65,
+          "p90": 8.13
+        }
+      },
+      "stat_quantiles": {
+        "p10": {
+          "passing_yards": -0.21682488928330468,
+          "passing_tds": -0.017987319885926556,
+          "passing_interceptions": -0.008330228343822257,
+          "carries": -0.035252740976105534,
+          "rushing_yards": -0.09022088281114793,
+          "rushing_tds": -0.010707115495839581,
+          "targets": 0.4500375227448927,
+          "receptions": 0.09852005786292573,
+          "receiving_yards": 1.0816825141197484,
+          "receiving_tds": -0.011506249357517095,
+          "fumbles_lost": -0.018856114933848644,
+          "passing_pick_sixes": 0.0
+        },
+        "p50": {
+          "passing_yards": -0.08323507755994797,
+          "passing_tds": -0.0018311484018340707,
+          "passing_interceptions": -0.0016948009142652154,
+          "carries": -0.003056467743590474,
+          "rushing_yards": -0.02369038015604019,
+          "rushing_tds": -0.0006544838543049991,
+          "targets": 1.594125747680664,
+          "receptions": 0.8465325236320496,
+          "receiving_yards": 7.913633346557617,
+          "receiving_tds": 0.0036905163433402777,
+          "fumbles_lost": -0.003229590365663171,
+          "passing_pick_sixes": 0.0
+        },
+        "p90": {
+          "passing_yards": 0.19261480460429148,
+          "passing_tds": 0.005740426417518694,
+          "passing_interceptions": 0.005320508544599656,
+          "carries": 0.035755791783129605,
+          "rushing_yards": 0.09132013412541919,
+          "rushing_tds": 0.018775352839069625,
+          "targets": 3.907980122739234,
+          "receptions": 2.566431496362518,
+          "receiving_yards": 33.59045908974521,
+          "receiving_tds": 0.33163232009092614,
+          "fumbles_lost": 0.015015832147742311,
+          "passing_pick_sixes": 0.0
+        }
+      },
+      "stats_p50": {
+        "passing_yards": -0.08,
+        "passing_tds": -0.0,
+        "passing_interceptions": -0.0,
+        "carries": -0.0,
+        "rushing_yards": -0.02,
+        "rushing_tds": -0.0,
+        "targets": 1.59,
+        "receptions": 0.85,
+        "receiving_yards": 7.91,
         "receiving_tds": 0.0,
         "fumbles_lost": -0.0
       }
@@ -43957,6 +44044,93 @@
       }
     },
     {
+      "player_id": "00-0038465",
+      "name": "Malik Heath",
+      "team": "WAS",
+      "opponent": "ATL",
+      "position": "WR",
+      "is_home": true,
+      "points": {
+        "ppr": {
+          "p10": -0.17,
+          "p50": 0.82,
+          "p90": 5.57
+        },
+        "half_ppr": {
+          "p10": -0.2,
+          "p50": 0.58,
+          "p90": 4.6
+        },
+        "standard": {
+          "p10": -0.22,
+          "p50": 0.34,
+          "p90": 3.62
+        },
+        "league": {
+          "p10": -0.21,
+          "p50": 0.82,
+          "p90": 5.59
+        }
+      },
+      "stat_quantiles": {
+        "p10": {
+          "passing_yards": -0.22202413651856112,
+          "passing_tds": -0.01753179948826894,
+          "passing_interceptions": -0.009262179088044886,
+          "carries": -0.029539843186582704,
+          "rushing_yards": -0.06411270553681303,
+          "rushing_tds": -0.011388687202212006,
+          "targets": 0.19158321178283977,
+          "receptions": 0.04297472737831498,
+          "receiving_yards": 0.4798751436958071,
+          "receiving_tds": -0.011407931568923835,
+          "fumbles_lost": -0.01717867982711574,
+          "passing_pick_sixes": 0.0
+        },
+        "p50": {
+          "passing_yards": -0.04901887848973274,
+          "passing_tds": -0.0025792568922042847,
+          "passing_interceptions": 0.0008770918357186019,
+          "carries": -0.0031163084786385298,
+          "rushing_yards": -0.011443366296589375,
+          "rushing_tds": -0.0017182119190692902,
+          "targets": 0.9561653137207031,
+          "receptions": 0.48288097977638245,
+          "receiving_yards": 3.5020854473114014,
+          "receiving_tds": 0.0018448042683303356,
+          "fumbles_lost": -0.0025917720049619675,
+          "passing_pick_sixes": 0.0
+        },
+        "p90": {
+          "passing_yards": 0.24843893424105284,
+          "passing_tds": 0.0074083415866754605,
+          "passing_interceptions": 0.005475149569924218,
+          "carries": 0.08437425505990116,
+          "rushing_yards": 0.18015627745405646,
+          "rushing_tds": 0.017187415964015743,
+          "targets": 2.8643744457901077,
+          "receptions": 1.9525036349039375,
+          "receiving_yards": 23.361890892561462,
+          "receiving_tds": 0.1786747020150326,
+          "fumbles_lost": 0.015704906752719777,
+          "passing_pick_sixes": 0.0
+        }
+      },
+      "stats_p50": {
+        "passing_yards": -0.05,
+        "passing_tds": -0.0,
+        "passing_interceptions": 0.0,
+        "carries": -0.0,
+        "rushing_yards": -0.01,
+        "rushing_tds": -0.0,
+        "targets": 0.96,
+        "receptions": 0.48,
+        "receiving_yards": 3.5,
+        "receiving_tds": 0.0,
+        "fumbles_lost": -0.0
+      }
+    },
+    {
       "player_id": "00-0033757",
       "name": "Robert Tonyan",
       "team": "PIT",
@@ -45090,86 +45264,86 @@
     {
       "player_id": "00-0040586",
       "name": "Jaydon Blue",
-      "team": "PHI",
-      "opponent": "SEA",
+      "team": "NO",
+      "opponent": "TB",
       "position": "RB",
-      "is_home": true,
+      "is_home": false,
       "points": {
         "ppr": {
           "p10": -0.15,
-          "p50": 0.71,
-          "p90": 6.3
+          "p50": 0.7,
+          "p90": 6.23
         },
         "half_ppr": {
-          "p10": -0.16,
+          "p10": -0.17,
           "p50": 0.62,
-          "p90": 5.68
+          "p90": 5.62
         },
         "standard": {
-          "p10": -0.18,
+          "p10": -0.19,
           "p50": 0.53,
-          "p90": 5.07
+          "p90": 5.02
         },
         "league": {
-          "p10": -0.19,
-          "p50": 0.71,
-          "p90": 6.32
+          "p10": -0.2,
+          "p50": 0.7,
+          "p90": 6.25
         }
       },
       "stat_quantiles": {
         "p10": {
-          "passing_yards": -0.1945995589360085,
-          "passing_tds": -0.020852799127093646,
-          "passing_interceptions": -0.01263970833475114,
-          "carries": 0.5074253585058559,
-          "rushing_yards": 1.1385289108122776,
-          "rushing_tds": -0.01392376790929768,
-          "targets": 0.1131095011989974,
-          "receptions": 0.035007724009086166,
-          "receiving_yards": 0.09169450655664751,
-          "receiving_tds": -0.011496234865097921,
-          "fumbles_lost": -0.01529488457083578,
+          "passing_yards": -0.21148679368183937,
+          "passing_tds": -0.02293311375605907,
+          "passing_interceptions": -0.013377692055417056,
+          "carries": 0.5123900069287168,
+          "rushing_yards": 1.1854979134421915,
+          "rushing_tds": -0.013924473201372595,
+          "targets": 0.11548577756532508,
+          "receptions": 0.03219891876299952,
+          "receiving_yards": 0.09247101899135068,
+          "receiving_tds": -0.011897734837122911,
+          "fumbles_lost": -0.014957121637495619,
           "passing_pick_sixes": 0.0
         },
         "p50": {
-          "passing_yards": -0.014360547065734863,
-          "passing_tds": -5.8344874560134485e-05,
-          "passing_interceptions": 0.004832693375647068,
-          "carries": 1.693910002708435,
-          "rushing_yards": 5.061761379241943,
-          "rushing_tds": -0.002012378303334117,
-          "targets": 0.35686469078063965,
-          "receptions": 0.186195507645607,
-          "receiving_yards": 0.4762193262577057,
-          "receiving_tds": 0.000409204832976684,
-          "fumbles_lost": 0.003780818311497569,
+          "passing_yards": -0.03530527278780937,
+          "passing_tds": -0.0004439832118805498,
+          "passing_interceptions": 0.004384320694953203,
+          "carries": 1.6898289918899536,
+          "rushing_yards": 5.109954357147217,
+          "rushing_tds": -0.0016102815279737115,
+          "targets": 0.35653451085090637,
+          "receptions": 0.17493732273578644,
+          "receiving_yards": 0.452217698097229,
+          "receiving_tds": 0.00020398106426000595,
+          "fumbles_lost": 0.0037279354874044657,
           "passing_pick_sixes": 0.0
         },
         "p90": {
-          "passing_yards": 0.42569759561218845,
-          "passing_tds": 0.012966280914990247,
-          "passing_interceptions": 0.008531581744291833,
-          "carries": 5.805158009944336,
-          "rushing_yards": 25.113811038689903,
-          "rushing_tds": 0.1848092186504937,
-          "targets": 1.4463623736164841,
-          "receptions": 1.2229797725067577,
-          "receiving_yards": 8.360327187288334,
-          "receiving_tds": 0.08204126100638298,
-          "fumbles_lost": 0.021769519923922787,
+          "passing_yards": 0.38111164983032886,
+          "passing_tds": 0.012156658318924485,
+          "passing_interceptions": 0.008709717290367278,
+          "carries": 5.724675921661074,
+          "rushing_yards": 24.826543735076143,
+          "rushing_tds": 0.18366944378086547,
+          "targets": 1.4561362578944816,
+          "receptions": 1.211760307761935,
+          "receiving_yards": 8.408365210416719,
+          "receiving_tds": 0.07863185070523437,
+          "fumbles_lost": 0.02036277806838399,
           "passing_pick_sixes": 0.0
         }
       },
       "stats_p50": {
-        "passing_yards": -0.01,
+        "passing_yards": -0.04,
         "passing_tds": -0.0,
         "passing_interceptions": 0.0,
         "carries": 1.69,
-        "rushing_yards": 5.06,
+        "rushing_yards": 5.11,
         "rushing_tds": -0.0,
         "targets": 0.36,
-        "receptions": 0.19,
-        "receiving_yards": 0.48,
+        "receptions": 0.17,
+        "receiving_yards": 0.45,
         "receiving_tds": 0.0,
         "fumbles_lost": 0.0
       }
@@ -50569,6 +50743,93 @@
       }
     },
     {
+      "player_id": "00-0041314",
+      "name": "Tanner Arkin",
+      "team": "GB",
+      "opponent": "MIA",
+      "position": "TE",
+      "is_home": true,
+      "points": {
+        "ppr": {
+          "p10": -0.22,
+          "p50": 0.3,
+          "p90": 3.56
+        },
+        "half_ppr": {
+          "p10": -0.24,
+          "p50": 0.18,
+          "p90": 2.9
+        },
+        "standard": {
+          "p10": -0.25,
+          "p50": 0.05,
+          "p90": 2.23
+        },
+        "league": {
+          "p10": -0.26,
+          "p50": 0.3,
+          "p90": 3.58
+        }
+      },
+      "stat_quantiles": {
+        "p10": {
+          "passing_yards": -0.2596812945082859,
+          "passing_tds": -0.01592344130563255,
+          "passing_interceptions": -0.009962348488786079,
+          "carries": -0.029866550890841014,
+          "rushing_yards": -0.06486488293218726,
+          "rushing_tds": -0.011952795125081017,
+          "targets": 0.08318830014585432,
+          "receptions": 0.024520738648110496,
+          "receiving_yards": 0.12005613999929066,
+          "receiving_tds": -0.010899046870289286,
+          "fumbles_lost": -0.017579320080156335,
+          "passing_pick_sixes": 0.0
+        },
+        "p50": {
+          "passing_yards": -0.1033005490899086,
+          "passing_tds": -0.0031636233907192945,
+          "passing_interceptions": 0.0013349453220143914,
+          "carries": -0.00208747829310596,
+          "rushing_yards": -0.02568255178630352,
+          "rushing_tds": -0.0018605366349220276,
+          "targets": 0.4664583206176758,
+          "receptions": 0.25727853178977966,
+          "receiving_yards": 0.7446040511131287,
+          "receiving_tds": 0.00037321881973184645,
+          "fumbles_lost": -0.0017651530215516686,
+          "passing_pick_sixes": 0.0
+        },
+        "p90": {
+          "passing_yards": 0.2544198438840253,
+          "passing_tds": 0.008898657503021212,
+          "passing_interceptions": 0.004918875303740286,
+          "carries": 0.0819877280175263,
+          "rushing_yards": 0.14453070628650266,
+          "rushing_tds": 0.01844226052463044,
+          "targets": 1.7277009930808518,
+          "receptions": 1.3295380069924434,
+          "receiving_yards": 13.008198069824914,
+          "receiving_tds": 0.11743087753647341,
+          "fumbles_lost": 0.016831590360435356,
+          "passing_pick_sixes": 0.0
+        }
+      },
+      "stats_p50": {
+        "passing_yards": -0.1,
+        "passing_tds": -0.0,
+        "passing_interceptions": 0.0,
+        "carries": -0.0,
+        "rushing_yards": -0.03,
+        "rushing_tds": -0.0,
+        "targets": 0.47,
+        "receptions": 0.26,
+        "receiving_yards": 0.74,
+        "receiving_tds": 0.0,
+        "fumbles_lost": -0.0
+      }
+    },
+    {
       "player_id": "00-0037093",
       "name": "Dareke Young",
       "team": "LV",
@@ -50914,93 +51175,6 @@
         "receiving_yards": 0.35,
         "receiving_tds": 0.0,
         "fumbles_lost": 0.0
-      }
-    },
-    {
-      "player_id": "00-0041314",
-      "name": "Tanner Arkin",
-      "team": "NE",
-      "opponent": "KC",
-      "position": "TE",
-      "is_home": false,
-      "points": {
-        "ppr": {
-          "p10": -0.24,
-          "p50": 0.27,
-          "p90": 3.43
-        },
-        "half_ppr": {
-          "p10": -0.25,
-          "p50": 0.15,
-          "p90": 2.78
-        },
-        "standard": {
-          "p10": -0.26,
-          "p50": 0.03,
-          "p90": 2.13
-        },
-        "league": {
-          "p10": -0.27,
-          "p50": 0.27,
-          "p90": 3.44
-        }
-      },
-      "stat_quantiles": {
-        "p10": {
-          "passing_yards": -0.2702964287357491,
-          "passing_tds": -0.016082468101338423,
-          "passing_interceptions": -0.010374799926545063,
-          "carries": -0.030931368964775,
-          "rushing_yards": -0.06368717545378308,
-          "rushing_tds": -0.012367646649509224,
-          "targets": 0.07559388506580006,
-          "receptions": 0.022232556410308246,
-          "receiving_yards": 0.07370195733843143,
-          "receiving_tds": -0.011024708008255054,
-          "fumbles_lost": -0.018314047931643113,
-          "passing_pick_sixes": 0.0
-        },
-        "p50": {
-          "passing_yards": -0.12125451117753983,
-          "passing_tds": -0.0030978659633547068,
-          "passing_interceptions": 0.0016388377407565713,
-          "carries": -0.008605114184319973,
-          "rushing_yards": -0.03163790702819824,
-          "rushing_tds": -0.0019624270498752594,
-          "targets": 0.440488338470459,
-          "receptions": 0.2457362860441208,
-          "receiving_yards": 0.5487807393074036,
-          "receiving_tds": 0.0005535846576094627,
-          "fumbles_lost": -0.002016901969909668,
-          "passing_pick_sixes": 0.0
-        },
-        "p90": {
-          "passing_yards": 0.2545328382347263,
-          "passing_tds": 0.00975667573948158,
-          "passing_interceptions": 0.004957236414307287,
-          "carries": 0.09248923165162148,
-          "rushing_yards": 0.16162423165580408,
-          "rushing_tds": 0.01964818126731932,
-          "targets": 1.6647641796634893,
-          "receptions": 1.293140487113206,
-          "receiving_yards": 12.077649114882291,
-          "receiving_tds": 0.11394275122332997,
-          "fumbles_lost": 0.016995224740279535,
-          "passing_pick_sixes": 0.0
-        }
-      },
-      "stats_p50": {
-        "passing_yards": -0.12,
-        "passing_tds": -0.0,
-        "passing_interceptions": 0.0,
-        "carries": -0.01,
-        "rushing_yards": -0.03,
-        "rushing_tds": -0.0,
-        "targets": 0.44,
-        "receptions": 0.25,
-        "receiving_yards": 0.55,
-        "receiving_tds": 0.0,
-        "fumbles_lost": -0.0
       }
     },
     {
@@ -57437,6 +57611,93 @@
         "targets": 0.08,
         "receptions": 0.04,
         "receiving_yards": 0.2,
+        "receiving_tds": 0.0,
+        "fumbles_lost": -0.0
+      }
+    },
+    {
+      "player_id": "00-0038492",
+      "name": "Jason Brownlee",
+      "team": "LV",
+      "opponent": "DEN",
+      "position": "WR",
+      "is_home": true,
+      "points": {
+        "ppr": {
+          "p10": -0.34,
+          "p50": 0.04,
+          "p90": 3.05
+        },
+        "half_ppr": {
+          "p10": -0.32,
+          "p50": 0.02,
+          "p90": 2.52
+        },
+        "standard": {
+          "p10": -0.31,
+          "p50": -0.01,
+          "p90": 1.99
+        },
+        "league": {
+          "p10": -0.37,
+          "p50": 0.04,
+          "p90": 3.07
+        }
+      },
+      "stat_quantiles": {
+        "p10": {
+          "passing_yards": -0.25378910952633404,
+          "passing_tds": -0.01879894208729399,
+          "passing_interceptions": -0.011914520278220597,
+          "carries": -0.03092083460043632,
+          "rushing_yards": -0.07331192224820382,
+          "rushing_tds": -0.013617828268202764,
+          "targets": -0.002815931093916646,
+          "receptions": -0.026869788108621062,
+          "receiving_yards": -0.06287572474239678,
+          "receiving_tds": -0.0138536855670372,
+          "fumbles_lost": -0.019063355605938304,
+          "passing_pick_sixes": 0.0
+        },
+        "p50": {
+          "passing_yards": -0.07726200670003891,
+          "passing_tds": -0.001989473355934024,
+          "passing_interceptions": 0.0026603087317198515,
+          "carries": -0.007441258057951927,
+          "rushing_yards": -0.03279292955994606,
+          "rushing_tds": -0.0018822923302650452,
+          "targets": 0.23980458080768585,
+          "receptions": 0.049961935728788376,
+          "receiving_yards": 0.17124508321285248,
+          "receiving_tds": 0.0003042813914362341,
+          "fumbles_lost": -0.0020930615719407797,
+          "passing_pick_sixes": 0.0
+        },
+        "p90": {
+          "passing_yards": 0.2894095140907155,
+          "passing_tds": 0.010532601663429779,
+          "passing_interceptions": 0.005871651672383683,
+          "carries": 0.2539734131317806,
+          "rushing_yards": 0.6702317500803746,
+          "rushing_tds": 0.019680623955912958,
+          "targets": 1.5295760197953088,
+          "receptions": 1.0584807762810848,
+          "receiving_yards": 12.529576320153586,
+          "receiving_tds": 0.07310008196945417,
+          "fumbles_lost": 0.017323534638246665,
+          "passing_pick_sixes": 0.0
+        }
+      },
+      "stats_p50": {
+        "passing_yards": -0.08,
+        "passing_tds": -0.0,
+        "passing_interceptions": 0.0,
+        "carries": -0.01,
+        "rushing_yards": -0.03,
+        "rushing_tds": -0.0,
+        "targets": 0.24,
+        "receptions": 0.05,
+        "receiving_yards": 0.17,
         "receiving_tds": 0.0,
         "fumbles_lost": -0.0
       }

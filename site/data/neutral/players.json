@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 15,
   "data_through": "2026-wk14",
-  "generated_at": "2026-12-16T23:29:09+00:00",
-  "batch_id": "2026-12-16T23:29:09+00:00|2026-wk14|w15",
+  "generated_at": "2026-12-17T11:47:58+00:00",
+  "batch_id": "2026-12-17T11:47:58+00:00|2026-wk14|w15",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -12,8 +12,8 @@
     "scoring": "PPR"
   },
   "crosswalk": {
-    "matched_gsis": 134,
-    "matched_crosswalk": 538,
+    "matched_gsis": 135,
+    "matched_crosswalk": 540,
     "matched_name": 9,
     "unmatched": 1
   },
@@ -964,6 +964,18 @@
       "ecr": null,
       "identity_only": true,
       "reason": "team_disagrees",
+      "match": "gsis"
+    },
+    {
+      "player_id": "00-0034418",
+      "sleeper_id": "5113",
+      "name": "Cedrick Wilson Jr.",
+      "team": "DET",
+      "position": "WR",
+      "bye": 6,
+      "ecr": null,
+      "identity_only": false,
+      "reason": null,
       "match": "gsis"
     },
     {
@@ -3739,18 +3751,6 @@
       "match": "crosswalk"
     },
     {
-      "player_id": "00-0038098",
-      "sleeper_id": "8116",
-      "name": "Pierre Strong Jr.",
-      "team": "GB",
-      "position": "RB",
-      "bye": 11,
-      "ecr": 512,
-      "identity_only": true,
-      "reason": "team_disagrees",
-      "match": "crosswalk"
-    },
-    {
       "player_id": "00-0038102",
       "sleeper_id": "8160",
       "name": "Kenny Pickett",
@@ -4039,6 +4039,18 @@
       "match": "crosswalk"
     },
     {
+      "player_id": "00-0038465",
+      "sleeper_id": "11210",
+      "name": "Malik Heath",
+      "team": "WAS",
+      "position": "WR",
+      "bye": 7,
+      "ecr": null,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
+    },
+    {
       "player_id": "00-0038476",
       "sleeper_id": "11292",
       "name": "Tommy DeVito",
@@ -4069,6 +4081,18 @@
       "team": "KC",
       "position": "RB",
       "bye": 5,
+      "ecr": null,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0038492",
+      "sleeper_id": "11311",
+      "name": "Jason Brownlee",
+      "team": "LV",
+      "position": "WR",
+      "bye": 13,
       "ecr": null,
       "identity_only": false,
       "reason": null,
@@ -5153,6 +5177,18 @@
       "identity_only": false,
       "reason": null,
       "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0039275",
+      "sleeper_id": null,
+      "name": null,
+      "team": "CAR",
+      "position": null,
+      "bye": 5,
+      "ecr": null,
+      "identity_only": true,
+      "reason": "no_projection",
+      "match": null
     },
     {
       "player_id": "00-0039299",
@@ -7015,6 +7051,18 @@
       "match": null
     },
     {
+      "player_id": "00-0040311",
+      "sleeper_id": "12860",
+      "name": "Theo Wease Jr.",
+      "team": "LAC",
+      "position": "WR",
+      "bye": 7,
+      "ecr": 495,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
+    },
+    {
       "player_id": "00-0040323",
       "sleeper_id": null,
       "name": null,
@@ -7097,6 +7145,18 @@
       "identity_only": true,
       "reason": "no_projection",
       "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0040387",
+      "sleeper_id": null,
+      "name": null,
+      "team": "LA",
+      "position": null,
+      "bye": 11,
+      "ecr": null,
+      "identity_only": true,
+      "reason": "no_projection",
+      "match": null
     },
     {
       "player_id": "00-0040390",
@@ -7534,12 +7594,12 @@
       "player_id": "00-0040586",
       "sleeper_id": "12457",
       "name": "Jaydon Blue",
-      "team": "PHI",
+      "team": "NO",
       "position": "RB",
-      "bye": 10,
+      "bye": 8,
       "ecr": 305,
-      "identity_only": true,
-      "reason": "team_disagrees",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
@@ -8395,6 +8455,18 @@
       "match": null
     },
     {
+      "player_id": "00-0040974",
+      "sleeper_id": null,
+      "name": null,
+      "team": "NE",
+      "position": null,
+      "bye": 11,
+      "ecr": null,
+      "identity_only": true,
+      "reason": "no_projection",
+      "match": null
+    },
+    {
       "player_id": "00-0040981",
       "sleeper_id": "13350",
       "name": "Joe Fagnano",
@@ -9103,6 +9175,18 @@
       "match": null
     },
     {
+      "player_id": "00-0041246",
+      "sleeper_id": null,
+      "name": null,
+      "team": "MIN",
+      "position": null,
+      "bye": 6,
+      "ecr": null,
+      "identity_only": true,
+      "reason": "no_projection",
+      "match": null
+    },
+    {
       "player_id": "00-0041248",
       "sleeper_id": "13318",
       "name": "Noah Thomas",
@@ -9247,6 +9331,18 @@
       "match": null
     },
     {
+      "player_id": "00-0041307",
+      "sleeper_id": null,
+      "name": null,
+      "team": "HOU",
+      "position": null,
+      "bye": 8,
+      "ecr": null,
+      "identity_only": true,
+      "reason": "no_projection",
+      "match": null
+    },
+    {
       "player_id": "00-0041309",
       "sleeper_id": null,
       "name": null,
@@ -9274,12 +9370,12 @@
       "player_id": "00-0041314",
       "sleeper_id": "13827",
       "name": "Tanner Arkin",
-      "team": "NE",
+      "team": "GB",
       "position": "TE",
       "bye": 11,
       "ecr": null,
-      "identity_only": true,
-      "reason": "team_disagrees",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
