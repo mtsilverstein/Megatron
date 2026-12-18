@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 15,
   "data_through": "2026-wk14",
-  "generated_at": "2026-12-17T21:20:32+00:00",
-  "batch_id": "2026-12-17T21:20:32+00:00|2026-wk14|w15",
+  "generated_at": "2026-12-18T11:28:47+00:00",
+  "batch_id": "2026-12-18T11:28:47+00:00|2026-wk14|w15",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -14,7 +14,7 @@
   "crosswalk": {
     "matched_gsis": 134,
     "matched_crosswalk": 539,
-    "matched_name": 9,
+    "matched_name": 8,
     "unmatched": 1
   },
   "players": [
@@ -4579,18 +4579,6 @@
       "match": "crosswalk"
     },
     {
-      "player_id": "00-0038794",
-      "sleeper_id": "11439",
-      "name": "Jaleel McLaughlin",
-      "team": "LAC",
-      "position": "RB",
-      "bye": 7,
-      "ecr": 322,
-      "identity_only": false,
-      "reason": null,
-      "match": "crosswalk"
-    },
-    {
       "player_id": "00-0038797",
       "sleeper_id": "11435",
       "name": "Emanuel Wilson",
@@ -5992,7 +5980,7 @@
       "ecr": null,
       "identity_only": false,
       "reason": null,
-      "match": "name"
+      "match": "crosswalk"
     },
     {
       "player_id": "00-0039847",
