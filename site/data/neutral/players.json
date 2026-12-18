@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 15,
   "data_through": "2026-wk14",
-  "generated_at": "2026-12-18T11:28:47+00:00",
-  "batch_id": "2026-12-18T11:28:47+00:00|2026-wk14|w15",
+  "generated_at": "2026-12-18T21:15:11+00:00",
+  "batch_id": "2026-12-18T21:15:11+00:00|2026-wk14|w15",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -13,7 +13,7 @@
   },
   "crosswalk": {
     "matched_gsis": 134,
-    "matched_crosswalk": 539,
+    "matched_crosswalk": 540,
     "matched_name": 8,
     "unmatched": 1
   },
@@ -3736,6 +3736,18 @@
       "ecr": null,
       "identity_only": true,
       "reason": "no_projection",
+      "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0038098",
+      "sleeper_id": "8116",
+      "name": "Pierre Strong Jr.",
+      "team": "PIT",
+      "position": "RB",
+      "bye": 9,
+      "ecr": 512,
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
@@ -9845,6 +9857,18 @@
       "identity_only": false,
       "reason": null,
       "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0041542",
+      "sleeper_id": null,
+      "name": null,
+      "team": "MIA",
+      "position": null,
+      "bye": 6,
+      "ecr": null,
+      "identity_only": true,
+      "reason": "no_projection",
+      "match": null
     },
     {
       "player_id": "00-0041547",
