@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 15,
   "data_through": "2026-wk14",
-  "generated_at": "2026-12-18T21:15:11+00:00",
-  "batch_id": "2026-12-18T21:15:11+00:00|2026-wk14|w15",
+  "generated_at": "2026-12-19T10:53:34+00:00",
+  "batch_id": "2026-12-19T10:53:34+00:00|2026-wk14|w15",
   "schema_version": 1,
   "kind": "neutral_weekly",
   "model": "transformer",
@@ -16366,75 +16366,6 @@
           "p10": 0.25,
           "p50": 2.02,
           "p90": 9.2
-        }
-      }
-    },
-    {
-      "player_id": "00-0036755",
-      "name": "Jaret Patterson",
-      "team": "DEN",
-      "opponent": "LV",
-      "position": "RB",
-      "is_home": false,
-      "stat_quantiles": {
-        "p10": {
-          "passing_yards": -0.22226789181299353,
-          "passing_tds": -0.0334983201653375,
-          "passing_interceptions": -0.018964732403572025,
-          "carries": 4.066498872968337,
-          "rushing_yards": 12.942863275080855,
-          "rushing_tds": -0.012211660543262287,
-          "targets": 0.5184988923100472,
-          "receptions": 0.30295013014623484,
-          "receiving_yards": 1.26806128828846,
-          "receiving_tds": -0.010176824736112432,
-          "fumbles_lost": -0.015445312546840041,
-          "passing_pick_sixes": 0.0
-        },
-        "p50": {
-          "passing_yards": -0.025661101564764977,
-          "passing_tds": -0.0014333681901916862,
-          "passing_interceptions": 0.005457146558910608,
-          "carries": 7.53216028213501,
-          "rushing_yards": 28.606061935424805,
-          "rushing_tds": -0.0034195382613688707,
-          "targets": 1.4932619333267212,
-          "receptions": 0.9691352248191833,
-          "receiving_yards": 3.9210116863250732,
-          "receiving_tds": 0.0014037328073754907,
-          "fumbles_lost": 0.004069692920893431,
-          "passing_pick_sixes": 0.0
-        },
-        "p90": {
-          "passing_yards": 0.2683377057056182,
-          "passing_tds": 0.013654721445680862,
-          "passing_interceptions": 0.01269036388494349,
-          "carries": 13.687264334953056,
-          "rushing_yards": 64.07222455563283,
-          "rushing_tds": 0.6487845308625122,
-          "targets": 3.2331364485021936,
-          "receptions": 2.5643421220741303,
-          "receiving_yards": 19.800449555001364,
-          "receiving_tds": 0.1291327749229887,
-          "fumbles_lost": 0.03382867325065386,
-          "passing_pick_sixes": 0.0
-        }
-      },
-      "points": {
-        "ppr": {
-          "p10": 1.35,
-          "p50": 4.18,
-          "p90": 15.75
-        },
-        "half_ppr": {
-          "p10": 1.2,
-          "p50": 3.7,
-          "p90": 14.47
-        },
-        "standard": {
-          "p10": 1.05,
-          "p50": 3.21,
-          "p90": 13.19
         }
       }
     },
@@ -35897,6 +35828,75 @@
       }
     },
     {
+      "player_id": "00-0038728",
+      "name": "Jared Wayne",
+      "team": "MIA",
+      "opponent": "GB",
+      "position": "WR",
+      "is_home": false,
+      "stat_quantiles": {
+        "p10": {
+          "passing_yards": -0.24087370353095716,
+          "passing_tds": -0.01673474743018144,
+          "passing_interceptions": -0.009102834705100066,
+          "carries": -0.030874191959036734,
+          "rushing_yards": -0.07013694824485017,
+          "rushing_tds": -0.011218566845656697,
+          "targets": 0.15439610102852264,
+          "receptions": 0.030301148058264005,
+          "receiving_yards": 0.3972537938865557,
+          "receiving_tds": -0.011889127234940844,
+          "fumbles_lost": -0.016247376515542755,
+          "passing_pick_sixes": 0.0
+        },
+        "p50": {
+          "passing_yards": -0.06124572083353996,
+          "passing_tds": -0.002016926882788539,
+          "passing_interceptions": 7.920883217593655e-05,
+          "carries": 0.0014773476868867874,
+          "rushing_yards": -0.020236045122146606,
+          "rushing_tds": -0.0025780152063816786,
+          "targets": 0.9026800990104675,
+          "receptions": 0.4257337152957916,
+          "receiving_yards": 2.9445807933807373,
+          "receiving_tds": 0.0015785619616508484,
+          "fumbles_lost": -0.0024557868018746376,
+          "passing_pick_sixes": 0.0
+        },
+        "p90": {
+          "passing_yards": 0.26988815356188406,
+          "passing_tds": 0.007547562273464542,
+          "passing_interceptions": 0.005565185932318131,
+          "carries": 0.07820903358546658,
+          "rushing_yards": 0.15121239938037614,
+          "rushing_tds": 0.016584569448537007,
+          "targets": 2.8309732665518,
+          "receptions": 1.9075031221442196,
+          "receiving_yards": 23.371762343783857,
+          "receiving_tds": 0.1571096439107832,
+          "fumbles_lost": 0.01489242829107176,
+          "passing_pick_sixes": 0.0
+        }
+      },
+      "points": {
+        "ppr": {
+          "p10": -0.19,
+          "p50": 0.71,
+          "p90": 5.39
+        },
+        "half_ppr": {
+          "p10": -0.21,
+          "p50": 0.49,
+          "p90": 4.44
+        },
+        "standard": {
+          "p10": -0.22,
+          "p50": 0.28,
+          "p90": 3.49
+        }
+      }
+    },
+    {
       "player_id": "00-0040586",
       "name": "Jaydon Blue",
       "team": "NO",
@@ -38519,75 +38519,6 @@
       }
     },
     {
-      "player_id": "00-0040432",
-      "name": "Beaux Collins",
-      "team": "ATL",
-      "opponent": "WAS",
-      "position": "WR",
-      "is_home": false,
-      "stat_quantiles": {
-        "p10": {
-          "passing_yards": -0.23972728320986425,
-          "passing_tds": -0.01719188143649042,
-          "passing_interceptions": -0.010016474288100125,
-          "carries": -0.031627771583629505,
-          "rushing_yards": -0.06814121534779649,
-          "rushing_tds": -0.011739241695290503,
-          "targets": 0.0880605913425736,
-          "receptions": 0.01345935983067914,
-          "receiving_yards": 0.25013113375481666,
-          "receiving_tds": -0.012150519032040535,
-          "fumbles_lost": -0.017065623113321382,
-          "passing_pick_sixes": 0.0
-        },
-        "p50": {
-          "passing_yards": -0.05615799501538277,
-          "passing_tds": -0.0023830391000956297,
-          "passing_interceptions": 0.0009544805507175624,
-          "carries": -0.005458128172904253,
-          "rushing_yards": -0.013562231324613094,
-          "rushing_tds": -0.0022628542501479387,
-          "targets": 0.6979789733886719,
-          "receptions": 0.3070205748081207,
-          "receiving_yards": 1.8542604446411133,
-          "receiving_tds": 0.0010784858604893088,
-          "fumbles_lost": -0.002471952699124813,
-          "passing_pick_sixes": 0.0
-        },
-        "p90": {
-          "passing_yards": 0.24832659395541873,
-          "passing_tds": 0.008243268641366113,
-          "passing_interceptions": 0.005705467929067928,
-          "carries": 0.0905197211157446,
-          "rushing_yards": 0.1673909329314711,
-          "rushing_tds": 0.017511511645531976,
-          "targets": 2.495012137815747,
-          "receptions": 1.6908165074230195,
-          "receiving_yards": 20.26328411067733,
-          "receiving_tds": 0.11826341669749944,
-          "fumbles_lost": 0.016111835000806915,
-          "passing_pick_sixes": 0.0
-        }
-      },
-      "points": {
-        "ppr": {
-          "p10": -0.23,
-          "p50": 0.48,
-          "p90": 4.65
-        },
-        "half_ppr": {
-          "p10": -0.24,
-          "p50": 0.32,
-          "p90": 3.8
-        },
-        "standard": {
-          "p10": -0.25,
-          "p50": 0.17,
-          "p90": 2.95
-        }
-      }
-    },
-    {
       "player_id": "00-0033439",
       "name": "Pharaoh Brown",
       "team": "IND",
@@ -40171,6 +40102,75 @@
           "p10": -0.25,
           "p50": 0.04,
           "p90": 2.1
+        }
+      }
+    },
+    {
+      "player_id": "00-0033854",
+      "name": "Dare Ogunbowale",
+      "team": "HOU",
+      "opponent": "JAX",
+      "position": "RB",
+      "is_home": true,
+      "stat_quantiles": {
+        "p10": {
+          "passing_yards": -0.1897623148743941,
+          "passing_tds": -0.015479347654191499,
+          "passing_interceptions": -0.009351997330196914,
+          "carries": -0.037909395292725745,
+          "rushing_yards": -0.24909947454438175,
+          "rushing_tds": -0.011594157856871802,
+          "targets": 0.12395732585028074,
+          "receptions": 0.06218333532648654,
+          "receiving_yards": 0.1383312752652766,
+          "receiving_tds": -0.010228323328999171,
+          "fumbles_lost": -0.014024656074886557,
+          "passing_pick_sixes": 0.0
+        },
+        "p50": {
+          "passing_yards": -0.0313541404902935,
+          "passing_tds": -0.0023421254009008408,
+          "passing_interceptions": 0.0017358992481604218,
+          "carries": 0.11178392916917801,
+          "rushing_yards": 0.03193904832005501,
+          "rushing_tds": -0.00030364221311174333,
+          "targets": 0.40448811650276184,
+          "receptions": 0.26022908091545105,
+          "receiving_yards": 0.5636790990829468,
+          "receiving_tds": 0.00033499454730190337,
+          "fumbles_lost": -0.0013330337824299932,
+          "passing_pick_sixes": 0.0
+        },
+        "p90": {
+          "passing_yards": 0.26765075480757705,
+          "passing_tds": 0.009380796707384675,
+          "passing_interceptions": 0.006194342231419223,
+          "carries": 1.377151243312806,
+          "rushing_yards": 4.94069663461498,
+          "rushing_tds": 0.025507671784903874,
+          "targets": 1.432906844308686,
+          "receptions": 1.2296469459583221,
+          "receiving_yards": 8.50283861372381,
+          "receiving_tds": 0.0747574788046037,
+          "fumbles_lost": 0.016081988647642154,
+          "passing_pick_sixes": 0.0
+        }
+      },
+      "points": {
+        "ppr": {
+          "p10": -0.19,
+          "p50": 0.31,
+          "p90": 3.27
+        },
+        "half_ppr": {
+          "p10": -0.22,
+          "p50": 0.18,
+          "p90": 2.66
+        },
+        "standard": {
+          "p10": -0.26,
+          "p50": 0.05,
+          "p90": 2.04
         }
       }
     },
