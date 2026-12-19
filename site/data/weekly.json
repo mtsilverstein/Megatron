@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:53:34+00:00",
+  "generated_at": "2026-12-19T20:21:31+00:00",
   "data_through": "2026-wk14",
   "season": 2026,
   "week": 15,
@@ -50477,93 +50477,6 @@
         "targets": 0.44,
         "receptions": 0.28,
         "receiving_yards": 0.68,
-        "receiving_tds": 0.0,
-        "fumbles_lost": -0.0
-      }
-    },
-    {
-      "player_id": "00-0033854",
-      "name": "Dare Ogunbowale",
-      "team": "HOU",
-      "opponent": "JAX",
-      "position": "RB",
-      "is_home": true,
-      "points": {
-        "ppr": {
-          "p10": -0.19,
-          "p50": 0.31,
-          "p90": 3.27
-        },
-        "half_ppr": {
-          "p10": -0.22,
-          "p50": 0.18,
-          "p90": 2.66
-        },
-        "standard": {
-          "p10": -0.26,
-          "p50": 0.05,
-          "p90": 2.04
-        },
-        "league": {
-          "p10": -0.22,
-          "p50": 0.3,
-          "p90": 3.29
-        }
-      },
-      "stat_quantiles": {
-        "p10": {
-          "passing_yards": -0.1897623148743941,
-          "passing_tds": -0.015479347654191499,
-          "passing_interceptions": -0.009351997330196914,
-          "carries": -0.037909395292725745,
-          "rushing_yards": -0.24909947454438175,
-          "rushing_tds": -0.011594157856871802,
-          "targets": 0.12395732585028074,
-          "receptions": 0.06218333532648654,
-          "receiving_yards": 0.1383312752652766,
-          "receiving_tds": -0.010228323328999171,
-          "fumbles_lost": -0.014024656074886557,
-          "passing_pick_sixes": 0.0
-        },
-        "p50": {
-          "passing_yards": -0.0313541404902935,
-          "passing_tds": -0.0023421254009008408,
-          "passing_interceptions": 0.0017358992481604218,
-          "carries": 0.11178392916917801,
-          "rushing_yards": 0.03193904832005501,
-          "rushing_tds": -0.00030364221311174333,
-          "targets": 0.40448811650276184,
-          "receptions": 0.26022908091545105,
-          "receiving_yards": 0.5636790990829468,
-          "receiving_tds": 0.00033499454730190337,
-          "fumbles_lost": -0.0013330337824299932,
-          "passing_pick_sixes": 0.0
-        },
-        "p90": {
-          "passing_yards": 0.26765075480757705,
-          "passing_tds": 0.009380796707384675,
-          "passing_interceptions": 0.006194342231419223,
-          "carries": 1.377151243312806,
-          "rushing_yards": 4.94069663461498,
-          "rushing_tds": 0.025507671784903874,
-          "targets": 1.432906844308686,
-          "receptions": 1.2296469459583221,
-          "receiving_yards": 8.50283861372381,
-          "receiving_tds": 0.0747574788046037,
-          "fumbles_lost": 0.016081988647642154,
-          "passing_pick_sixes": 0.0
-        }
-      },
-      "stats_p50": {
-        "passing_yards": -0.03,
-        "passing_tds": -0.0,
-        "passing_interceptions": 0.0,
-        "carries": 0.11,
-        "rushing_yards": 0.03,
-        "rushing_tds": -0.0,
-        "targets": 0.4,
-        "receptions": 0.26,
-        "receiving_yards": 0.56,
         "receiving_tds": 0.0,
         "fumbles_lost": -0.0
       }
