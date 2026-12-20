@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:56:53+00:00",
+  "generated_at": "2026-12-20T20:37:33+00:00",
   "data_through": "2026-wk14",
   "season": 2026,
   "week": 15,
@@ -55349,93 +55349,6 @@
         "targets": 0.33,
         "receptions": 0.12,
         "receiving_yards": 0.33,
-        "receiving_tds": 0.0,
-        "fumbles_lost": -0.0
-      }
-    },
-    {
-      "player_id": "00-0040259",
-      "name": "Gage Larvadain",
-      "team": "BAL",
-      "opponent": "PIT",
-      "position": "WR",
-      "is_home": false,
-      "points": {
-        "ppr": {
-          "p10": -0.3,
-          "p50": 0.13,
-          "p90": 3.39
-        },
-        "half_ppr": {
-          "p10": -0.3,
-          "p50": 0.07,
-          "p90": 2.76
-        },
-        "standard": {
-          "p10": -0.29,
-          "p50": 0.01,
-          "p90": 2.13
-        },
-        "league": {
-          "p10": -0.34,
-          "p50": 0.13,
-          "p90": 3.41
-        }
-      },
-      "stat_quantiles": {
-        "p10": {
-          "passing_yards": -0.2526277606818761,
-          "passing_tds": -0.018028520508705403,
-          "passing_interceptions": -0.011148060537760573,
-          "carries": -0.03283994026199544,
-          "rushing_yards": -0.06892824491085614,
-          "rushing_tds": -0.012739493467686908,
-          "targets": 0.009454919669274808,
-          "receptions": -0.01427805198600085,
-          "receiving_yards": 0.01047695735728471,
-          "receiving_tds": -0.012942015999629325,
-          "fumbles_lost": -0.018363075666980144,
-          "passing_pick_sixes": 0.0
-        },
-        "p50": {
-          "passing_yards": -0.0853852853178978,
-          "passing_tds": -0.0023168399930000305,
-          "passing_interceptions": 0.0020393941085785627,
-          "carries": -0.006076686549931765,
-          "rushing_yards": -0.01674802042543888,
-          "rushing_tds": -0.0017504766583442688,
-          "targets": 0.3615019619464874,
-          "receptions": 0.12464144080877304,
-          "receiving_yards": 0.3363945782184601,
-          "receiving_tds": 0.00018715548503678292,
-          "fumbles_lost": -0.002164199249818921,
-          "passing_pick_sixes": 0.0
-        },
-        "p90": {
-          "passing_yards": 0.26660880450810337,
-          "passing_tds": 0.010215537934959499,
-          "passing_interceptions": 0.005572757582968951,
-          "carries": 0.15182574255358564,
-          "rushing_yards": 0.3097163514260618,
-          "rushing_tds": 0.019532478987542245,
-          "targets": 1.8140278229073676,
-          "receptions": 1.262161879574849,
-          "receiving_yards": 14.169484561161202,
-          "receiving_tds": 0.07542923735223153,
-          "fumbles_lost": 0.017529985532103335,
-          "passing_pick_sixes": 0.0
-        }
-      },
-      "stats_p50": {
-        "passing_yards": -0.09,
-        "passing_tds": -0.0,
-        "passing_interceptions": 0.0,
-        "carries": -0.01,
-        "rushing_yards": -0.02,
-        "rushing_tds": -0.0,
-        "targets": 0.36,
-        "receptions": 0.12,
-        "receiving_yards": 0.34,
         "receiving_tds": 0.0,
         "fumbles_lost": -0.0
       }
