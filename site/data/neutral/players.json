@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 16,
   "data_through": "2026-wk15",
-  "generated_at": "2026-12-22T12:50:29+00:00",
-  "batch_id": "2026-12-22T12:50:29+00:00|2026-wk15|w16",
+  "generated_at": "2026-12-22T22:10:25+00:00",
+  "batch_id": "2026-12-22T22:10:25+00:00|2026-wk15|w16",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -13,7 +13,7 @@
   },
   "crosswalk": {
     "matched_gsis": 136,
-    "matched_crosswalk": 537,
+    "matched_crosswalk": 538,
     "matched_name": 9,
     "unmatched": 1
   },
@@ -3950,8 +3950,8 @@
       "position": "RB",
       "bye": 13,
       "ecr": null,
-      "identity_only": false,
-      "reason": null,
+      "identity_only": true,
+      "reason": "team_disagrees",
       "match": "crosswalk"
     },
     {
@@ -4586,6 +4586,18 @@
       "position": "TE",
       "bye": 10,
       "ecr": null,
+      "identity_only": false,
+      "reason": null,
+      "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0038794",
+      "sleeper_id": "11439",
+      "name": "Jaleel McLaughlin",
+      "team": "LAC",
+      "position": "RB",
+      "bye": 7,
+      "ecr": 322,
       "identity_only": false,
       "reason": null,
       "match": "crosswalk"
@@ -9358,9 +9370,9 @@
       "player_id": "00-0041319",
       "sleeper_id": null,
       "name": null,
-      "team": "NE",
+      "team": "TEN",
       "position": null,
-      "bye": 11,
+      "bye": 9,
       "ecr": null,
       "identity_only": true,
       "reason": "no_projection",
