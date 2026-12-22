@@ -1,8 +1,8 @@
 # Live weekly accuracy — 2026
 
-Through weeks 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14: MAE 4.28 vs naive 4.59; p10–p90 coverage 79.8% (below 9.1%, above 11.0%).
+Through weeks 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15: MAE 4.28 vs naive 4.58; p10–p90 coverage 80.0% (below 9.1%, above 10.9%).
 
-Provisional: weeks 14
+Provisional: weeks 15
 
 | week | last game | n | MAE | naive MAE | coverage | below | above | ours / consensus (archive) | ours / consensus (nflverse) |
 |---|---|---|---|---|---|---|---|---|---|
@@ -20,6 +20,7 @@ Provisional: weeks 14
 | 12 | 2026-11-30 | 353 | 4.32 | 4.65 | 77.9% | 11.6% | 10.5% | — | 0.669 / 0.696 |
 | 13 | 2026-12-07 | 317 | 4.16 | 4.45 | 82.3% | 8.5% | 9.1% | 0.474 / 0.488 | 0.565 / 0.584 |
 | 14 | 2026-12-14 | 349 | 4.26 | 4.43 | 77.4% | 9.2% | 13.5% | 0.495 / 0.507 | 0.591 / 0.628 |
+| 15 | 2026-12-21 | 359 | 4.30 | 4.45 | 81.3% | 9.2% | 9.5% | 0.618 / 0.638 | 0.692 / 0.701 |
 
 - Projections = the bot pipeline's latest publication on main before K_N 00:00 UTC, proven by GitHub push records; Vercel deployment is not verified.
 - Players who recorded no stat line (including on-field weeks with no recorded stat) are outside the estimand.
