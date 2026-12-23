@@ -146,10 +146,14 @@
     [
      "-inf",
      "2026-12-22T21:43:54Z"
+    ],
+    [
+     "-inf",
+     "2026-12-23T19:44:54Z"
     ]
    ],
-   "events": 429,
-   "sha256": "33ee1b09d40ca7e7ddcf522afd520c8b8c3dee8ceab4d92fe67f0aa5a03389a7"
+   "events": 432,
+   "sha256": "42c3912042d774dd40a997760e637e4c7139541f675ee52ea9b9e090f4b1b8af"
   },
   "rankings_raw": "0be13c0dca6e3a387f0c5815e3c2fcab379ec1dfe1a5aa42a9386e3c6a9a600a",
   "schedules": "d8966b98921eacee361dd318aad1d80333e91f55514da93333d370464a689f4f"
@@ -584,12 +588,12 @@
   "transformer_mae_2023_25": 4.324723397524363
  },
  "run": {
-  "as_of_date": "2026-12-22",
-  "main_sha": "ca7030c2dc3b20c7dd8e07681e00eb3fae360d78",
+  "as_of_date": "2026-12-23",
+  "main_sha": "be3c96d0fd8ebe734794e757e60eb855567a19bf",
   "provisional_weeks": [
    15
   ],
-  "run_at": "2026-12-22T21:43:54Z"
+  "run_at": "2026-12-23T19:44:54Z"
  },
  "season": 2026,
  "weeks": {
