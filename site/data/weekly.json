@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:28:55+00:00",
+  "generated_at": "2026-12-23T22:00:36+00:00",
   "data_through": "2026-wk15",
   "season": 2026,
   "week": 16,
@@ -22376,93 +22376,6 @@
         "targets": 3.21,
         "receptions": 1.84,
         "receiving_yards": 20.32,
-        "receiving_tds": 0.01,
-        "fumbles_lost": -0.0
-      }
-    },
-    {
-      "player_id": "00-0034272",
-      "name": "Marquez Valdes-Scantling",
-      "team": "DAL",
-      "opponent": "JAX",
-      "position": "WR",
-      "is_home": true,
-      "points": {
-        "ppr": {
-          "p10": 0.34,
-          "p50": 3.84,
-          "p90": 13.5
-        },
-        "half_ppr": {
-          "p10": 0.18,
-          "p50": 2.88,
-          "p90": 11.5
-        },
-        "standard": {
-          "p10": 0.03,
-          "p50": 1.92,
-          "p90": 9.5
-        },
-        "league": {
-          "p10": 0.3,
-          "p50": 3.83,
-          "p90": 13.52
-        }
-      },
-      "stat_quantiles": {
-        "p10": {
-          "passing_yards": -0.18115758254116132,
-          "passing_tds": -0.0180465623458137,
-          "passing_interceptions": -0.00453362908647377,
-          "carries": -0.016023148295396056,
-          "rushing_yards": -0.053121529655638766,
-          "rushing_tds": -0.010291764113206592,
-          "targets": 1.180012649579183,
-          "receptions": 0.3150399285130838,
-          "receiving_yards": 2.904615272727483,
-          "receiving_tds": -0.011022118643619516,
-          "fumbles_lost": -0.02038796145879429,
-          "passing_pick_sixes": 0.0
-        },
-        "p50": {
-          "passing_yards": -0.032215774059295654,
-          "passing_tds": -0.0038729601074010134,
-          "passing_interceptions": -0.002844264730811119,
-          "carries": -0.003133147256448865,
-          "rushing_yards": -0.011115615256130695,
-          "rushing_tds": -0.001069785444997251,
-          "targets": 3.155441999435425,
-          "receptions": 1.9214102029800415,
-          "receiving_yards": 18.92851448059082,
-          "receiving_tds": 0.006859114859253168,
-          "fumbles_lost": -0.0011406602570787072,
-          "passing_pick_sixes": 0.0
-        },
-        "p90": {
-          "passing_yards": 0.2035871349290534,
-          "passing_tds": 0.005703479566922085,
-          "passing_interceptions": 0.006314126899896551,
-          "carries": 0.12145384796599021,
-          "rushing_yards": 0.348102572677761,
-          "rushing_tds": 0.019627382368596732,
-          "targets": 5.988557538860656,
-          "receptions": 4.0060364806401285,
-          "receiving_yards": 50.82719564215722,
-          "receiving_tds": 0.6970443009428908,
-          "fumbles_lost": 0.020079093211645593,
-          "passing_pick_sixes": 0.0
-        }
-      },
-      "stats_p50": {
-        "passing_yards": -0.03,
-        "passing_tds": -0.0,
-        "passing_interceptions": -0.0,
-        "carries": -0.0,
-        "rushing_yards": -0.01,
-        "rushing_tds": -0.0,
-        "targets": 3.16,
-        "receptions": 1.92,
-        "receiving_yards": 18.93,
         "receiving_tds": 0.01,
         "fumbles_lost": -0.0
       }

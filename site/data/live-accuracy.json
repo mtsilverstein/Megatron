@@ -1,5 +1,5 @@
 {
- "as_of_date": "2026-12-22",
+ "as_of_date": "2026-12-23",
  "caveats": [
   "Projections = the bot pipeline's latest publication on main before K_N 00:00 UTC, proven by GitHub push records; Vercel deployment is not verified.",
   "Players who recorded no stat line (including on-field weeks with no recorded stat) are outside the estimand.",
@@ -19,7 +19,7 @@
  "provisional_weeks": [
   15
  ],
- "run_at": "2026-12-22T21:43:54Z",
+ "run_at": "2026-12-23T19:44:54Z",
  "schema_version": 1,
  "scoring": "ppr",
  "season": 2026,
