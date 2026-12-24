@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 16,
   "data_through": "2026-wk15",
-  "generated_at": "2026-12-24T12:37:37+00:00",
-  "batch_id": "2026-12-24T12:37:37+00:00|2026-wk15|w16",
+  "generated_at": "2026-12-24T22:03:36+00:00",
+  "batch_id": "2026-12-24T22:03:36+00:00|2026-wk15|w16",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -12,8 +12,8 @@
     "scoring": "PPR"
   },
   "crosswalk": {
-    "matched_gsis": 136,
-    "matched_crosswalk": 538,
+    "matched_gsis": 137,
+    "matched_crosswalk": 540,
     "matched_name": 9,
     "unmatched": 1
   },
@@ -878,6 +878,18 @@
       "position": "TE",
       "bye": 6,
       "ecr": 522,
+      "identity_only": true,
+      "reason": "team_disagrees",
+      "match": "gsis"
+    },
+    {
+      "player_id": "00-0034272",
+      "sleeper_id": "5086",
+      "name": "Marquez Valdes-Scantling",
+      "team": "DAL",
+      "position": "WR",
+      "bye": 14,
+      "ecr": 510,
       "identity_only": true,
       "reason": "team_disagrees",
       "match": "gsis"
@@ -3940,6 +3952,18 @@
       "ecr": null,
       "identity_only": false,
       "reason": null,
+      "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0038396",
+      "sleeper_id": "10223",
+      "name": "Eric Gray",
+      "team": "IND",
+      "position": "RB",
+      "bye": 13,
+      "ecr": null,
+      "identity_only": true,
+      "reason": "team_disagrees",
       "match": "crosswalk"
     },
     {
@@ -7276,6 +7300,18 @@
       "ecr": 371,
       "identity_only": false,
       "reason": null,
+      "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0040476",
+      "sleeper_id": "12826",
+      "name": "Ulysses Bentley IV",
+      "team": "CLE",
+      "position": "RB",
+      "bye": 11,
+      "ecr": null,
+      "identity_only": true,
+      "reason": "team_disagrees",
       "match": "crosswalk"
     },
     {

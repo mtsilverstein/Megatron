@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 16,
   "data_through": "2026-wk15",
-  "generated_at": "2026-12-24T12:37:37+00:00",
-  "batch_id": "2026-12-24T12:37:37+00:00|2026-wk15|w16",
+  "generated_at": "2026-12-24T22:03:36+00:00",
+  "batch_id": "2026-12-24T22:03:36+00:00|2026-wk15|w16",
   "schema_version": 1,
   "kind": "neutral_weekly",
   "model": "transformer",
@@ -17884,6 +17884,75 @@
           "p10": 0.04,
           "p50": 2.06,
           "p90": 10.24
+        }
+      }
+    },
+    {
+      "player_id": "00-0034272",
+      "name": "Marquez Valdes-Scantling",
+      "team": "DAL",
+      "opponent": "JAX",
+      "position": "WR",
+      "is_home": true,
+      "stat_quantiles": {
+        "p10": {
+          "passing_yards": -0.18115758254116132,
+          "passing_tds": -0.0180465623458137,
+          "passing_interceptions": -0.00453362908647377,
+          "carries": -0.016023148295396056,
+          "rushing_yards": -0.053121529655638766,
+          "rushing_tds": -0.010291764113206592,
+          "targets": 1.180012649579183,
+          "receptions": 0.3150399285130838,
+          "receiving_yards": 2.904615272727483,
+          "receiving_tds": -0.011022118643619516,
+          "fumbles_lost": -0.02038796145879429,
+          "passing_pick_sixes": 0.0
+        },
+        "p50": {
+          "passing_yards": -0.032215774059295654,
+          "passing_tds": -0.0038729601074010134,
+          "passing_interceptions": -0.002844264730811119,
+          "carries": -0.003133147256448865,
+          "rushing_yards": -0.011115615256130695,
+          "rushing_tds": -0.001069785444997251,
+          "targets": 3.155441999435425,
+          "receptions": 1.9214102029800415,
+          "receiving_yards": 18.92851448059082,
+          "receiving_tds": 0.006859114859253168,
+          "fumbles_lost": -0.0011406602570787072,
+          "passing_pick_sixes": 0.0
+        },
+        "p90": {
+          "passing_yards": 0.2035871349290534,
+          "passing_tds": 0.005703479566922085,
+          "passing_interceptions": 0.006314126899896551,
+          "carries": 0.12145384796599021,
+          "rushing_yards": 0.348102572677761,
+          "rushing_tds": 0.019627382368596732,
+          "targets": 5.988557538860656,
+          "receptions": 4.0060364806401285,
+          "receiving_yards": 50.82719564215722,
+          "receiving_tds": 0.6970443009428908,
+          "fumbles_lost": 0.020079093211645593,
+          "passing_pick_sixes": 0.0
+        }
+      },
+      "points": {
+        "ppr": {
+          "p10": 0.34,
+          "p50": 3.84,
+          "p90": 13.5
+        },
+        "half_ppr": {
+          "p10": 0.18,
+          "p50": 2.88,
+          "p90": 11.5
+        },
+        "standard": {
+          "p10": 0.03,
+          "p50": 1.92,
+          "p90": 9.5
         }
       }
     },
@@ -38864,6 +38933,75 @@
       }
     },
     {
+      "player_id": "00-0040476",
+      "name": "Ulysses Bentley IV",
+      "team": "CLE",
+      "opponent": "BAL",
+      "position": "RB",
+      "is_home": false,
+      "stat_quantiles": {
+        "p10": {
+          "passing_yards": -0.26498399264304767,
+          "passing_tds": -0.02107461412213172,
+          "passing_interceptions": -0.01325336373548077,
+          "carries": 0.3004768090420773,
+          "rushing_yards": 0.5086678845398094,
+          "rushing_tds": -0.014354677863816123,
+          "targets": 0.07924709490070658,
+          "receptions": 0.0025398264601578097,
+          "receiving_yards": 0.051526546583485155,
+          "receiving_tds": -0.012627445256275181,
+          "fumbles_lost": -0.01568639397142991,
+          "passing_pick_sixes": 0.0
+        },
+        "p50": {
+          "passing_yards": -0.11724910140037537,
+          "passing_tds": -0.0005552631919272244,
+          "passing_interceptions": 0.004152792971581221,
+          "carries": 1.225205898284912,
+          "rushing_yards": 3.3766958713531494,
+          "rushing_tds": -0.0015115091810002923,
+          "targets": 0.2596172094345093,
+          "receptions": 0.08867546916007996,
+          "receiving_yards": 0.3625611364841461,
+          "receiving_tds": 0.0004561798123177141,
+          "fumbles_lost": 0.0014323388459160924,
+          "passing_pick_sixes": 0.0
+        },
+        "p90": {
+          "passing_yards": 0.3246043690132474,
+          "passing_tds": 0.011299446279648184,
+          "passing_interceptions": 0.00823682514294917,
+          "carries": 4.857330088483607,
+          "rushing_yards": 20.39283493659309,
+          "rushing_tds": 0.138162889594168,
+          "targets": 1.2419392092950616,
+          "receptions": 1.0289614874197888,
+          "receiving_yards": 7.58159493171442,
+          "receiving_tds": 0.07829628622371598,
+          "fumbles_lost": 0.018263590547433872,
+          "passing_pick_sixes": 0.0
+        }
+      },
+      "points": {
+        "ppr": {
+          "p10": -0.25,
+          "p50": 0.44,
+          "p90": 5.24
+        },
+        "half_ppr": {
+          "p10": -0.25,
+          "p50": 0.39,
+          "p90": 4.73
+        },
+        "standard": {
+          "p10": -0.25,
+          "p50": 0.35,
+          "p90": 4.21
+        }
+      }
+    },
+    {
       "player_id": "00-0035140",
       "name": "Mecole Hardman",
       "team": "IND",
@@ -42103,6 +42241,75 @@
           "p10": -0.27,
           "p50": 0.01,
           "p90": 1.97
+        }
+      }
+    },
+    {
+      "player_id": "00-0038396",
+      "name": "Eric Gray",
+      "team": "IND",
+      "opponent": "CIN",
+      "position": "RB",
+      "is_home": true,
+      "stat_quantiles": {
+        "p10": {
+          "passing_yards": -0.21458858756183505,
+          "passing_tds": -0.015967095182436393,
+          "passing_interceptions": -0.010365794462549122,
+          "carries": -0.024571328023442085,
+          "rushing_yards": -0.27976178167901833,
+          "rushing_tds": -0.012466998364913152,
+          "targets": 0.08812223050892862,
+          "receptions": 0.030187640277704736,
+          "receiving_yards": 0.03998121728334575,
+          "receiving_tds": -0.011303165269999402,
+          "fumbles_lost": -0.014806728349606241,
+          "passing_pick_sixes": 0.0
+        },
+        "p50": {
+          "passing_yards": -0.04580278322100639,
+          "passing_tds": -0.0025333643425256014,
+          "passing_interceptions": 0.0025880723260343075,
+          "carries": 0.24521417915821075,
+          "rushing_yards": 0.34139928221702576,
+          "rushing_tds": -0.000603117048740387,
+          "targets": 0.28734806180000305,
+          "receptions": 0.16771221160888672,
+          "receiving_yards": 0.3287539482116699,
+          "receiving_tds": 8.533243089914322e-05,
+          "fumbles_lost": 0.0001674676313996315,
+          "passing_pick_sixes": 0.0
+        },
+        "p90": {
+          "passing_yards": 0.29334282828799996,
+          "passing_tds": 0.0104938439953432,
+          "passing_interceptions": 0.006927218217777989,
+          "carries": 2.061007957549151,
+          "rushing_yards": 7.89956492224519,
+          "rushing_tds": 0.04056521603603813,
+          "targets": 1.2604132177794938,
+          "receptions": 1.0882832262836928,
+          "receiving_yards": 7.359478619296453,
+          "receiving_tds": 0.06871572066311815,
+          "fumbles_lost": 0.018167638493125082,
+          "passing_pick_sixes": 0.0
+        }
+      },
+      "points": {
+        "ppr": {
+          "p10": -0.26,
+          "p50": 0.21,
+          "p90": 3.37
+        },
+        "half_ppr": {
+          "p10": -0.27,
+          "p50": 0.13,
+          "p90": 2.83
+        },
+        "standard": {
+          "p10": -0.29,
+          "p50": 0.05,
+          "p90": 2.29
         }
       }
     },
