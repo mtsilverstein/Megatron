@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 16,
   "data_through": "2026-wk15",
-  "generated_at": "2026-12-24T22:03:36+00:00",
-  "batch_id": "2026-12-24T22:03:36+00:00|2026-wk15|w16",
+  "generated_at": "2026-12-25T12:23:45+00:00",
+  "batch_id": "2026-12-25T12:23:45+00:00|2026-wk15|w16",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -13,8 +13,8 @@
   },
   "crosswalk": {
     "matched_gsis": 137,
-    "matched_crosswalk": 540,
-    "matched_name": 9,
+    "matched_crosswalk": 541,
+    "matched_name": 8,
     "unmatched": 1
   },
   "players": [
@@ -8348,15 +8348,15 @@
     },
     {
       "player_id": "00-0040945",
-      "sleeper_id": null,
-      "name": null,
+      "sleeper_id": "13430",
+      "name": "RJ Maryland",
       "team": "PIT",
       "position": null,
       "bye": 9,
       "ecr": null,
       "identity_only": true,
       "reason": "no_projection",
-      "match": null
+      "match": "crosswalk"
     },
     {
       "player_id": "00-0040948",
@@ -9004,7 +9004,7 @@
       "ecr": null,
       "identity_only": false,
       "reason": null,
-      "match": "name"
+      "match": "crosswalk"
     },
     {
       "player_id": "00-0041176",
