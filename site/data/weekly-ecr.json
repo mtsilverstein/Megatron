@@ -4,9 +4,9 @@
   "rank_scope": "position",
   "season": 2026,
   "week": 16,
-  "snapshot_at": "2026-12-26",
+  "snapshot_at": "2026-12-27",
   "snapshot_precision": "date",
-  "retrieved_at": "2026-12-26T21:00:52.106363+00:00",
+  "retrieved_at": "2026-12-27T11:55:23.133863+00:00",
   "source": "FantasyPros via DynastyProcess/nflverse free weekly mirror",
   "source_url": "https://github.com/dynastyprocess/data/blob/master/files/fp_latest_weekly.csv",
   "period_attribution": "inferred_from_schedule_opponents",
@@ -17,84 +17,84 @@
       "name": "Josh Allen",
       "position": "QB",
       "team": "BUF",
-      "ecr": 1.18
+      "ecr": 1.15
     },
     {
       "player_id": "00-0036442",
       "name": "Joe Burrow",
       "position": "QB",
       "team": "CIN",
-      "ecr": 1.93
-    },
-    {
-      "player_id": "00-0037834",
-      "name": "Brock Purdy",
-      "position": "QB",
-      "team": "SF",
-      "ecr": 3.93
+      "ecr": 1.85
     },
     {
       "player_id": "00-0036971",
       "name": "Trevor Lawrence",
       "position": "QB",
       "team": "JAX",
-      "ecr": 4.48
+      "ecr": 3.94
+    },
+    {
+      "player_id": "00-0037834",
+      "name": "Brock Purdy",
+      "position": "QB",
+      "team": "SF",
+      "ecr": 4.27
     },
     {
       "player_id": "00-0033077",
       "name": "Dak Prescott",
       "position": "QB",
       "team": "DAL",
-      "ecr": 4.58
+      "ecr": 4.55
     },
     {
       "player_id": "00-0039918",
       "name": "Caleb Williams",
       "position": "QB",
       "team": "CHI",
-      "ecr": 6.35
+      "ecr": 6.45
     },
     {
       "player_id": "00-0033106",
       "name": "Jared Goff",
       "position": "QB",
       "team": "DET",
-      "ecr": 8.1
+      "ecr": 8.09
     },
     {
       "player_id": "00-0036264",
       "name": "Jordan Love",
       "position": "QB",
       "team": "GB",
-      "ecr": 8.33
-    },
-    {
-      "player_id": "00-0040676",
-      "name": "Cam Ward",
-      "position": "QB",
-      "team": "TEN",
-      "ecr": 9.23
-    },
-    {
-      "player_id": "00-0039164",
-      "name": "Anthony Richardson",
-      "position": "QB",
-      "team": "IND",
-      "ecr": 9.53
+      "ecr": 8.48
     },
     {
       "player_id": "00-0041562",
       "name": "Fernando Mendoza",
       "position": "QB",
       "team": "LV",
-      "ecr": 9.68
+      "ecr": 9.03
+    },
+    {
+      "player_id": "00-0040676",
+      "name": "Cam Ward",
+      "position": "QB",
+      "team": "TEN",
+      "ecr": 9.48
+    },
+    {
+      "player_id": "00-0039164",
+      "name": "Anthony Richardson",
+      "position": "QB",
+      "team": "IND",
+      "ecr": 9.61
     },
     {
       "player_id": "00-0036355",
       "name": "Justin Herbert",
       "position": "QB",
       "team": "LAC",
-      "ecr": 12.6
+      "ecr": 12.45
     },
     {
       "player_id": "00-0039732",
@@ -104,193 +104,179 @@
       "ecr": 14.0
     },
     {
+      "player_id": "00-0039376",
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "team": "NO",
+      "ecr": 14.7
+    },
+    {
       "player_id": "00-0029604",
       "name": "Kirk Cousins",
       "position": "QB",
       "team": "MIN",
-      "ecr": 14.23
+      "ecr": 14.7
     },
     {
       "player_id": "00-0033873",
       "name": "Patrick Mahomes",
       "position": "QB",
       "team": "KC",
-      "ecr": 15.48
-    },
-    {
-      "player_id": "00-0039376",
-      "name": "Spencer Rattler",
-      "position": "QB",
-      "team": "NO",
-      "ecr": 15.58
+      "ecr": 15.42
     },
     {
       "player_id": "00-0039150",
       "name": "Bryce Young",
       "position": "QB",
       "team": "CAR",
-      "ecr": 16.48
+      "ecr": 16.97
     },
     {
       "player_id": "00-0039163",
       "name": "CJ Stroud",
       "position": "QB",
       "team": "HOU",
-      "ecr": 17.68
+      "ecr": 17.97
     },
     {
       "player_id": "00-0034855",
       "name": "Baker Mayfield",
       "position": "QB",
       "team": "TB",
-      "ecr": 19.25
+      "ecr": 19.3
     },
     {
       "player_id": "00-0040668",
       "name": "Shedeur Sanders",
       "position": "QB",
       "team": "CLE",
-      "ecr": 19.65
-    },
-    {
-      "player_id": "00-0039910",
-      "name": "Jayden Daniels",
-      "position": "QB",
-      "team": "WAS",
-      "ecr": 21.55
+      "ecr": 19.39
     },
     {
       "player_id": "00-0039923",
       "name": "JJ McCarthy",
       "position": "QB",
       "team": "NYG",
-      "ecr": 21.88
+      "ecr": 21.45
+    },
+    {
+      "player_id": "00-0039910",
+      "name": "Jayden Daniels",
+      "position": "QB",
+      "team": "WAS",
+      "ecr": 21.82
     },
     {
       "player_id": "00-0034869",
       "name": "Sam Darnold",
       "position": "QB",
       "team": "SEA",
-      "ecr": 23.53
+      "ecr": 23.55
     },
     {
       "player_id": "00-0033119",
       "name": "Jacoby Brissett",
       "position": "QB",
       "team": "BAL",
-      "ecr": 23.8
+      "ecr": 23.73
     },
     {
       "player_id": "00-0030565",
       "name": "Geno Smith",
       "position": "QB",
       "team": "NYJ",
-      "ecr": 23.85
+      "ecr": 24.06
     },
     {
       "player_id": "00-0038128",
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "ecr": 25.78
+      "ecr": 25.33
     },
     {
       "player_id": "00-0038476",
       "name": "Tommy DeVito",
       "position": "QB",
       "team": "NE",
-      "ecr": 26.58
+      "ecr": 26.85
     },
     {
       "player_id": "00-0041561",
       "name": "Carson Beck",
       "position": "QB",
       "team": "ARI",
-      "ecr": 28.78
+      "ecr": 28.67
     },
     {
       "player_id": "00-0026498",
       "name": "Matthew Stafford",
       "position": "QB",
       "team": "LA",
-      "ecr": 28.85
+      "ecr": 28.97
     },
     {
       "player_id": "00-0040203",
       "name": "Will Howard",
       "position": "QB",
       "team": "PIT",
-      "ecr": 29.75
+      "ecr": 29.76
     },
     {
       "player_id": "00-0035710",
       "name": "Daniel Jones",
       "position": "QB",
       "team": "ATL",
-      "ecr": 29.78
+      "ecr": 30.03
     },
     {
       "player_id": "00-0038400",
       "name": "Tanner McKee",
       "position": "QB",
       "team": "PHI",
-      "ecr": 31.77
+      "ecr": 31.84
     },
     {
       "player_id": "00-0031503",
       "name": "Jameis Winston",
       "position": "QB",
       "team": "NYG",
-      "ecr": 33.22
+      "ecr": 33.0
     },
     {
       "player_id": "00-0032268",
       "name": "Marcus Mariota",
       "position": "QB",
       "team": "WAS",
-      "ecr": 35.67
+      "ecr": 35.14
     },
     {
       "player_id": "00-0027973",
       "name": "Andy Dalton",
       "position": "QB",
       "team": "ATL",
-      "ecr": 36.0
-    },
-    {
-      "player_id": "00-0039577",
-      "name": "Kedon Slovis",
-      "position": "QB",
-      "team": "ARI",
-      "ecr": 41.0
-    },
-    {
-      "player_id": "00-0033949",
-      "name": "Joshua Dobbs",
-      "position": "QB",
-      "team": "DET",
-      "ecr": 41.17
-    },
-    {
-      "player_id": "00-0040234",
-      "name": "Quinn Ewers",
-      "position": "QB",
-      "team": "JAX",
-      "ecr": 41.67
-    },
-    {
-      "player_id": "00-0040014",
-      "name": "Kyle McCord",
-      "position": "QB",
-      "team": "MIA",
-      "ecr": 42.33
+      "ecr": 35.8
     },
     {
       "player_id": "00-0036972",
       "name": "Mac Jones",
       "position": "QB",
       "team": "SF",
-      "ecr": 40.2
+      "ecr": 39.2
+    },
+    {
+      "player_id": "00-0033949",
+      "name": "Joshua Dobbs",
+      "position": "QB",
+      "team": "DET",
+      "ecr": 40.6
+    },
+    {
+      "player_id": "00-0040234",
+      "name": "Quinn Ewers",
+      "position": "QB",
+      "team": "JAX",
+      "ecr": 41.0
     },
     {
       "player_id": "00-0034577",
@@ -300,88 +286,74 @@
       "ecr": 42.4
     },
     {
-      "player_id": "00-0026158",
-      "name": "Joe Flacco",
+      "player_id": "00-0040014",
+      "name": "Kyle McCord",
       "position": "QB",
-      "team": "CIN",
-      "ecr": 44.2
-    },
-    {
-      "player_id": "00-0032950",
-      "name": "Carson Wentz",
-      "position": "QB",
-      "team": "MIN",
-      "ecr": 44.8
-    },
-    {
-      "player_id": "00-0040206",
-      "name": "Riley Leonard",
-      "position": "QB",
-      "team": "IND",
-      "ecr": 45.6
-    },
-    {
-      "player_id": "00-0040464",
-      "name": "DJ Uiagalelei",
-      "position": "QB",
-      "team": "LAC",
-      "ecr": 45.8
+      "team": "MIA",
+      "ecr": 43.2
     },
     {
       "player_id": "00-0041565",
       "name": "Drew Allar",
       "position": "QB",
       "team": "PIT",
-      "ecr": 38.75
+      "ecr": 38.0
     },
     {
-      "player_id": "00-0034771",
-      "name": "Mason Rudolph",
+      "player_id": "00-0040206",
+      "name": "Riley Leonard",
       "position": "QB",
-      "team": "PIT",
-      "ecr": 47.2
+      "team": "IND",
+      "ecr": 46.4
+    },
+    {
+      "player_id": "00-0039577",
+      "name": "Kedon Slovis",
+      "position": "QB",
+      "team": "ARI",
+      "ecr": 42.25
+    },
+    {
+      "player_id": "00-0026158",
+      "name": "Joe Flacco",
+      "position": "QB",
+      "team": "CIN",
+      "ecr": 43.0
+    },
+    {
+      "player_id": "00-0040464",
+      "name": "DJ Uiagalelei",
+      "position": "QB",
+      "team": "LAC",
+      "ecr": 46.25
+    },
+    {
+      "player_id": "00-0036945",
+      "name": "Justin Fields",
+      "position": "QB",
+      "team": "KC",
+      "ecr": 46.75
     },
     {
       "player_id": "00-0038579",
       "name": "Aidan OConnell",
       "position": "QB",
       "team": "LV",
-      "ecr": 47.8
+      "ecr": 47.0
+    },
+    {
+      "player_id": "00-0041123",
+      "name": "Behren Morton",
+      "position": "QB",
+      "team": "NE",
+      "ecr": 40.33
     },
     {
       "player_id": "00-0037077",
       "name": "Sam Howell",
       "position": "QB",
       "team": "DAL",
-      "ecr": 49.4
-    },
-    {
-      "player_id": "00-0035264",
-      "name": "Jarrett Stidham",
-      "position": "QB",
-      "team": "DEN",
-      "ecr": 51.0
-    },
-    {
-      "player_id": "00-0040743",
-      "name": "Tyler Shough",
-      "position": "QB",
-      "team": "NO",
-      "ecr": 49.0
-    },
-    {
-      "player_id": "00-0040673",
-      "name": "Jalen Milroe",
-      "position": "QB",
-      "team": "SEA",
-      "ecr": 52.0
-    },
-    {
-      "player_id": "00-0041056",
-      "name": "Cade Klubnik",
-      "position": "QB",
-      "team": "NYJ",
-      "ecr": 53.8
+      "ecr": 48.5
     },
     {
       "player_id": "00-0038416",
@@ -391,67 +363,81 @@
       "ecr": 49.0
     },
     {
-      "player_id": "00-0036945",
-      "name": "Justin Fields",
+      "player_id": "00-0033869",
+      "name": "Mitchell Trubisky",
       "position": "QB",
-      "team": "KC",
-      "ecr": 49.0
-    },
-    {
-      "player_id": "00-0028118",
-      "name": "Tyrod Taylor",
-      "position": "QB",
-      "team": "GB",
-      "ecr": 56.0
+      "team": "TEN",
+      "ecr": 50.25
     },
     {
       "player_id": "00-0041251",
       "name": "Jalon Daniels",
       "position": "QB",
       "team": "TB",
-      "ecr": 51.5
-    },
-    {
-      "player_id": "00-0033869",
-      "name": "Mitchell Trubisky",
-      "position": "QB",
-      "team": "TEN",
-      "ecr": 51.75
+      "ecr": 50.25
     },
     {
       "player_id": "00-0038550",
       "name": "Hendon Hooker",
       "position": "QB",
       "team": "TEN",
-      "ecr": 48.33
+      "ecr": 47.33
+    },
+    {
+      "player_id": "00-0040673",
+      "name": "Jalen Milroe",
+      "position": "QB",
+      "team": "SEA",
+      "ecr": 53.75
+    },
+    {
+      "player_id": "00-0035264",
+      "name": "Jarrett Stidham",
+      "position": "QB",
+      "team": "DEN",
+      "ecr": 53.75
     },
     {
       "player_id": "00-0041092",
       "name": "Taylen Green",
       "position": "QB",
       "team": "CLE",
+      "ecr": 54.25
+    },
+    {
+      "player_id": "00-0040743",
+      "name": "Tyler Shough",
+      "position": "QB",
+      "team": "NO",
+      "ecr": 53.0
+    },
+    {
+      "player_id": "00-0041056",
+      "name": "Cade Klubnik",
+      "position": "QB",
+      "team": "NYJ",
       "ecr": 55.25
-    },
-    {
-      "player_id": "00-0038102",
-      "name": "Kenny Pickett",
-      "position": "QB",
-      "team": "CAR",
-      "ecr": 52.33
-    },
-    {
-      "player_id": "00-0026300",
-      "name": "Josh Johnson",
-      "position": "QB",
-      "team": "ARI",
-      "ecr": 62.0
     },
     {
       "player_id": "00-0035228",
       "name": "Kyler Murray",
       "position": "QB",
       "team": "MIN",
-      "ecr": 61.5
+      "ecr": 60.5
+    },
+    {
+      "player_id": "00-0028118",
+      "name": "Tyrod Taylor",
+      "position": "QB",
+      "team": "GB",
+      "ecr": 59.5
+    },
+    {
+      "player_id": "00-0038102",
+      "name": "Kenny Pickett",
+      "position": "QB",
+      "team": "CAR",
+      "ecr": 52.5
     },
     {
       "player_id": "00-0036898",
@@ -461,74 +447,67 @@
       "ecr": 65.5
     },
     {
-      "player_id": "00-0040494",
-      "name": "Max Brosmer",
+      "player_id": "00-0026300",
+      "name": "Josh Johnson",
       "position": "QB",
-      "team": "MIN",
-      "ecr": 62.67
+      "team": "ARI",
+      "ecr": 64.25
+    },
+    {
+      "player_id": "00-0034771",
+      "name": "Mason Rudolph",
+      "position": "QB",
+      "team": "PIT",
+      "ecr": 55.5
     },
     {
       "player_id": "00-0038998",
       "name": "Jake Haener",
       "position": "QB",
       "team": "NYG",
-      "ecr": 64.33
-    },
-    {
-      "player_id": "00-0041117",
-      "name": "Athan Kaliakmanis",
-      "position": "QB",
-      "team": "WAS",
-      "ecr": 71.75
+      "ecr": 63.0
     },
     {
       "player_id": "00-0040398",
       "name": "Brady Cook",
       "position": "QB",
       "team": "MIA",
-      "ecr": 67.0
+      "ecr": 65.33
     },
     {
       "player_id": "00-0035100",
       "name": "Jake Browning",
       "position": "QB",
       "team": "LAC",
-      "ecr": 68.0
+      "ecr": 66.67
     },
     {
       "player_id": "00-0040906",
       "name": "Garrett Nussmeier",
       "position": "QB",
       "team": "KC",
-      "ecr": 74.5
+      "ecr": 72.25
     },
     {
       "player_id": "00-0040704",
       "name": "Dillon Gabriel",
       "position": "QB",
       "team": "CLE",
-      "ecr": 71.67
+      "ecr": 70.33
     },
     {
       "player_id": "00-0040589",
       "name": "Kurtis Rourke",
       "position": "QB",
       "team": "SF",
-      "ecr": 72.67
+      "ecr": 71.33
     },
     {
-      "player_id": "00-0039917",
-      "name": "Michael Penix",
+      "player_id": "00-0032434",
+      "name": "Brandon Allen",
       "position": "QB",
-      "team": "ATL",
-      "ecr": 69.0
-    },
-    {
-      "player_id": "00-0037012",
-      "name": "Trey Lance",
-      "position": "QB",
-      "team": "LAC",
-      "ecr": 69.5
+      "team": "NE",
+      "ecr": 74.0
     },
     {
       "player_id": "00-0031345",
@@ -536,13 +515,6 @@
       "position": "QB",
       "team": "LA",
       "ecr": 74.67
-    },
-    {
-      "player_id": "00-0032434",
-      "name": "Brandon Allen",
-      "position": "QB",
-      "team": "NE",
-      "ecr": 76.0
     },
     {
       "player_id": "00-0039139",
@@ -556,182 +528,189 @@
       "name": "Chuba Hubbard",
       "position": "RB",
       "team": "CAR",
-      "ecr": 2.58
+      "ecr": 2.45
     },
     {
       "player_id": "00-0033280",
       "name": "Christian McCaffrey",
       "position": "RB",
       "team": "SF",
-      "ecr": 3.11
+      "ecr": 3.15
     },
     {
       "player_id": "00-0035261",
       "name": "Tony Pollard",
       "position": "RB",
       "team": "TEN",
-      "ecr": 4.17
+      "ecr": 4.12
     },
     {
       "player_id": "00-0038134",
       "name": "Kenneth Walker",
       "position": "RB",
       "team": "KC",
-      "ecr": 4.36
+      "ecr": 4.52
     },
     {
       "player_id": "00-0040122",
       "name": "Ashton Jeanty",
       "position": "RB",
       "team": "LV",
-      "ecr": 6.69
+      "ecr": 6.45
     },
     {
       "player_id": "00-0037248",
       "name": "James Cook",
       "position": "RB",
       "team": "BUF",
-      "ecr": 6.97
+      "ecr": 7.03
     },
     {
       "player_id": "00-0040719",
       "name": "Bhayshul Tuten",
       "position": "RB",
       "team": "JAX",
-      "ecr": 8.39
+      "ecr": 8.55
     },
     {
       "player_id": "00-0036223",
       "name": "Jonathan Taylor",
       "position": "RB",
       "team": "IND",
-      "ecr": 8.97
+      "ecr": 8.88
     },
     {
       "player_id": "00-0038951",
       "name": "Sean Tucker",
       "position": "RB",
       "team": "TB",
-      "ecr": 9.86
+      "ecr": 10.21
     },
     {
       "player_id": "00-0039738",
       "name": "Blake Corum",
       "position": "RB",
       "team": "LA",
-      "ecr": 12.58
+      "ecr": 12.7
     },
     {
       "player_id": "00-0040666",
       "name": "Omarion Hampton",
       "position": "RB",
       "team": "LAC",
-      "ecr": 12.64
+      "ecr": 13.15
     },
     {
       "player_id": "00-0035700",
       "name": "Josh Jacobs",
       "position": "RB",
       "team": "GB",
-      "ecr": 12.94
+      "ecr": 13.18
     },
     {
       "player_id": "00-0036875",
       "name": "Rhamondre Stevenson",
       "position": "RB",
       "team": "NE",
-      "ecr": 14.78
+      "ecr": 14.79
     },
     {
       "player_id": "00-0036997",
       "name": "Javonte Williams",
       "position": "RB",
       "team": "DAL",
-      "ecr": 15.03
+      "ecr": 15.27
     },
     {
       "player_id": "00-0036275",
       "name": "DAndre Swift",
       "position": "RB",
       "team": "CHI",
-      "ecr": 16.17
+      "ecr": 16.15
     },
     {
       "player_id": "00-0041496",
       "name": "Jonah Coleman",
       "position": "RB",
       "team": "DEN",
-      "ecr": 17.08
+      "ecr": 17.09
+    },
+    {
+      "player_id": "00-0033526",
+      "name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
+      "ecr": 17.36
     },
     {
       "player_id": "00-0036973",
       "name": "Travis Etienne",
       "position": "RB",
       "team": "NO",
-      "ecr": 19.64
+      "ecr": 19.67
     },
     {
       "player_id": "00-0032764",
       "name": "Derrick Henry",
       "position": "RB",
       "team": "BAL",
-      "ecr": 20.25
+      "ecr": 20.42
     },
     {
       "player_id": "00-0037228",
       "name": "Jaylen Warren",
       "position": "RB",
       "team": "PIT",
-      "ecr": 20.61
-    },
-    {
-      "player_id": "00-0038597",
-      "name": "Chase Brown",
-      "position": "RB",
-      "team": "CIN",
-      "ecr": 22.22
-    },
-    {
-      "player_id": "00-0038797",
-      "name": "Emanuel Wilson",
-      "position": "RB",
-      "team": "SEA",
-      "ecr": 23.33
+      "ecr": 21.15
     },
     {
       "player_id": "00-0040198",
       "name": "Ollie Gordon",
       "position": "RB",
       "team": "MIA",
-      "ecr": 23.75
+      "ecr": 23.27
+    },
+    {
+      "player_id": "00-0038797",
+      "name": "Emanuel Wilson",
+      "position": "RB",
+      "team": "SEA",
+      "ecr": 23.67
     },
     {
       "player_id": "00-0040715",
       "name": "Cam Skattebo",
       "position": "RB",
       "team": "NYG",
-      "ecr": 24.11
+      "ecr": 24.7
     },
     {
       "player_id": "00-0039794",
       "name": "Braelon Allen",
       "position": "RB",
       "team": "NYJ",
-      "ecr": 25.22
+      "ecr": 25.79
     },
     {
       "player_id": "00-0040730",
       "name": "RJ Harvey",
       "position": "RB",
       "team": "DEN",
-      "ecr": 25.97
+      "ecr": 26.18
+    },
+    {
+      "player_id": "00-0037746",
+      "name": "Brian Robinson",
+      "position": "RB",
+      "team": "ATL",
+      "ecr": 27.88
     },
     {
       "player_id": "00-0040236",
       "name": "Kyle Monangai",
       "position": "RB",
       "team": "CHI",
-      "ecr": 27.86
+      "ecr": 27.94
     },
     {
       "player_id": "00-0038120",
@@ -745,413 +724,385 @@
       "name": "Aaron Jones",
       "position": "RB",
       "team": "MIN",
-      "ecr": 29.78
-    },
-    {
-      "player_id": "00-0037746",
-      "name": "Brian Robinson",
-      "position": "RB",
-      "team": "ATL",
-      "ecr": 30.47
+      "ecr": 29.94
     },
     {
       "player_id": "00-0038555",
       "name": "Tank Bigsby",
       "position": "RB",
       "team": "PHI",
-      "ecr": 30.81
+      "ecr": 30.88
     },
     {
       "player_id": "00-0040583",
       "name": "Woody Marks",
       "position": "RB",
       "team": "HOU",
-      "ecr": 32.33
+      "ecr": 31.67
     },
     {
       "player_id": "00-0037263",
       "name": "Tyler Allgeier",
       "position": "RB",
       "team": "ARI",
-      "ecr": 32.39
+      "ecr": 32.48
     },
     {
       "player_id": "00-0034975",
       "name": "Justice Hill",
       "position": "RB",
       "team": "BAL",
-      "ecr": 33.36
+      "ecr": 33.21
     },
     {
       "player_id": "00-0040162",
       "name": "Dylan Sampson",
       "position": "RB",
       "team": "CLE",
-      "ecr": 34.19
-    },
-    {
-      "player_id": "00-0033526",
-      "name": "Samaje Perine",
-      "position": "RB",
-      "team": "CIN",
-      "ecr": 34.61
+      "ecr": 33.67
     },
     {
       "player_id": "00-0040784",
       "name": "Quinshon Judkins",
       "position": "RB",
       "team": "CLE",
-      "ecr": 35.64
+      "ecr": 35.12
     },
     {
       "player_id": "00-0040242",
       "name": "Jacory Croskey-Merritt",
       "position": "RB",
       "team": "WAS",
-      "ecr": 37.17
+      "ecr": 36.36
     },
     {
       "player_id": "00-0037525",
       "name": "Jordan Mason",
       "position": "RB",
       "team": "MIN",
-      "ecr": 38.14
+      "ecr": 37.88
     },
     {
       "player_id": "00-0037840",
       "name": "Kyren Williams",
       "position": "RB",
       "team": "LA",
-      "ecr": 39.33
+      "ecr": 39.18
     },
     {
       "player_id": "00-0036139",
       "name": "Rico Dowdle",
       "position": "RB",
       "team": "PIT",
-      "ecr": 40.83
+      "ecr": 39.73
     },
     {
       "player_id": "00-0039373",
       "name": "Audric Estime",
       "position": "RB",
       "team": "NO",
-      "ecr": 42.64
+      "ecr": 41.82
     },
     {
       "player_id": "00-0036158",
       "name": "JK Dobbins",
       "position": "RB",
       "team": "JAX",
-      "ecr": 42.72
+      "ecr": 41.85
     },
     {
       "player_id": "00-0039384",
       "name": "Tyrone Tracy",
       "position": "RB",
       "team": "NYG",
-      "ecr": 45.53
+      "ecr": 44.39
     },
     {
       "player_id": "00-0041052",
       "name": "Kaelon Black",
       "position": "RB",
       "team": "SF",
-      "ecr": 46.61
+      "ecr": 45.33
     },
     {
       "player_id": "00-0040878",
       "name": "Mike Washington",
       "position": "RB",
       "team": "LV",
-      "ecr": 47.14
+      "ecr": 45.94
     },
     {
       "player_id": "00-0041013",
       "name": "Emmett Johnson",
       "position": "RB",
       "team": "KC",
-      "ecr": 48.94
+      "ecr": 47.85
     },
     {
       "player_id": "00-0041027",
       "name": "Jeremiyah Love",
       "position": "RB",
       "team": "ARI",
-      "ecr": 50.28
+      "ecr": 48.67
     },
     {
       "player_id": "00-0040429",
       "name": "Josh Williams",
       "position": "RB",
       "team": "TB",
-      "ecr": 50.89
+      "ecr": 49.33
     },
     {
       "player_id": "00-0041125",
       "name": "Seth McGowan",
       "position": "RB",
       "team": "IND",
-      "ecr": 52.81
-    },
-    {
-      "player_id": "00-0033699",
-      "name": "Austin Ekeler",
-      "position": "RB",
-      "team": "WAS",
-      "ecr": 52.83
+      "ecr": 50.21
     },
     {
       "player_id": "00-0039344",
       "name": "Jonathon Brooks",
       "position": "RB",
       "team": "CAR",
-      "ecr": 52.97
-    },
-    {
-      "player_id": "00-0033906",
-      "name": "Alvin Kamara",
-      "position": "RB",
-      "team": "NO",
-      "ecr": 54.75
+      "ecr": 51.76
     },
     {
       "player_id": "00-0037157",
       "name": "Bam Knight",
       "position": "RB",
       "team": "ARI",
-      "ecr": 55.22
+      "ecr": 53.85
+    },
+    {
+      "player_id": "00-0033906",
+      "name": "Alvin Kamara",
+      "position": "RB",
+      "team": "NO",
+      "ecr": 54.39
+    },
+    {
+      "player_id": "00-0033699",
+      "name": "Austin Ekeler",
+      "position": "RB",
+      "team": "WAS",
+      "ecr": 54.42
     },
     {
       "player_id": "00-0035537",
       "name": "Ty Johnson",
       "position": "RB",
       "team": "BUF",
-      "ecr": 55.64
+      "ecr": 54.61
     },
     {
       "player_id": "00-0038685",
       "name": "Chris Brooks",
       "position": "RB",
       "team": "GB",
-      "ecr": 56.72
+      "ecr": 56.36
     },
     {
       "player_id": "00-0040466",
       "name": "Raheim Sanders",
       "position": "RB",
       "team": "CLE",
-      "ecr": 58.0
-    },
-    {
-      "player_id": "00-0037256",
-      "name": "Rachaad White",
-      "position": "RB",
-      "team": "WAS",
-      "ecr": 58.94
+      "ecr": 57.03
     },
     {
       "player_id": "00-0033897",
       "name": "Joe Mixon",
       "position": "RB",
       "team": "SEA",
-      "ecr": 54.69
+      "ecr": 54.23
+    },
+    {
+      "player_id": "00-0037256",
+      "name": "Rachaad White",
+      "position": "RB",
+      "team": "WAS",
+      "ecr": 58.67
     },
     {
       "player_id": "00-0039364",
       "name": "Sione Vaki",
       "position": "RB",
       "team": "DET",
-      "ecr": 62.11
-    },
-    {
-      "player_id": "00-0038454",
-      "name": "Keaton Mitchell",
-      "position": "RB",
-      "team": "LAC",
-      "ecr": 64.11
+      "ecr": 60.82
     },
     {
       "player_id": "00-0040556",
       "name": "Corey Kiner",
       "position": "RB",
       "team": "NE",
-      "ecr": 64.82
+      "ecr": 62.28
+    },
+    {
+      "player_id": "00-0038454",
+      "name": "Keaton Mitchell",
+      "position": "RB",
+      "team": "LAC",
+      "ecr": 63.66
     },
     {
       "player_id": "00-0036265",
       "name": "AJ Dillon",
       "position": "RB",
       "team": "PHI",
-      "ecr": 60.65
-    },
-    {
-      "player_id": "00-0029892",
-      "name": "Kyle Juszczyk",
-      "position": "RB",
-      "team": "SF",
-      "ecr": 66.3
+      "ecr": 60.17
     },
     {
       "player_id": "00-0041096",
       "name": "Kaytron Allen",
       "position": "RB",
       "team": "MIA",
-      "ecr": 66.42
+      "ecr": 66.31
+    },
+    {
+      "player_id": "00-0029892",
+      "name": "Kyle Juszczyk",
+      "position": "RB",
+      "team": "SF",
+      "ecr": 66.29
     },
     {
       "player_id": "00-0039874",
       "name": "Jaylen Wright",
       "position": "RB",
       "team": "MIA",
-      "ecr": 65.69
-    },
-    {
-      "player_id": "00-0038611",
-      "name": "Chris Rodriguez",
-      "position": "RB",
-      "team": "JAX",
-      "ecr": 66.31
-    },
-    {
-      "player_id": "00-0035250",
-      "name": "Devin Singletary",
-      "position": "RB",
-      "team": "NYG",
-      "ecr": 71.36
+      "ecr": 65.47
     },
     {
       "player_id": "00-0036906",
       "name": "Khalil Herbert",
       "position": "RB",
       "team": "ATL",
-      "ecr": 68.4
+      "ecr": 66.4
     },
     {
-      "player_id": "00-0039405",
-      "name": "Jawhar Jordan",
+      "player_id": "00-0038611",
+      "name": "Chris Rodriguez",
       "position": "RB",
-      "team": "HOU",
-      "ecr": 50.73
+      "team": "JAX",
+      "ecr": 66.63
     },
     {
-      "player_id": "00-0039875",
-      "name": "Ray Davis",
+      "player_id": "00-0035250",
+      "name": "Devin Singletary",
       "position": "RB",
-      "team": "BUF",
-      "ecr": 72.68
-    },
-    {
-      "player_id": "00-0040886",
-      "name": "Nicholas Singleton",
-      "position": "RB",
-      "team": "TEN",
-      "ecr": 75.9
-    },
-    {
-      "player_id": "00-0038705",
-      "name": "Emari Demercado",
-      "position": "RB",
-      "team": "HOU",
-      "ecr": 70.52
-    },
-    {
-      "player_id": "00-0037410",
-      "name": "Jashaun Corbin",
-      "position": "RB",
-      "team": "DAL",
-      "ecr": 74.77
-    },
-    {
-      "player_id": "00-0038738",
-      "name": "Hunter Luepke",
-      "position": "RB",
-      "team": "DAL",
-      "ecr": 75.69
-    },
-    {
-      "player_id": "00-0037197",
-      "name": "Isiah Pacheco",
-      "position": "RB",
-      "team": "DET",
-      "ecr": 75.85
-    },
-    {
-      "player_id": "00-0037085",
-      "name": "Tyler Badie",
-      "position": "RB",
-      "team": "DEN",
-      "ecr": 77.63
-    },
-    {
-      "player_id": "00-0036425",
-      "name": "DeeJay Dallas",
-      "position": "RB",
-      "team": "MIN",
-      "ecr": 77.13
+      "team": "NYG",
+      "ecr": 71.0
     },
     {
       "player_id": "00-0040208",
       "name": "Tahj Brooks",
       "position": "RB",
       "team": "CIN",
-      "ecr": 80.48
+      "ecr": 65.23
     },
     {
-      "player_id": "00-0032104",
-      "name": "Ameer Abdullah",
+      "player_id": "00-0039875",
+      "name": "Ray Davis",
       "position": "RB",
-      "team": "JAX",
-      "ecr": 79.75
+      "team": "BUF",
+      "ecr": 73.21
     },
     {
-      "player_id": "00-0039021",
-      "name": "Roschon Johnson",
+      "player_id": "00-0039405",
+      "name": "Jawhar Jordan",
       "position": "RB",
-      "team": "CHI",
-      "ecr": 79.79
+      "team": "HOU",
+      "ecr": 49.58
+    },
+    {
+      "player_id": "00-0040886",
+      "name": "Nicholas Singleton",
+      "position": "RB",
+      "team": "TEN",
+      "ecr": 74.83
+    },
+    {
+      "player_id": "00-0038705",
+      "name": "Emari Demercado",
+      "position": "RB",
+      "team": "HOU",
+      "ecr": 69.48
+    },
+    {
+      "player_id": "00-0037197",
+      "name": "Isiah Pacheco",
+      "position": "RB",
+      "team": "DET",
+      "ecr": 74.46
+    },
+    {
+      "player_id": "00-0038738",
+      "name": "Hunter Luepke",
+      "position": "RB",
+      "team": "DAL",
+      "ecr": 76.21
+    },
+    {
+      "player_id": "00-0037410",
+      "name": "Jashaun Corbin",
+      "position": "RB",
+      "team": "DAL",
+      "ecr": 74.0
+    },
+    {
+      "player_id": "00-0037085",
+      "name": "Tyler Badie",
+      "position": "RB",
+      "team": "DEN",
+      "ecr": 77.91
+    },
+    {
+      "player_id": "00-0036425",
+      "name": "DeeJay Dallas",
+      "position": "RB",
+      "team": "MIN",
+      "ecr": 76.14
     },
     {
       "player_id": "00-0040568",
       "name": "Lan Larison",
       "position": "RB",
       "team": "NE",
-      "ecr": 81.95
+      "ecr": 80.59
     },
     {
-      "player_id": "00-0040644",
-      "name": "Trevor Etienne",
+      "player_id": "00-0032104",
+      "name": "Ameer Abdullah",
       "position": "RB",
-      "team": "CAR",
-      "ecr": 84.71
+      "team": "JAX",
+      "ecr": 78.11
     },
     {
-      "player_id": "00-0040734",
-      "name": "TreVeyon Henderson",
+      "player_id": "00-0039021",
+      "name": "Roschon Johnson",
       "position": "RB",
-      "team": "NE",
-      "ecr": 66.85
+      "team": "CHI",
+      "ecr": 81.35
     },
     {
       "player_id": "00-0041129",
       "name": "Jam Miller",
       "position": "RB",
       "team": "ATL",
-      "ecr": 78.47
+      "ecr": 78.18
     },
     {
-      "player_id": "00-0038896",
-      "name": "Jacob Saylors",
+      "player_id": "00-0040644",
+      "name": "Trevor Etienne",
       "position": "RB",
-      "team": "DET",
-      "ecr": 92.11
+      "team": "CAR",
+      "ecr": 83.68
     },
     {
       "player_id": "00-0036727",
       "name": "Adam Prentice",
       "position": "RB",
       "team": "DEN",
-      "ecr": 82.5
+      "ecr": 82.57
     },
     {
       "player_id": "00-0039811",
@@ -1161,228 +1112,235 @@
       "ecr": 83.57
     },
     {
-      "player_id": "00-0039407",
-      "name": "Dylan Laube",
-      "position": "RB",
-      "team": "LV",
-      "ecr": 89.0
-    },
-    {
       "player_id": "00-0033376",
       "name": "Patrick Ricard",
       "position": "RB",
       "team": "NYG",
-      "ecr": 84.21
+      "ecr": 84.08
+    },
+    {
+      "player_id": "00-0038896",
+      "name": "Jacob Saylors",
+      "position": "RB",
+      "team": "DET",
+      "ecr": 91.31
+    },
+    {
+      "player_id": "00-0039407",
+      "name": "Dylan Laube",
+      "position": "RB",
+      "team": "LV",
+      "ecr": 87.71
     },
     {
       "player_id": "00-0040179",
       "name": "DJ Giddens",
       "position": "RB",
       "team": "IND",
-      "ecr": 90.69
+      "ecr": 89.36
     },
     {
       "player_id": "00-0040177",
       "name": "Jordan James",
       "position": "RB",
       "team": "SF",
-      "ecr": 93.06
-    },
-    {
-      "player_id": "00-0040238",
-      "name": "LeQuint Allen",
-      "position": "RB",
-      "team": "JAX",
-      "ecr": 83.5
-    },
-    {
-      "player_id": "00-0039325",
-      "name": "Carson Steele",
-      "position": "RB",
-      "team": "PHI",
-      "ecr": 92.64
-    },
-    {
-      "player_id": "00-0038551",
-      "name": "Kendre Miller",
-      "position": "RB",
-      "team": "DAL",
-      "ecr": 94.36
-    },
-    {
-      "player_id": "00-0038794",
-      "name": "Jaleel McLaughlin",
-      "position": "RB",
-      "team": "LAC",
-      "ecr": 93.6
-    },
-    {
-      "player_id": "00-0039798",
-      "name": "Isaiah Davis",
-      "position": "RB",
-      "team": "NYJ",
-      "ecr": 95.56
-    },
-    {
-      "player_id": "00-0037594",
-      "name": "Julius Chestnut",
-      "position": "RB",
-      "team": "TEN",
-      "ecr": 92.38
-    },
-    {
-      "player_id": "00-0038409",
-      "name": "Lew Nichols",
-      "position": "RB",
-      "team": "PIT",
-      "ecr": 94.25
-    },
-    {
-      "player_id": "00-0036924",
-      "name": "Michael Carter",
-      "position": "RB",
-      "team": "TEN",
-      "ecr": 98.75
+      "ecr": 91.67
     },
     {
       "player_id": "00-0039391",
       "name": "Kimani Vidal",
       "position": "RB",
       "team": "LAC",
-      "ecr": 84.6
+      "ecr": 77.44
     },
     {
-      "player_id": "00-0039796",
-      "name": "Rasheen Ali",
+      "player_id": "00-0039266",
+      "name": "Kendall Milton",
       "position": "RB",
-      "team": "BAL",
-      "ecr": 94.83
+      "team": "CIN",
+      "ecr": 83.9
     },
     {
-      "player_id": "00-0038040",
-      "name": "Zamir White",
+      "player_id": "00-0039325",
+      "name": "Carson Steele",
       "position": "RB",
-      "team": "NO",
-      "ecr": 99.43
+      "team": "PHI",
+      "ecr": 89.27
+    },
+    {
+      "player_id": "00-0038794",
+      "name": "Jaleel McLaughlin",
+      "position": "RB",
+      "team": "LAC",
+      "ecr": 90.33
+    },
+    {
+      "player_id": "00-0038551",
+      "name": "Kendre Miller",
+      "position": "RB",
+      "team": "DAL",
+      "ecr": 90.89
+    },
+    {
+      "player_id": "00-0040734",
+      "name": "TreVeyon Henderson",
+      "position": "RB",
+      "team": "NE",
+      "ecr": 63.5
+    },
+    {
+      "player_id": "00-0039798",
+      "name": "Isaiah Davis",
+      "position": "RB",
+      "team": "NYJ",
+      "ecr": 93.5
     },
     {
       "player_id": "00-0037557",
       "name": "Ronnie Rivers",
       "position": "RB",
       "team": "LA",
-      "ecr": 97.5
-    },
-    {
-      "player_id": "00-0037617",
-      "name": "Hassan Haskins",
-      "position": "RB",
-      "team": "CLE",
-      "ecr": 98.83
-    },
-    {
-      "player_id": "00-0036187",
-      "name": "Reggie Gilliam",
-      "position": "RB",
-      "team": "NE",
-      "ecr": 96.8
-    },
-    {
-      "player_id": "00-0034959",
-      "name": "Andrew Beck",
-      "position": "RB",
-      "team": "NYJ",
-      "ecr": 98.6
-    },
-    {
-      "player_id": "00-0040959",
-      "name": "Jaydn Ott",
-      "position": "RB",
-      "team": "KC",
-      "ecr": 100.0
-    },
-    {
-      "player_id": "00-0035567",
-      "name": "Craig Reynolds",
-      "position": "RB",
-      "team": "TB",
-      "ecr": 102.2
-    },
-    {
-      "player_id": "00-0033553",
-      "name": "James Conner",
-      "position": "RB",
-      "team": "ARI",
-      "ecr": 93.67
-    },
-    {
-      "player_id": "00-0040888",
-      "name": "Adam Randall",
-      "position": "RB",
-      "team": "BAL",
-      "ecr": 98.0
-    },
-    {
-      "player_id": "00-0038397",
-      "name": "Evan Hull",
-      "position": "RB",
-      "team": "ARI",
-      "ecr": 98.33
+      "ecr": 94.75
     },
     {
       "player_id": "00-0037120",
       "name": "Tyler Goodson",
       "position": "RB",
       "team": "DAL",
-      "ecr": 99.67
+      "ecr": 80.6
     },
     {
-      "player_id": "00-0039703",
-      "name": "Cody Schrader",
+      "player_id": "00-0037594",
+      "name": "Julius Chestnut",
       "position": "RB",
-      "team": "DEN",
-      "ecr": 92.0
+      "team": "TEN",
+      "ecr": 97.57
     },
     {
-      "player_id": "00-0037267",
-      "name": "Jerome Ford",
+      "player_id": "00-0036924",
+      "name": "Michael Carter",
+      "position": "RB",
+      "team": "TEN",
+      "ecr": 95.33
+    },
+    {
+      "player_id": "00-0040238",
+      "name": "LeQuint Allen",
+      "position": "RB",
+      "team": "JAX",
+      "ecr": 82.25
+    },
+    {
+      "player_id": "00-0038409",
+      "name": "Lew Nichols",
+      "position": "RB",
+      "team": "PIT",
+      "ecr": 92.4
+    },
+    {
+      "player_id": "00-0039796",
+      "name": "Rasheen Ali",
+      "position": "RB",
+      "team": "BAL",
+      "ecr": 93.8
+    },
+    {
+      "player_id": "00-0034959",
+      "name": "Andrew Beck",
+      "position": "RB",
+      "team": "NYJ",
+      "ecr": 94.4
+    },
+    {
+      "player_id": "00-0040888",
+      "name": "Adam Randall",
+      "position": "RB",
+      "team": "BAL",
+      "ecr": 95.4
+    },
+    {
+      "player_id": "00-0040959",
+      "name": "Jaydn Ott",
+      "position": "RB",
+      "team": "KC",
+      "ecr": 99.83
+    },
+    {
+      "player_id": "00-0038040",
+      "name": "Zamir White",
+      "position": "RB",
+      "team": "NO",
+      "ecr": 100.17
+    },
+    {
+      "player_id": "00-0037617",
+      "name": "Hassan Haskins",
+      "position": "RB",
+      "team": "CLE",
+      "ecr": 98.2
+    },
+    {
+      "player_id": "00-0035567",
+      "name": "Craig Reynolds",
+      "position": "RB",
+      "team": "TB",
+      "ecr": 103.0
+    },
+    {
+      "player_id": "00-0033553",
+      "name": "James Conner",
       "position": "RB",
       "team": "ARI",
-      "ecr": 93.0
+      "ecr": 95.33
+    },
+    {
+      "player_id": "00-0038397",
+      "name": "Evan Hull",
+      "position": "RB",
+      "team": "ARI",
+      "ecr": 97.67
+    },
+    {
+      "player_id": "00-0040021",
+      "name": "Phil Mafah",
+      "position": "RB",
+      "team": "NYG",
+      "ecr": 90.5
     },
     {
       "player_id": "00-0040394",
       "name": "Anthony Tyus",
       "position": "RB",
       "team": "CAR",
-      "ecr": 103.33
+      "ecr": 102.33
     },
     {
-      "player_id": "00-0039361",
-      "name": "Bucky Irving",
+      "player_id": "00-0036187",
+      "name": "Reggie Gilliam",
       "position": "RB",
-      "team": "TB",
-      "ecr": 97.5
+      "team": "NE",
+      "ecr": 93.0
+    },
+    {
+      "player_id": "00-0039703",
+      "name": "Cody Schrader",
+      "position": "RB",
+      "team": "DEN",
+      "ecr": 93.5
+    },
+    {
+      "player_id": "00-0037267",
+      "name": "Jerome Ford",
+      "position": "RB",
+      "team": "ARI",
+      "ecr": 95.0
     },
     {
       "player_id": "00-0036842",
       "name": "Kene Nwangwu",
       "position": "RB",
       "team": "NYJ",
-      "ecr": 108.5
-    },
-    {
-      "player_id": "00-0039363",
-      "name": "Isaac Guerendo",
-      "position": "RB",
-      "team": "SF",
-      "ecr": 113.5
-    },
-    {
-      "player_id": "00-0038389",
-      "name": "Israel Abanikanda",
-      "position": "RB",
-      "team": "DAL",
-      "ecr": 115.5
+      "ecr": 110.5
     },
     {
       "player_id": "00-0041277",
@@ -1392,81 +1350,81 @@
       "ecr": 116.5
     },
     {
+      "player_id": "00-0038389",
+      "name": "Israel Abanikanda",
+      "position": "RB",
+      "team": "DAL",
+      "ecr": 117.5
+    },
+    {
       "player_id": "00-0041490",
       "name": "Eli Heidenreich",
       "position": "RB",
       "team": "PIT",
-      "ecr": 119.0
-    },
-    {
-      "player_id": "00-0039652",
-      "name": "Jabari Small",
-      "position": "RB",
-      "team": "DET",
-      "ecr": 121.5
+      "ecr": 120.0
     },
     {
       "player_id": "00-0036900",
       "name": "JaMarr Chase",
       "position": "WR",
       "team": "CIN",
-      "ecr": 1.44
+      "ecr": 1.41
     },
     {
       "player_id": "00-0038543",
       "name": "Jaxon Smith-Njigba",
       "position": "WR",
       "team": "SEA",
-      "ecr": 1.58
+      "ecr": 1.63
     },
     {
       "player_id": "00-0036358",
       "name": "CeeDee Lamb",
       "position": "WR",
       "team": "DAL",
-      "ecr": 3.08
+      "ecr": 3.19
     },
     {
       "player_id": "00-0036322",
       "name": "Justin Jefferson",
       "position": "WR",
       "team": "MIN",
-      "ecr": 4.0
+      "ecr": 3.88
     },
     {
       "player_id": "00-0040667",
       "name": "Matthew Golden",
       "position": "WR",
       "team": "GB",
-      "ecr": 6.5
+      "ecr": 6.53
     },
     {
       "player_id": "00-0038124",
       "name": "Christian Watson",
       "position": "WR",
       "team": "GB",
-      "ecr": 6.69
+      "ecr": 6.91
     },
     {
       "player_id": "00-0038606",
       "name": "Parker Washington",
       "position": "WR",
       "team": "JAX",
-      "ecr": 6.89
+      "ecr": 7.06
     },
     {
       "player_id": "00-0036410",
       "name": "Tee Higgins",
       "position": "WR",
       "team": "CIN",
-      "ecr": 8.28
+      "ecr": 7.66
     },
     {
       "player_id": "00-0037239",
       "name": "Chris Olave",
       "position": "WR",
       "team": "NO",
-      "ecr": 9.08
+      "ecr": 9.28
     },
     {
       "player_id": "00-0039064",
@@ -1480,70 +1438,70 @@
       "name": "Tetairoa McMillan",
       "position": "WR",
       "team": "CAR",
-      "ecr": 11.86
+      "ecr": 11.84
     },
     {
       "player_id": "00-0039337",
       "name": "Malik Nabers",
       "position": "WR",
       "team": "NYG",
-      "ecr": 11.97
+      "ecr": 12.38
     },
     {
       "player_id": "00-0037247",
       "name": "George Pickens",
       "position": "WR",
       "team": "DAL",
-      "ecr": 12.81
+      "ecr": 12.5
     },
     {
       "player_id": "00-0040134",
       "name": "Pat Bryant",
       "position": "WR",
       "team": "DEN",
-      "ecr": 15.5
+      "ecr": 15.44
     },
     {
       "player_id": "00-0037740",
       "name": "Garrett Wilson",
       "position": "WR",
       "team": "NYJ",
-      "ecr": 16.78
-    },
-    {
-      "player_id": "00-0037240",
-      "name": "Jameson Williams",
-      "position": "WR",
-      "team": "DET",
-      "ecr": 18.61
+      "ecr": 17.06
     },
     {
       "player_id": "00-0034827",
       "name": "DJ Moore",
       "position": "WR",
       "team": "BUF",
-      "ecr": 18.75
+      "ecr": 18.47
     },
     {
-      "player_id": "00-0039919",
-      "name": "Rome Odunze",
+      "player_id": "00-0037240",
+      "name": "Jameson Williams",
       "position": "WR",
-      "team": "CHI",
-      "ecr": 19.31
+      "team": "DET",
+      "ecr": 18.53
     },
     {
       "player_id": "00-0039915",
       "name": "Ladd McConkey",
       "position": "WR",
       "team": "LAC",
-      "ecr": 19.47
+      "ecr": 19.25
+    },
+    {
+      "player_id": "00-0039919",
+      "name": "Rome Odunze",
+      "position": "WR",
+      "team": "CHI",
+      "ecr": 19.28
     },
     {
       "player_id": "00-0036554",
       "name": "Nico Collins",
       "position": "WR",
       "team": "HOU",
-      "ecr": 19.67
+      "ecr": 19.44
     },
     {
       "player_id": "00-0036912",
@@ -1557,356 +1515,342 @@
       "name": "Luther Burden",
       "position": "WR",
       "team": "CHI",
-      "ecr": 21.44
+      "ecr": 21.78
     },
     {
       "player_id": "00-0037261",
       "name": "Khalil Shakir",
       "position": "WR",
       "team": "BUF",
-      "ecr": 21.78
+      "ecr": 21.91
     },
     {
       "player_id": "00-0034960",
       "name": "Jakobi Meyers",
       "position": "WR",
       "team": "JAX",
-      "ecr": 23.47
+      "ecr": 23.59
     },
     {
       "player_id": "00-0041547",
       "name": "KC Concepcion",
       "position": "WR",
       "team": "CLE",
-      "ecr": 26.28
-    },
-    {
-      "player_id": "00-0031588",
-      "name": "Stefon Diggs",
-      "position": "WR",
-      "team": "WAS",
-      "ecr": 28.03
-    },
-    {
-      "player_id": "00-0039491",
-      "name": "Jalen Coker",
-      "position": "WR",
-      "team": "CAR",
-      "ecr": 29.03
-    },
-    {
-      "player_id": "00-0040170",
-      "name": "Elic Ayomanor",
-      "position": "WR",
-      "team": "TEN",
-      "ecr": 29.17
-    },
-    {
-      "player_id": "00-0041368",
-      "name": "Harrison Wallace",
-      "position": "WR",
-      "team": "ARI",
-      "ecr": 29.83
-    },
-    {
-      "player_id": "00-0038994",
-      "name": "Jordan Addison",
-      "position": "WR",
-      "team": "MIN",
-      "ecr": 30.11
-    },
-    {
-      "player_id": "00-0030279",
-      "name": "Keenan Allen",
-      "position": "WR",
-      "team": "SF",
-      "ecr": 32.86
+      "ecr": 26.0
     },
     {
       "player_id": "00-0036963",
       "name": "Amon-Ra St Brown",
       "position": "WR",
       "team": "DET",
-      "ecr": 21.36
+      "ecr": 21.94
+    },
+    {
+      "player_id": "00-0040170",
+      "name": "Elic Ayomanor",
+      "position": "WR",
+      "team": "TEN",
+      "ecr": 28.97
+    },
+    {
+      "player_id": "00-0041368",
+      "name": "Harrison Wallace",
+      "position": "WR",
+      "team": "ARI",
+      "ecr": 29.56
+    },
+    {
+      "player_id": "00-0039491",
+      "name": "Jalen Coker",
+      "position": "WR",
+      "team": "CAR",
+      "ecr": 30.0
+    },
+    {
+      "player_id": "00-0038994",
+      "name": "Jordan Addison",
+      "position": "WR",
+      "team": "MIN",
+      "ecr": 30.09
+    },
+    {
+      "player_id": "00-0031588",
+      "name": "Stefon Diggs",
+      "position": "WR",
+      "team": "WAS",
+      "ecr": 30.22
+    },
+    {
+      "player_id": "00-0030279",
+      "name": "Keenan Allen",
+      "position": "WR",
+      "team": "SF",
+      "ecr": 30.78
     },
     {
       "player_id": "00-0035640",
       "name": "DK Metcalf",
       "position": "WR",
       "team": "PIT",
-      "ecr": 33.89
+      "ecr": 33.16
     },
     {
       "player_id": "00-0036613",
       "name": "Jaylen Waddle",
       "position": "WR",
       "team": "DEN",
-      "ecr": 34.56
+      "ecr": 34.59
     },
     {
       "player_id": "00-0041523",
       "name": "Caleb Douglas",
       "position": "WR",
       "team": "MIA",
-      "ecr": 35.25
+      "ecr": 35.84
     },
     {
       "player_id": "00-0038563",
       "name": "Tre Tucker",
       "position": "WR",
       "team": "LV",
-      "ecr": 35.39
+      "ecr": 35.91
     },
     {
       "player_id": "00-0040129",
       "name": "Emeka Egbuka",
       "position": "WR",
       "team": "TB",
-      "ecr": 36.56
-    },
-    {
-      "player_id": "00-0038997",
-      "name": "Josh Downs",
-      "position": "WR",
-      "team": "KC",
-      "ecr": 38.06
-    },
-    {
-      "player_id": "00-0038544",
-      "name": "Quentin Johnston",
-      "position": "WR",
-      "team": "LAC",
-      "ecr": 39.86
+      "ecr": 36.81
     },
     {
       "player_id": "00-0040522",
       "name": "Xavier Restrepo",
       "position": "WR",
       "team": "TEN",
-      "ecr": 40.11
+      "ecr": 38.66
+    },
+    {
+      "player_id": "00-0038997",
+      "name": "Josh Downs",
+      "position": "WR",
+      "team": "KC",
+      "ecr": 38.97
+    },
+    {
+      "player_id": "00-0038544",
+      "name": "Quentin Johnston",
+      "position": "WR",
+      "team": "LAC",
+      "ecr": 39.31
     },
     {
       "player_id": "00-0039067",
       "name": "Rashee Rice",
       "position": "WR",
       "team": "KC",
-      "ecr": 40.44
+      "ecr": 40.06
     },
     {
       "player_id": "00-0041040",
       "name": "Antonio Williams",
       "position": "WR",
       "team": "WAS",
-      "ecr": 40.75
+      "ecr": 41.06
     },
     {
       "player_id": "00-0041037",
       "name": "Denzel Boston",
       "position": "WR",
       "team": "CLE",
-      "ecr": 41.39
+      "ecr": 42.16
     },
     {
       "player_id": "00-0041048",
       "name": "Ted Hurst",
       "position": "WR",
       "team": "TB",
-      "ecr": 43.11
-    },
-    {
-      "player_id": "00-0040590",
-      "name": "Konata Mumpfield",
-      "position": "WR",
-      "team": "LA",
-      "ecr": 44.58
+      "ecr": 42.59
     },
     {
       "player_id": "00-0038618",
       "name": "Xavier Hutchinson",
       "position": "WR",
       "team": "HOU",
-      "ecr": 44.72
+      "ecr": 44.78
+    },
+    {
+      "player_id": "00-0040590",
+      "name": "Konata Mumpfield",
+      "position": "WR",
+      "team": "LA",
+      "ecr": 44.91
     },
     {
       "player_id": "00-0041029",
       "name": "Jordyn Tyson",
       "position": "WR",
       "team": "NO",
-      "ecr": 46.97
+      "ecr": 46.53
     },
     {
       "player_id": "00-0041070",
       "name": "Reggie Virgil",
       "position": "WR",
       "team": "ARI",
-      "ecr": 48.67
+      "ecr": 48.81
     },
     {
       "player_id": "00-0039849",
       "name": "Marvin Harrison",
       "position": "WR",
       "team": "HOU",
-      "ecr": 49.81
+      "ecr": 49.47
     },
     {
       "player_id": "00-0037741",
       "name": "Jahan Dotson",
       "position": "WR",
       "team": "ATL",
-      "ecr": 51.0
+      "ecr": 50.53
     },
     {
       "player_id": "00-0039890",
       "name": "Adonai Mitchell",
       "position": "WR",
       "team": "NYJ",
-      "ecr": 51.25
+      "ecr": 51.59
     },
     {
       "player_id": "00-0039410",
       "name": "Ryan Flournoy",
       "position": "WR",
       "team": "DAL",
-      "ecr": 53.17
+      "ecr": 52.72
     },
     {
       "player_id": "00-0041042",
       "name": "Malachi Fields",
       "position": "WR",
       "team": "NYG",
-      "ecr": 53.61
-    },
-    {
-      "player_id": "00-0039424",
-      "name": "Devaughn Vele",
-      "position": "WR",
-      "team": "NO",
-      "ecr": 54.11
+      "ecr": 53.78
     },
     {
       "player_id": "00-0033555",
       "name": "Mack Hollins",
       "position": "WR",
       "team": "NE",
-      "ecr": 54.42
+      "ecr": 54.25
     },
     {
-      "player_id": "00-0041511",
-      "name": "Omar Cooper",
+      "player_id": "00-0039424",
+      "name": "Devaughn Vele",
       "position": "WR",
-      "team": "NYJ",
-      "ecr": 56.78
+      "team": "NO",
+      "ecr": 54.38
     },
     {
       "player_id": "00-0040870",
       "name": "JaKobi Lane",
       "position": "WR",
       "team": "BAL",
-      "ecr": 57.28
+      "ecr": 56.69
+    },
+    {
+      "player_id": "00-0041511",
+      "name": "Omar Cooper",
+      "position": "WR",
+      "team": "NYJ",
+      "ecr": 57.69
     },
     {
       "player_id": "00-0040009",
       "name": "Savion Williams",
       "position": "WR",
       "team": "GB",
-      "ecr": 58.53
+      "ecr": 58.34
     },
     {
       "player_id": "00-0040867",
       "name": "Makai Lemon",
       "position": "WR",
       "team": "PHI",
-      "ecr": 59.08
+      "ecr": 59.66
     },
     {
       "player_id": "00-0038621",
       "name": "Demario Douglas",
       "position": "WR",
       "team": "NE",
-      "ecr": 61.39
-    },
-    {
-      "player_id": "00-0041489",
-      "name": "Germie Bernard",
-      "position": "WR",
-      "team": "PIT",
-      "ecr": 63.14
-    },
-    {
-      "player_id": "00-0037816",
-      "name": "Romeo Doubs",
-      "position": "WR",
-      "team": "NE",
-      "ecr": 63.67
-    },
-    {
-      "player_id": "00-0039816",
-      "name": "Anthony Gould",
-      "position": "WR",
-      "team": "IND",
-      "ecr": 63.78
+      "ecr": 61.88
     },
     {
       "player_id": "00-0032951",
       "name": "Laquon Treadwell",
       "position": "WR",
       "team": "IND",
-      "ecr": 64.17
+      "ecr": 63.09
+    },
+    {
+      "player_id": "00-0041489",
+      "name": "Germie Bernard",
+      "position": "WR",
+      "team": "PIT",
+      "ecr": 63.5
+    },
+    {
+      "player_id": "00-0039816",
+      "name": "Anthony Gould",
+      "position": "WR",
+      "team": "IND",
+      "ecr": 63.56
     },
     {
       "player_id": "00-0041525",
       "name": "Chris Bell",
       "position": "WR",
       "team": "MIA",
-      "ecr": 64.86
+      "ecr": 63.84
+    },
+    {
+      "player_id": "00-0037816",
+      "name": "Romeo Doubs",
+      "position": "WR",
+      "team": "NE",
+      "ecr": 63.97
     },
     {
       "player_id": "00-0033908",
       "name": "Cooper Kupp",
       "position": "WR",
       "team": "SEA",
-      "ecr": 66.36
-    },
-    {
-      "player_id": "00-0032464",
-      "name": "Kalif Raymond",
-      "position": "WR",
-      "team": "CHI",
-      "ecr": 67.2
+      "ecr": 66.72
     },
     {
       "player_id": "00-0039855",
       "name": "Jalen McMillan",
       "position": "WR",
       "team": "TB",
-      "ecr": 70.69
+      "ecr": 68.28
+    },
+    {
+      "player_id": "00-0032464",
+      "name": "Kalif Raymond",
+      "position": "WR",
+      "team": "CHI",
+      "ecr": 67.26
     },
     {
       "player_id": "00-0041044",
       "name": "Zachariah Branch",
       "position": "WR",
       "team": "ATL",
-      "ecr": 68.26
+      "ecr": 68.32
     },
     {
       "player_id": "00-0041100",
       "name": "Josh Cameron",
       "position": "WR",
       "team": "JAX",
-      "ecr": 72.66
-    },
-    {
-      "player_id": "00-0039901",
-      "name": "Keon Coleman",
-      "position": "WR",
-      "team": "BUF",
-      "ecr": 74.86
-    },
-    {
-      "player_id": "00-0036407",
-      "name": "Jerry Jeudy",
-      "position": "WR",
-      "team": "CLE",
       "ecr": 72.91
     },
     {
@@ -1914,637 +1858,623 @@
       "name": "Calvin Ridley",
       "position": "WR",
       "team": "TEN",
-      "ecr": 75.21
+      "ecr": 73.81
+    },
+    {
+      "player_id": "00-0036407",
+      "name": "Jerry Jeudy",
+      "position": "WR",
+      "team": "CLE",
+      "ecr": 72.97
+    },
+    {
+      "player_id": "00-0039901",
+      "name": "Keon Coleman",
+      "position": "WR",
+      "team": "BUF",
+      "ecr": 75.32
     },
     {
       "player_id": "00-0034348",
       "name": "Courtland Sutton",
       "position": "WR",
       "team": "DEN",
-      "ecr": 75.97
-    },
-    {
-      "player_id": "00-0040669",
-      "name": "Isaac TeSlaa",
-      "position": "WR",
-      "team": "DET",
-      "ecr": 77.41
-    },
-    {
-      "player_id": "00-0040890",
-      "name": "Cyrus Allen",
-      "position": "WR",
-      "team": "KC",
-      "ecr": 79.79
-    },
-    {
-      "player_id": "00-0036646",
-      "name": "Simi Fehoko",
-      "position": "WR",
-      "team": "ARI",
-      "ecr": 78.21
-    },
-    {
-      "player_id": "00-0037545",
-      "name": "Rashid Shaheed",
-      "position": "WR",
-      "team": "SEA",
-      "ecr": 81.06
-    },
-    {
-      "player_id": "00-0041529",
-      "name": "Kevin Coleman",
-      "position": "WR",
-      "team": "MIA",
-      "ecr": 78.69
+      "ecr": 76.42
     },
     {
       "player_id": "00-0040172",
       "name": "Jordan Watkins",
       "position": "WR",
       "team": "SF",
-      "ecr": 78.84
+      "ecr": 73.93
+    },
+    {
+      "player_id": "00-0040669",
+      "name": "Isaac TeSlaa",
+      "position": "WR",
+      "team": "DET",
+      "ecr": 77.39
+    },
+    {
+      "player_id": "00-0036646",
+      "name": "Simi Fehoko",
+      "position": "WR",
+      "team": "ARI",
+      "ecr": 77.97
+    },
+    {
+      "player_id": "00-0040890",
+      "name": "Cyrus Allen",
+      "position": "WR",
+      "team": "KC",
+      "ecr": 80.27
+    },
+    {
+      "player_id": "00-0041529",
+      "name": "Kevin Coleman",
+      "position": "WR",
+      "team": "MIA",
+      "ecr": 78.17
+    },
+    {
+      "player_id": "00-0037545",
+      "name": "Rashid Shaheed",
+      "position": "WR",
+      "team": "SEA",
+      "ecr": 81.13
     },
     {
       "player_id": "00-0039894",
       "name": "Xavier Worthy",
       "position": "WR",
       "team": "KC",
-      "ecr": 82.15
+      "ecr": 83.1
     },
     {
       "player_id": "00-0039893",
       "name": "Brian Thomas",
       "position": "WR",
       "team": "JAX",
-      "ecr": 86.16
-    },
-    {
-      "player_id": "00-0035021",
-      "name": "Ashton Dulin",
-      "position": "WR",
-      "team": "IND",
-      "ecr": 90.81
+      "ecr": 85.52
     },
     {
       "player_id": "00-0033921",
       "name": "Chris Godwin",
       "position": "WR",
       "team": "TB",
-      "ecr": 86.23
-    },
-    {
-      "player_id": "00-0036849",
-      "name": "Tutu Atwell",
-      "position": "WR",
-      "team": "LA",
-      "ecr": 91.31
-    },
-    {
-      "player_id": "00-0037291",
-      "name": "Jalen Nailor",
-      "position": "WR",
-      "team": "LV",
-      "ecr": 88.57
-    },
-    {
-      "player_id": "00-0040506",
-      "name": "Myles Price",
-      "position": "WR",
-      "team": "MIN",
-      "ecr": 86.29
-    },
-    {
-      "player_id": "00-0032775",
-      "name": "Demarcus Robinson",
-      "position": "WR",
-      "team": "SF",
-      "ecr": 93.33
-    },
-    {
-      "player_id": "00-0036252",
-      "name": "Michael Pittman",
-      "position": "WR",
-      "team": "PIT",
-      "ecr": 93.37
+      "ecr": 85.04
     },
     {
       "player_id": "00-0040729",
       "name": "Jack Bech",
       "position": "WR",
       "team": "LV",
-      "ecr": 90.97
+      "ecr": 82.81
+    },
+    {
+      "player_id": "00-0032775",
+      "name": "Demarcus Robinson",
+      "position": "WR",
+      "team": "SF",
+      "ecr": 88.62
+    },
+    {
+      "player_id": "00-0037291",
+      "name": "Jalen Nailor",
+      "position": "WR",
+      "team": "LV",
+      "ecr": 86.82
+    },
+    {
+      "player_id": "00-0035021",
+      "name": "Ashton Dulin",
+      "position": "WR",
+      "team": "IND",
+      "ecr": 90.18
+    },
+    {
+      "player_id": "00-0040506",
+      "name": "Myles Price",
+      "position": "WR",
+      "team": "MIN",
+      "ecr": 86.08
+    },
+    {
+      "player_id": "00-0036849",
+      "name": "Tutu Atwell",
+      "position": "WR",
+      "team": "LA",
+      "ecr": 92.04
+    },
+    {
+      "player_id": "00-0036252",
+      "name": "Michael Pittman",
+      "position": "WR",
+      "team": "PIT",
+      "ecr": 92.48
     },
     {
       "player_id": "00-0037614",
       "name": "John Metchie",
       "position": "WR",
       "team": "CAR",
-      "ecr": 92.69
+      "ecr": 90.62
     },
     {
       "player_id": "00-0038619",
       "name": "Andrei Iosivas",
       "position": "WR",
       "team": "CIN",
-      "ecr": 94.31
+      "ecr": 93.54
     },
     {
       "player_id": "00-0040785",
       "name": "Dohnte Meyers",
       "position": "WR",
       "team": "CIN",
-      "ecr": 98.2
+      "ecr": 96.35
     },
     {
       "player_id": "00-0039868",
       "name": "Troy Franklin",
       "position": "WR",
       "team": "DEN",
-      "ecr": 95.79
-    },
-    {
-      "player_id": "00-0036463",
-      "name": "Chris Blair",
-      "position": "WR",
-      "team": "ATL",
-      "ecr": 93.08
-    },
-    {
-      "player_id": "00-0041399",
-      "name": "CJ Daniels",
-      "position": "WR",
-      "team": "LA",
-      "ecr": 99.25
+      "ecr": 96.35
     },
     {
       "player_id": "00-0039739",
       "name": "Roman Wilson",
       "position": "WR",
       "team": "PIT",
-      "ecr": 96.35
+      "ecr": 96.64
     },
     {
-      "player_id": "00-0040237",
-      "name": "Tez Johnson",
+      "player_id": "00-0036463",
+      "name": "Chris Blair",
       "position": "WR",
-      "team": "TB",
-      "ecr": 102.21
+      "team": "ATL",
+      "ecr": 92.35
+    },
+    {
+      "player_id": "00-0041399",
+      "name": "CJ Daniels",
+      "position": "WR",
+      "team": "LA",
+      "ecr": 99.4
     },
     {
       "player_id": "00-0038608",
       "name": "Kayshon Boutte",
       "position": "WR",
       "team": "HOU",
-      "ecr": 89.68
+      "ecr": 88.0
     },
     {
-      "player_id": "00-0040718",
-      "name": "Travis Hunter",
+      "player_id": "00-0040237",
+      "name": "Tez Johnson",
       "position": "WR",
-      "team": "JAX",
-      "ecr": 101.85
+      "team": "TB",
+      "ecr": 102.16
     },
     {
       "player_id": "00-0040618",
       "name": "Max Hurleman",
       "position": "WR",
       "team": "PIT",
-      "ecr": 106.28
+      "ecr": 104.6
     },
     {
-      "player_id": "00-0038976",
-      "name": "Marvin Mims",
+      "player_id": "00-0040718",
+      "name": "Travis Hunter",
       "position": "WR",
-      "team": "DEN",
-      "ecr": 107.22
+      "team": "JAX",
+      "ecr": 101.87
     },
     {
       "player_id": "00-0036415",
       "name": "Van Jefferson",
       "position": "WR",
       "team": "WAS",
-      "ecr": 98.8
+      "ecr": 100.1
     },
     {
-      "player_id": "00-0041132",
-      "name": "Deion Burks",
+      "player_id": "00-0038976",
+      "name": "Marvin Mims",
       "position": "WR",
-      "team": "IND",
-      "ecr": 104.1
-    },
-    {
-      "player_id": "00-0040727",
-      "name": "Tre Harris",
-      "position": "WR",
-      "team": "LAC",
-      "ecr": 73.93
+      "team": "DEN",
+      "ecr": 107.14
     },
     {
       "player_id": "00-0041051",
       "name": "Zavion Thomas",
       "position": "WR",
       "team": "CHI",
-      "ecr": 102.45
+      "ecr": 102.26
+    },
+    {
+      "player_id": "00-0041132",
+      "name": "Deion Burks",
+      "position": "WR",
+      "team": "IND",
+      "ecr": 104.06
     },
     {
       "player_id": "00-0036980",
       "name": "Elijah Moore",
       "position": "WR",
       "team": "PHI",
-      "ecr": 102.28
-    },
-    {
-      "player_id": "00-0037801",
-      "name": "KaVontae Turpin",
-      "position": "WR",
-      "team": "DAL",
-      "ecr": 107.29
+      "ecr": 101.47
     },
     {
       "player_id": "00-0038573",
       "name": "Derius Davis",
       "position": "WR",
       "team": "LAC",
-      "ecr": 102.13
+      "ecr": 98.56
     },
     {
-      "player_id": "00-0037666",
-      "name": "Jalen Tolbert",
+      "player_id": "00-0037801",
+      "name": "KaVontae Turpin",
       "position": "WR",
-      "team": "MIA",
-      "ecr": 107.64
-    },
-    {
-      "player_id": "00-0036309",
-      "name": "Darnell Mooney",
-      "position": "WR",
-      "team": "NYG",
-      "ecr": 109.0
-    },
-    {
-      "player_id": "00-0038359",
-      "name": "Xavier Smith",
-      "position": "WR",
-      "team": "LA",
-      "ecr": 113.53
-    },
-    {
-      "player_id": "00-0037091",
-      "name": "Bo Melton",
-      "position": "WR",
-      "team": "GB",
-      "ecr": 117.81
-    },
-    {
-      "player_id": "00-0040876",
-      "name": "Elijah Sarratt",
-      "position": "WR",
-      "team": "BAL",
-      "ecr": 111.86
-    },
-    {
-      "player_id": "00-0040648",
-      "name": "Tory Horton",
-      "position": "WR",
-      "team": "SEA",
-      "ecr": 117.67
-    },
-    {
-      "player_id": "00-0035719",
-      "name": "Deebo Samuel",
-      "position": "WR",
-      "team": "SF",
-      "ecr": 76.75
+      "team": "DAL",
+      "ecr": 106.5
     },
     {
       "player_id": "00-0041176",
       "name": "Jaden Bradley",
       "position": "WR",
       "team": "WAS",
-      "ecr": 112.08
+      "ecr": 106.0
     },
     {
-      "player_id": "00-0041069",
-      "name": "Colbie Young",
+      "player_id": "00-0037666",
+      "name": "Jalen Tolbert",
       "position": "WR",
-      "team": "CIN",
-      "ecr": 114.31
+      "team": "MIA",
+      "ecr": 107.27
     },
     {
-      "player_id": "00-0038938",
-      "name": "Jalin Hyatt",
+      "player_id": "00-0040876",
+      "name": "Elijah Sarratt",
       "position": "WR",
-      "team": "NYG",
-      "ecr": 119.71
+      "team": "BAL",
+      "ecr": 107.5
+    },
+    {
+      "player_id": "00-0038359",
+      "name": "Xavier Smith",
+      "position": "WR",
+      "team": "LA",
+      "ecr": 113.64
+    },
+    {
+      "player_id": "00-0037091",
+      "name": "Bo Melton",
+      "position": "WR",
+      "team": "GB",
+      "ecr": 118.93
+    },
+    {
+      "player_id": "00-0040648",
+      "name": "Tory Horton",
+      "position": "WR",
+      "team": "SEA",
+      "ecr": 117.07
     },
     {
       "player_id": "00-0040154",
       "name": "Tai Felton",
       "position": "WR",
       "team": "MIN",
-      "ecr": 116.85
+      "ecr": 114.92
     },
     {
-      "player_id": "00-0038496",
-      "name": "Xavier Gipson",
+      "player_id": "00-0038938",
+      "name": "Jalin Hyatt",
       "position": "WR",
       "team": "NYG",
-      "ecr": 115.33
-    },
-    {
-      "player_id": "00-0035208",
-      "name": "Olamide Zaccheaus",
-      "position": "WR",
-      "team": "ATL",
-      "ecr": 120.08
-    },
-    {
-      "player_id": "00-0035891",
-      "name": "Cody White",
-      "position": "WR",
-      "team": "MIN",
-      "ecr": 123.08
-    },
-    {
-      "player_id": "00-0031408",
-      "name": "Mike Evans",
-      "position": "WR",
-      "team": "SF",
-      "ecr": 89.67
-    },
-    {
-      "player_id": "00-0040563",
-      "name": "Efton Chism",
-      "position": "WR",
-      "team": "NE",
-      "ecr": 128.75
-    },
-    {
-      "player_id": "00-0040184",
-      "name": "KeAndre Lambert-Smith",
-      "position": "WR",
-      "team": "LAC",
-      "ecr": 121.7
-    },
-    {
-      "player_id": "00-0037745",
-      "name": "Velus Jones",
-      "position": "WR",
-      "team": "SEA",
-      "ecr": 111.0
+      "ecr": 118.46
     },
     {
       "player_id": "00-0031236",
       "name": "Brandin Cooks",
       "position": "WR",
       "team": "SF",
-      "ecr": 122.3
+      "ecr": 113.82
     },
     {
-      "player_id": "00-0038679",
-      "name": "Tyrell Shavers",
+      "player_id": "00-0040184",
+      "name": "KeAndre Lambert-Smith",
       "position": "WR",
-      "team": "BUF",
-      "ecr": 128.18
+      "team": "LAC",
+      "ecr": 118.0
+    },
+    {
+      "player_id": "00-0035208",
+      "name": "Olamide Zaccheaus",
+      "position": "WR",
+      "team": "ATL",
+      "ecr": 118.25
+    },
+    {
+      "player_id": "00-0035891",
+      "name": "Cody White",
+      "position": "WR",
+      "team": "MIN",
+      "ecr": 121.0
+    },
+    {
+      "player_id": "00-0038496",
+      "name": "Xavier Gipson",
+      "position": "WR",
+      "team": "NYG",
+      "ecr": 113.11
     },
     {
       "player_id": "00-0038840",
       "name": "Brycen Tremayne",
       "position": "WR",
       "team": "CAR",
-      "ecr": 126.3
+      "ecr": 120.8
+    },
+    {
+      "player_id": "00-0036309",
+      "name": "Darnell Mooney",
+      "position": "WR",
+      "team": "NYG",
+      "ecr": 105.29
+    },
+    {
+      "player_id": "00-0038679",
+      "name": "Tyrell Shavers",
+      "position": "WR",
+      "team": "BUF",
+      "ecr": 127.0
+    },
+    {
+      "player_id": "00-0037745",
+      "name": "Velus Jones",
+      "position": "WR",
+      "team": "SEA",
+      "ecr": 113.86
+    },
+    {
+      "player_id": "00-0040563",
+      "name": "Efton Chism",
+      "position": "WR",
+      "team": "NE",
+      "ecr": 127.6
+    },
+    {
+      "player_id": "00-0040727",
+      "name": "Tre Harris",
+      "position": "WR",
+      "team": "LAC",
+      "ecr": 72.33
     },
     {
       "player_id": "00-0036271",
       "name": "Quez Watkins",
       "position": "WR",
       "team": "IND",
-      "ecr": 128.3
+      "ecr": 126.75
     },
     {
       "player_id": "00-0036345",
       "name": "KJ Osborn",
       "position": "WR",
       "team": "TEN",
-      "ecr": 124.44
-    },
-    {
-      "player_id": "00-0037093",
-      "name": "Dareke Young",
-      "position": "WR",
-      "team": "LV",
-      "ecr": 133.89
+      "ecr": 122.57
     },
     {
       "player_id": "00-0040298",
       "name": "Andrew Armstrong",
       "position": "WR",
       "team": "KC",
-      "ecr": 134.0
+      "ecr": 132.57
     },
     {
       "player_id": "00-0040277",
       "name": "Jahdae Walker",
       "position": "WR",
       "team": "CHI",
-      "ecr": 137.33
-    },
-    {
-      "player_id": "00-0038090",
-      "name": "Skyy Moore",
-      "position": "WR",
-      "team": "GB",
-      "ecr": 140.6
+      "ecr": 136.13
     },
     {
       "player_id": "00-0036331",
       "name": "Devin Duvernay",
       "position": "WR",
       "team": "BAL",
-      "ecr": 128.5
+      "ecr": 130.0
     },
     {
-      "player_id": "00-0040948",
-      "name": "J Michael Sturdivant",
+      "player_id": "00-0035719",
+      "name": "Deebo Samuel",
+      "position": "WR",
+      "team": "SF",
+      "ecr": 75.0
+    },
+    {
+      "player_id": "00-0038090",
+      "name": "Skyy Moore",
       "position": "WR",
       "team": "GB",
-      "ecr": 143.0
+      "ecr": 139.89
+    },
+    {
+      "player_id": "00-0037093",
+      "name": "Dareke Young",
+      "position": "WR",
+      "team": "LV",
+      "ecr": 132.5
     },
     {
       "player_id": "00-0039365",
       "name": "Jacob Cowing",
       "position": "WR",
       "team": "SF",
-      "ecr": 132.33
-    },
-    {
-      "player_id": "00-0032398",
-      "name": "Chris Moore",
-      "position": "WR",
-      "team": "BAL",
-      "ecr": 134.83
+      "ecr": 132.83
     },
     {
       "player_id": "00-0037132",
       "name": "Britain Covey",
       "position": "WR",
       "team": "PHI",
-      "ecr": 144.63
+      "ecr": 141.0
+    },
+    {
+      "player_id": "00-0032398",
+      "name": "Chris Moore",
+      "position": "WR",
+      "team": "BAL",
+      "ecr": 132.2
     },
     {
       "player_id": "00-0039062",
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "ecr": 139.33
-    },
-    {
-      "player_id": "00-0039920",
-      "name": "Malachi Corley",
-      "position": "WR",
-      "team": "CLE",
-      "ecr": 140.83
+      "ecr": 136.83
     },
     {
       "player_id": "00-0037487",
       "name": "Deven Thompkins",
       "position": "WR",
       "team": "LV",
-      "ecr": 144.43
+      "ecr": 141.0
     },
     {
-      "player_id": "00-0036182",
-      "name": "Nick Westbrook-Ikhine",
-      "position": "WR",
-      "team": "IND",
-      "ecr": 129.25
-    },
-    {
-      "player_id": "00-0036630",
-      "name": "Tylan Wallace",
+      "player_id": "00-0039920",
+      "name": "Malachi Corley",
       "position": "WR",
       "team": "CLE",
-      "ecr": 145.57
-    },
-    {
-      "player_id": "00-0038979",
-      "name": "Cedric Tillman",
-      "position": "WR",
-      "team": "NO",
-      "ecr": 146.43
-    },
-    {
-      "player_id": "00-0037524",
-      "name": "Tay Martin",
-      "position": "WR",
-      "team": "DET",
-      "ecr": 147.43
+      "ecr": 138.5
     },
     {
       "player_id": "00-0040894",
       "name": "Malik Benson",
       "position": "WR",
       "team": "LV",
-      "ecr": 144.67
+      "ecr": 135.2
     },
     {
-      "player_id": "00-0040782",
-      "name": "Isaiah Bond",
+      "player_id": "00-0036630",
+      "name": "Tylan Wallace",
       "position": "WR",
       "team": "CLE",
-      "ecr": 134.75
+      "ecr": 142.14
     },
     {
-      "player_id": "00-0032208",
-      "name": "Phillip Dorsett",
+      "player_id": "00-0038979",
+      "name": "Cedric Tillman",
       "position": "WR",
-      "team": "ARI",
-      "ecr": 145.67
-    },
-    {
-      "player_id": "00-0036387",
-      "name": "Jalen Reagor",
-      "position": "WR",
-      "team": "MIA",
-      "ecr": 142.0
-    },
-    {
-      "player_id": "00-0039379",
-      "name": "Jamari Thrash",
-      "position": "WR",
-      "team": "TEN",
-      "ecr": 142.4
-    },
-    {
-      "player_id": "00-0036261",
-      "name": "Brandon Aiyuk",
-      "position": "WR",
-      "team": "WAS",
-      "ecr": 136.75
-    },
-    {
-      "player_id": "00-0040461",
-      "name": "Luke Grimm",
-      "position": "WR",
-      "team": "LAC",
-      "ecr": 144.6
+      "team": "NO",
+      "ecr": 142.86
     },
     {
       "player_id": "00-0034418",
       "name": "Cedrick Wilson",
       "position": "WR",
       "team": "DET",
-      "ecr": 146.2
+      "ecr": 138.0
+    },
+    {
+      "player_id": "00-0036182",
+      "name": "Nick Westbrook-Ikhine",
+      "position": "WR",
+      "team": "IND",
+      "ecr": 127.67
+    },
+    {
+      "player_id": "00-0040948",
+      "name": "J Michael Sturdivant",
+      "position": "WR",
+      "team": "GB",
+      "ecr": 143.17
+    },
+    {
+      "player_id": "00-0040461",
+      "name": "Luke Grimm",
+      "position": "WR",
+      "team": "LAC",
+      "ecr": 143.83
+    },
+    {
+      "player_id": "00-0040782",
+      "name": "Isaiah Bond",
+      "position": "WR",
+      "team": "CLE",
+      "ecr": 130.0
+    },
+    {
+      "player_id": "00-0037524",
+      "name": "Tay Martin",
+      "position": "WR",
+      "team": "DET",
+      "ecr": 144.67
+    },
+    {
+      "player_id": "00-0032208",
+      "name": "Phillip Dorsett",
+      "position": "WR",
+      "team": "ARI",
+      "ecr": 145.0
+    },
+    {
+      "player_id": "00-0036261",
+      "name": "Brandon Aiyuk",
+      "position": "WR",
+      "team": "WAS",
+      "ecr": 134.33
+    },
+    {
+      "player_id": "00-0039379",
+      "name": "Jamari Thrash",
+      "position": "WR",
+      "team": "TEN",
+      "ecr": 137.0
     },
     {
       "player_id": "00-0035500",
       "name": "Greg Dortch",
       "position": "WR",
       "team": "BUF",
-      "ecr": 149.83
+      "ecr": 147.67
     },
     {
       "player_id": "00-0041067",
       "name": "Bryce Lance",
       "position": "WR",
       "team": "NO",
-      "ecr": 136.67
-    },
-    {
-      "player_id": "00-0038092",
-      "name": "Erik Ezukanma",
-      "position": "WR",
-      "team": "PHI",
-      "ecr": 154.5
-    },
-    {
-      "player_id": "00-0038519",
-      "name": "Nikko Remigio",
-      "position": "WR",
-      "team": "HOU",
-      "ecr": 152.8
-    },
-    {
-      "player_id": "00-0041267",
-      "name": "Malik McClain",
-      "position": "WR",
-      "team": "NYJ",
-      "ecr": 155.0
+      "ecr": 130.0
     },
     {
       "player_id": "00-0038740",
       "name": "Jalen Cropper",
       "position": "WR",
       "team": "NO",
-      "ecr": 153.4
+      "ecr": 147.0
     },
     {
       "player_id": "00-0040352",
       "name": "Coleman Owen",
       "position": "WR",
       "team": "GB",
-      "ecr": 136.0
+      "ecr": 133.5
+    },
+    {
+      "player_id": "00-0038519",
+      "name": "Nikko Remigio",
+      "position": "WR",
+      "team": "HOU",
+      "ecr": 148.0
+    },
+    {
+      "player_id": "00-0038092",
+      "name": "Erik Ezukanma",
+      "position": "WR",
+      "team": "PHI",
+      "ecr": 150.17
     },
     {
       "player_id": "00-0033891",
@@ -2554,827 +2484,841 @@
       "ecr": 139.5
     },
     {
-      "player_id": "00-0040930",
-      "name": "Camden Brown",
-      "position": "WR",
-      "team": "DAL",
-      "ecr": 144.5
-    },
-    {
       "player_id": "00-0040534",
       "name": "KeShawn Williams",
       "position": "WR",
       "team": "ARI",
-      "ecr": 157.6
-    },
-    {
-      "player_id": "00-0041342",
-      "name": "Dillon Bell",
-      "position": "WR",
-      "team": "CLE",
-      "ecr": 152.67
+      "ecr": 150.0
     },
     {
       "player_id": "00-0041106",
       "name": "CJ Williams",
       "position": "WR",
       "team": "JAX",
-      "ecr": 150.5
+      "ecr": 147.0
     },
     {
-      "player_id": "00-0040218",
-      "name": "Jimmy Horn",
+      "player_id": "00-0041267",
+      "name": "Malik McClain",
+      "position": "WR",
+      "team": "NYJ",
+      "ecr": 153.2
+    },
+    {
+      "player_id": "00-0041342",
+      "name": "Dillon Bell",
       "position": "WR",
       "team": "CLE",
-      "ecr": 160.2
+      "ecr": 151.67
     },
     {
       "player_id": "00-0033589",
       "name": "David Moore",
       "position": "WR",
       "team": "CAR",
-      "ecr": 160.8
+      "ecr": 156.2
+    },
+    {
+      "player_id": "00-0040218",
+      "name": "Jimmy Horn",
+      "position": "WR",
+      "team": "CLE",
+      "ecr": 156.25
+    },
+    {
+      "player_id": "00-0041317",
+      "name": "Nick DeGennaro",
+      "position": "WR",
+      "team": "WAS",
+      "ecr": 152.5
     },
     {
       "player_id": "00-0039338",
       "name": "Brock Bowers",
       "position": "TE",
       "team": "LV",
-      "ecr": 1.03
+      "ecr": 1.0
     },
     {
       "player_id": "00-0037744",
       "name": "Trey McBride",
       "position": "TE",
       "team": "ARI",
-      "ecr": 2.11
+      "ecr": 2.19
     },
     {
       "player_id": "00-0033288",
       "name": "George Kittle",
       "position": "TE",
       "team": "SF",
-      "ecr": 2.97
+      "ecr": 2.87
     },
     {
       "player_id": "00-0037838",
       "name": "Isaiah Likely",
       "position": "TE",
       "team": "NYG",
-      "ecr": 4.26
+      "ecr": 4.23
     },
     {
       "player_id": "00-0035229",
       "name": "TJ Hockenson",
       "position": "TE",
       "team": "MIN",
-      "ecr": 5.43
+      "ecr": 5.42
     },
     {
       "player_id": "00-0040663",
       "name": "Harold Fannin",
       "position": "TE",
       "team": "CLE",
-      "ecr": 6.0
+      "ecr": 5.97
     },
     {
       "player_id": "00-0030506",
       "name": "Travis Kelce",
       "position": "TE",
       "team": "KC",
-      "ecr": 6.34
+      "ecr": 6.39
     },
     {
       "player_id": "00-0040128",
       "name": "Tyler Warren",
       "position": "TE",
       "team": "IND",
-      "ecr": 8.97
+      "ecr": 8.94
     },
     {
       "player_id": "00-0039065",
       "name": "Sam LaPorta",
       "position": "TE",
       "team": "DET",
-      "ecr": 9.86
+      "ecr": 9.74
     },
     {
       "player_id": "00-0037005",
       "name": "Tommy Tremble",
       "position": "TE",
       "team": "CAR",
-      "ecr": 10.06
+      "ecr": 10.32
     },
     {
       "player_id": "00-0036970",
       "name": "Kyle Pitts",
       "position": "TE",
       "team": "ATL",
-      "ecr": 10.57
+      "ecr": 10.45
     },
     {
       "player_id": "00-0036040",
       "name": "Juwan Johnson",
       "position": "TE",
       "team": "NO",
-      "ecr": 12.46
+      "ecr": 12.26
     },
     {
       "player_id": "00-0040584",
       "name": "Gunnar Helm",
       "position": "TE",
       "team": "TEN",
-      "ecr": 13.11
+      "ecr": 12.97
     },
     {
       "player_id": "00-0038933",
       "name": "Dalton Kincaid",
       "position": "TE",
       "team": "BUF",
-      "ecr": 14.0
+      "ecr": 13.84
     },
     {
       "player_id": "00-0038935",
       "name": "Brenton Strange",
       "position": "TE",
       "team": "JAX",
-      "ecr": 16.66
+      "ecr": 16.58
     },
     {
       "player_id": "00-0033090",
       "name": "Hunter Henry",
       "position": "TE",
       "team": "NE",
-      "ecr": 16.69
+      "ecr": 16.61
     },
     {
       "player_id": "00-0038129",
       "name": "Cade Otton",
       "position": "TE",
       "team": "TB",
-      "ecr": 17.37
-    },
-    {
-      "player_id": "00-0036244",
-      "name": "Colby Parkinson",
-      "position": "TE",
-      "team": "LA",
-      "ecr": 20.71
-    },
-    {
-      "player_id": "00-0039793",
-      "name": "AJ Barner",
-      "position": "TE",
-      "team": "SEA",
-      "ecr": 21.46
+      "ecr": 17.65
     },
     {
       "player_id": "00-0040126",
       "name": "Colston Loveland",
       "position": "TE",
       "team": "CHI",
-      "ecr": 16.12
+      "ecr": 16.3
+    },
+    {
+      "player_id": "00-0036244",
+      "name": "Colby Parkinson",
+      "position": "TE",
+      "team": "LA",
+      "ecr": 20.32
+    },
+    {
+      "player_id": "00-0039793",
+      "name": "AJ Barner",
+      "position": "TE",
+      "team": "SEA",
+      "ecr": 21.39
     },
     {
       "player_id": "00-0041395",
       "name": "Eli Raridon",
       "position": "TE",
       "team": "NE",
-      "ecr": 23.69
+      "ecr": 22.68
     },
     {
       "player_id": "00-0034829",
       "name": "Mike Gesicki",
       "position": "TE",
       "team": "CIN",
-      "ecr": 24.0
+      "ecr": 22.77
     },
     {
       "player_id": "00-0037252",
       "name": "Greg Dulcich",
       "position": "TE",
       "team": "MIA",
-      "ecr": 24.26
+      "ecr": 23.45
     },
     {
       "player_id": "00-0037809",
       "name": "Chigoziem Okonkwo",
       "position": "TE",
       "team": "WAS",
-      "ecr": 24.63
+      "ecr": 23.48
     },
     {
       "player_id": "00-0040736",
       "name": "Mason Taylor",
       "position": "TE",
       "team": "NYJ",
-      "ecr": 25.37
+      "ecr": 24.84
     },
     {
       "player_id": "00-0034383",
       "name": "Dalton Schultz",
       "position": "TE",
       "team": "HOU",
-      "ecr": 25.94
-    },
-    {
-      "player_id": "00-0033110",
-      "name": "Tyler Higbee",
-      "position": "TE",
-      "team": "LA",
-      "ecr": 27.83
-    },
-    {
-      "player_id": "00-0033885",
-      "name": "David Njoku",
-      "position": "TE",
-      "team": "LAC",
-      "ecr": 29.77
-    },
-    {
-      "player_id": "00-0034753",
-      "name": "Mark Andrews",
-      "position": "TE",
-      "team": "BAL",
-      "ecr": 30.71
+      "ecr": 26.03
     },
     {
       "player_id": "00-0038558",
       "name": "Darnell Washington",
       "position": "TE",
       "team": "PIT",
-      "ecr": 32.69
+      "ecr": 26.58
     },
     {
-      "player_id": "00-0041032",
-      "name": "Kenyon Sadiq",
+      "player_id": "00-0033110",
+      "name": "Tyler Higbee",
       "position": "TE",
-      "team": "NYJ",
-      "ecr": 32.35
+      "team": "LA",
+      "ecr": 27.84
+    },
+    {
+      "player_id": "00-0033885",
+      "name": "David Njoku",
+      "position": "TE",
+      "team": "LAC",
+      "ecr": 27.97
+    },
+    {
+      "player_id": "00-0034753",
+      "name": "Mark Andrews",
+      "position": "TE",
+      "team": "BAL",
+      "ecr": 29.61
     },
     {
       "player_id": "00-0034351",
       "name": "Dallas Goedert",
       "position": "TE",
       "team": "PHI",
-      "ecr": 28.13
+      "ecr": 27.66
+    },
+    {
+      "player_id": "00-0041032",
+      "name": "Kenyon Sadiq",
+      "position": "TE",
+      "team": "NYJ",
+      "ecr": 31.43
     },
     {
       "player_id": "00-0041483",
       "name": "Eli Stowers",
       "position": "TE",
       "team": "PHI",
-      "ecr": 37.56
+      "ecr": 37.21
     },
     {
       "player_id": "00-0033881",
       "name": "Evan Engram",
       "position": "TE",
       "team": "DEN",
-      "ecr": 35.65
+      "ecr": 35.61
     },
     {
       "player_id": "00-0040187",
       "name": "Mitchell Evans",
       "position": "TE",
       "team": "CAR",
-      "ecr": 37.72
-    },
-    {
-      "player_id": "00-0033858",
-      "name": "Jonnu Smith",
-      "position": "TE",
-      "team": "GB",
-      "ecr": 39.0
-    },
-    {
-      "player_id": "00-0035644",
-      "name": "Noah Fant",
-      "position": "TE",
-      "team": "NO",
-      "ecr": 39.2
+      "ecr": 35.86
     },
     {
       "player_id": "00-0038046",
       "name": "Charlie Kolar",
       "position": "TE",
       "team": "LAC",
-      "ecr": 39.24
+      "ecr": 36.14
     },
     {
-      "player_id": "00-0039530",
-      "name": "Brevyn Spann-Ford",
+      "player_id": "00-0035644",
+      "name": "Noah Fant",
       "position": "TE",
-      "team": "DAL",
-      "ecr": 37.65
+      "team": "NO",
+      "ecr": 37.95
+    },
+    {
+      "player_id": "00-0033858",
+      "name": "Jonnu Smith",
+      "position": "TE",
+      "team": "GB",
+      "ecr": 38.0
     },
     {
       "player_id": "00-0036637",
       "name": "Noah Gray",
       "position": "TE",
       "team": "KC",
-      "ecr": 40.43
+      "ecr": 38.23
+    },
+    {
+      "player_id": "00-0039530",
+      "name": "Brevyn Spann-Ford",
+      "position": "TE",
+      "team": "DAL",
+      "ecr": 35.76
     },
     {
       "player_id": "00-0040189",
       "name": "Oronde Gadsden",
       "position": "TE",
       "team": "LAC",
-      "ecr": 45.19
+      "ecr": 42.74
     },
     {
       "player_id": "00-0038115",
       "name": "Daniel Bellinger",
       "position": "TE",
       "team": "TEN",
-      "ecr": 44.8
-    },
-    {
-      "player_id": "00-0040887",
-      "name": "Josh Cuevas",
-      "position": "TE",
-      "team": "BAL",
-      "ecr": 47.3
+      "ecr": 42.59
     },
     {
       "player_id": "00-0041116",
       "name": "Jack Endries",
       "position": "TE",
       "team": "CIN",
-      "ecr": 47.85
+      "ecr": 44.24
     },
     {
-      "player_id": "00-0039066",
-      "name": "Michael Mayer",
+      "player_id": "00-0040887",
+      "name": "Josh Cuevas",
       "position": "TE",
-      "team": "LV",
-      "ecr": 20.93
+      "team": "BAL",
+      "ecr": 46.41
     },
     {
       "player_id": "00-0035689",
       "name": "Dawson Knox",
       "position": "TE",
       "team": "BUF",
-      "ecr": 45.74
+      "ecr": 44.94
     },
     {
       "player_id": "00-0041510",
       "name": "Max Klare",
       "position": "TE",
       "team": "LA",
-      "ecr": 46.21
-    },
-    {
-      "player_id": "00-0036422",
-      "name": "Adam Trautman",
-      "position": "TE",
-      "team": "DEN",
-      "ecr": 50.79
-    },
-    {
-      "player_id": "00-0041558",
-      "name": "Sam Roush",
-      "position": "TE",
-      "team": "CHI",
-      "ecr": 46.18
+      "ecr": 47.19
     },
     {
       "player_id": "00-0041503",
       "name": "Nate Boerkircher",
       "position": "TE",
       "team": "JAX",
-      "ecr": 53.29
+      "ecr": 49.75
+    },
+    {
+      "player_id": "00-0036422",
+      "name": "Adam Trautman",
+      "position": "TE",
+      "team": "DEN",
+      "ecr": 50.69
+    },
+    {
+      "player_id": "00-0041558",
+      "name": "Sam Roush",
+      "position": "TE",
+      "team": "CHI",
+      "ecr": 47.0
     },
     {
       "player_id": "00-0035631",
       "name": "Drew Sample",
       "position": "TE",
       "team": "CIN",
-      "ecr": 51.62
+      "ecr": 49.08
     },
     {
       "player_id": "00-0039041",
       "name": "Elijah Higgins",
       "position": "TE",
       "team": "ARI",
-      "ecr": 54.77
+      "ecr": 54.17
     },
     {
       "player_id": "00-0041524",
       "name": "Will Kacmarek",
       "position": "TE",
       "team": "MIA",
-      "ecr": 57.18
-    },
-    {
-      "player_id": "00-0041094",
-      "name": "Bauer Sharp",
-      "position": "TE",
-      "team": "TB",
-      "ecr": 59.45
-    },
-    {
-      "player_id": "00-0030061",
-      "name": "Zach Ertz",
-      "position": "TE",
-      "team": "PHI",
-      "ecr": 67.69
-    },
-    {
-      "player_id": "00-0038783",
-      "name": "Nate Adkins",
-      "position": "TE",
-      "team": "DEN",
-      "ecr": 59.73
+      "ecr": 54.67
     },
     {
       "player_id": "00-0034981",
       "name": "Foster Moreau",
       "position": "TE",
       "team": "HOU",
-      "ecr": 62.0
+      "ecr": 61.1
+    },
+    {
+      "player_id": "00-0030061",
+      "name": "Zach Ertz",
+      "position": "TE",
+      "team": "PHI",
+      "ecr": 68.27
+    },
+    {
+      "player_id": "00-0038783",
+      "name": "Nate Adkins",
+      "position": "TE",
+      "team": "DEN",
+      "ecr": 59.0
     },
     {
       "player_id": "00-0040598",
       "name": "Mark Redman",
       "position": "TE",
       "team": "GB",
-      "ecr": 60.2
+      "ecr": 58.5
     },
     {
-      "player_id": "00-0040509",
-      "name": "Ben Yurosek",
+      "player_id": "00-0041094",
+      "name": "Bauer Sharp",
       "position": "TE",
-      "team": "MIN",
-      "ecr": 60.6
-    },
-    {
-      "player_id": "00-0036754",
-      "name": "Brock Wright",
-      "position": "TE",
-      "team": "DET",
-      "ecr": 61.7
-    },
-    {
-      "player_id": "00-0039912",
-      "name": "Ben Sinnott",
-      "position": "TE",
-      "team": "WAS",
-      "ecr": 68.82
+      "team": "TB",
+      "ecr": 58.5
     },
     {
       "player_id": "00-0032392",
       "name": "Austin Hooper",
       "position": "TE",
       "team": "ATL",
-      "ecr": 60.11
+      "ecr": 57.0
     },
     {
-      "player_id": "00-0036429",
-      "name": "Charlie Woerner",
+      "player_id": "00-0036754",
+      "name": "Brock Wright",
       "position": "TE",
-      "team": "ATL",
-      "ecr": 58.25
+      "team": "DET",
+      "ecr": 58.14
+    },
+    {
+      "player_id": "00-0040509",
+      "name": "Ben Yurosek",
+      "position": "TE",
+      "team": "MIN",
+      "ecr": 60.71
     },
     {
       "player_id": "00-0033576",
       "name": "Eric Saubert",
       "position": "TE",
       "team": "SEA",
-      "ecr": 63.5
+      "ecr": 61.86
     },
     {
-      "player_id": "00-0041041",
-      "name": "Oscar Delp",
+      "player_id": "00-0039912",
+      "name": "Ben Sinnott",
       "position": "TE",
-      "team": "NO",
-      "ecr": 70.67
+      "team": "WAS",
+      "ecr": 69.0
     },
     {
-      "player_id": "00-0036887",
-      "name": "Luke Farrell",
+      "player_id": "00-0036429",
+      "name": "Charlie Woerner",
       "position": "TE",
-      "team": "SF",
-      "ecr": 65.75
-    },
-    {
-      "player_id": "00-0038547",
-      "name": "Luke Schoonmaker",
-      "position": "TE",
-      "team": "DAL",
-      "ecr": 71.0
-    },
-    {
-      "player_id": "00-0037004",
-      "name": "Hunter Long",
-      "position": "TE",
-      "team": "ARI",
-      "ecr": 67.88
+      "team": "ATL",
+      "ecr": 58.17
     },
     {
       "player_id": "00-0034365",
       "name": "Ian Thomas",
       "position": "TE",
       "team": "LV",
-      "ecr": 68.25
+      "ecr": 58.5
+    },
+    {
+      "player_id": "00-0041041",
+      "name": "Oscar Delp",
+      "position": "TE",
+      "team": "NO",
+      "ecr": 68.43
+    },
+    {
+      "player_id": "00-0038547",
+      "name": "Luke Schoonmaker",
+      "position": "TE",
+      "team": "DAL",
+      "ecr": 71.57
+    },
+    {
+      "player_id": "00-0039066",
+      "name": "Michael Mayer",
+      "position": "TE",
+      "team": "LV",
+      "ecr": 19.67
+    },
+    {
+      "player_id": "00-0037004",
+      "name": "Hunter Long",
+      "position": "TE",
+      "team": "ARI",
+      "ecr": 65.5
+    },
+    {
+      "player_id": "00-0036887",
+      "name": "Luke Farrell",
+      "position": "TE",
+      "team": "SF",
+      "ecr": 66.33
     },
     {
       "player_id": "00-0041084",
       "name": "Tanner Koziol",
       "position": "TE",
       "team": "JAX",
-      "ecr": 73.67
+      "ecr": 73.86
     },
     {
       "player_id": "00-0038710",
       "name": "Blake Whiteheart",
       "position": "TE",
       "team": "CLE",
-      "ecr": 69.38
+      "ecr": 68.0
     },
     {
       "player_id": "00-0034270",
       "name": "Tyler Conklin",
       "position": "TE",
       "team": "DET",
-      "ecr": 69.63
-    },
-    {
-      "player_id": "00-0031610",
-      "name": "Darren Waller",
-      "position": "TE",
-      "team": "CAR",
-      "ecr": 43.8
-    },
-    {
-      "player_id": "00-0036628",
-      "name": "John Bates",
-      "position": "TE",
-      "team": "WAS",
-      "ecr": 77.67
-    },
-    {
-      "player_id": "00-0040225",
-      "name": "Thomas Fidone",
-      "position": "TE",
-      "team": "NYG",
-      "ecr": 77.67
-    },
-    {
-      "player_id": "00-0040081",
-      "name": "Jake Briningstool",
-      "position": "TE",
-      "team": "KC",
-      "ecr": 72.29
+      "ecr": 68.33
     },
     {
       "player_id": "00-0040058",
       "name": "Nick Kallerup",
       "position": "TE",
       "team": "SEA",
-      "ecr": 77.38
-    },
-    {
-      "player_id": "00-0040194",
-      "name": "Jackson Hawes",
-      "position": "TE",
-      "team": "BUF",
-      "ecr": 79.88
-    },
-    {
-      "player_id": "00-0039847",
-      "name": "Theo Johnson",
-      "position": "TE",
-      "team": "NYG",
-      "ecr": 83.56
-    },
-    {
-      "player_id": "00-0039356",
-      "name": "JaTavion Sanders",
-      "position": "TE",
-      "team": "CAR",
-      "ecr": 80.38
-    },
-    {
-      "player_id": "00-0039050",
-      "name": "Payne Durham",
-      "position": "TE",
-      "team": "TB",
-      "ecr": 80.88
-    },
-    {
-      "player_id": "00-0036232",
-      "name": "Harrison Bryant",
-      "position": "TE",
-      "team": "IND",
-      "ecr": 79.29
-    },
-    {
-      "player_id": "00-0037805",
-      "name": "Jeremy Ruckert",
-      "position": "TE",
-      "team": "NYJ",
-      "ecr": 78.0
-    },
-    {
-      "player_id": "00-0039359",
-      "name": "Cade Stover",
-      "position": "TE",
-      "team": "HOU",
-      "ecr": 86.75
-    },
-    {
-      "player_id": "00-0033439",
-      "name": "Pharaoh Brown",
-      "position": "TE",
-      "team": "IND",
-      "ecr": 84.71
-    },
-    {
-      "player_id": "00-0036556",
-      "name": "Brevin Jordan",
-      "position": "TE",
-      "team": "HOU",
-      "ecr": 87.0
-    },
-    {
-      "player_id": "00-0039754",
-      "name": "Devin Culp",
-      "position": "TE",
-      "team": "MIN",
-      "ecr": 87.29
-    },
-    {
-      "player_id": "00-0041131",
-      "name": "Carsen Ryan",
-      "position": "TE",
-      "team": "CLE",
-      "ecr": 89.57
+      "ecr": 75.43
     },
     {
       "player_id": "00-0033757",
       "name": "Robert Tonyan",
       "position": "TE",
       "team": "PIT",
-      "ecr": 92.88
+      "ecr": 70.33
     },
     {
-      "player_id": "00-0037282",
-      "name": "James Mitchell",
+      "player_id": "00-0040225",
+      "name": "Thomas Fidone",
       "position": "TE",
-      "team": "DAL",
-      "ecr": 90.57
+      "team": "NYG",
+      "ecr": 76.57
     },
     {
-      "player_id": "00-0037304",
-      "name": "Connor Heyward",
+      "player_id": "00-0040081",
+      "name": "Jake Briningstool",
       "position": "TE",
-      "team": "LV",
-      "ecr": 83.2
+      "team": "KC",
+      "ecr": 72.33
     },
     {
-      "player_id": "00-0037317",
-      "name": "Nick Muse",
+      "player_id": "00-0036628",
+      "name": "John Bates",
       "position": "TE",
-      "team": "ATL",
-      "ecr": 93.43
+      "team": "WAS",
+      "ecr": 78.29
+    },
+    {
+      "player_id": "00-0039359",
+      "name": "Cade Stover",
+      "position": "TE",
+      "team": "HOU",
+      "ecr": 82.75
+    },
+    {
+      "player_id": "00-0040194",
+      "name": "Jackson Hawes",
+      "position": "TE",
+      "team": "BUF",
+      "ecr": 79.14
+    },
+    {
+      "player_id": "00-0039050",
+      "name": "Payne Durham",
+      "position": "TE",
+      "team": "TB",
+      "ecr": 79.5
+    },
+    {
+      "player_id": "00-0039356",
+      "name": "JaTavion Sanders",
+      "position": "TE",
+      "team": "CAR",
+      "ecr": 79.83
+    },
+    {
+      "player_id": "00-0039847",
+      "name": "Theo Johnson",
+      "position": "TE",
+      "team": "NYG",
+      "ecr": 84.43
+    },
+    {
+      "player_id": "00-0037805",
+      "name": "Jeremy Ruckert",
+      "position": "TE",
+      "team": "NYJ",
+      "ecr": 75.4
     },
     {
       "player_id": "00-0037292",
       "name": "Andrew Ogletree",
       "position": "TE",
       "team": "IND",
-      "ecr": 86.6
+      "ecr": 79.8
+    },
+    {
+      "player_id": "00-0036556",
+      "name": "Brevin Jordan",
+      "position": "TE",
+      "team": "HOU",
+      "ecr": 85.5
+    },
+    {
+      "player_id": "00-0036232",
+      "name": "Harrison Bryant",
+      "position": "TE",
+      "team": "IND",
+      "ecr": 85.83
+    },
+    {
+      "player_id": "00-0039754",
+      "name": "Devin Culp",
+      "position": "TE",
+      "team": "MIN",
+      "ecr": 88.0
+    },
+    {
+      "player_id": "00-0037282",
+      "name": "James Mitchell",
+      "position": "TE",
+      "team": "DAL",
+      "ecr": 89.17
+    },
+    {
+      "player_id": "00-0031610",
+      "name": "Darren Waller",
+      "position": "TE",
+      "team": "CAR",
+      "ecr": 51.5
+    },
+    {
+      "player_id": "00-0033439",
+      "name": "Pharaoh Brown",
+      "position": "TE",
+      "team": "IND",
+      "ecr": 88.2
+    },
+    {
+      "player_id": "00-0037317",
+      "name": "Nick Muse",
+      "position": "TE",
+      "team": "ATL",
+      "ecr": 92.67
+    },
+    {
+      "player_id": "00-0041131",
+      "name": "Carsen Ryan",
+      "position": "TE",
+      "team": "CLE",
+      "ecr": 89.8
+    },
+    {
+      "player_id": "00-0037304",
+      "name": "Connor Heyward",
+      "position": "TE",
+      "team": "LV",
+      "ecr": 85.0
     },
     {
       "player_id": "00-0041077",
       "name": "Justin Joly",
       "position": "TE",
       "team": "MIA",
-      "ecr": 93.0
-    },
-    {
-      "player_id": "00-0041170",
-      "name": "Hayden Large",
-      "position": "TE",
-      "team": "CHI",
-      "ecr": 93.8
-    },
-    {
-      "player_id": "00-0031484",
-      "name": "Chris Manhertz",
-      "position": "TE",
-      "team": "NYG",
-      "ecr": 97.67
-    },
-    {
-      "player_id": "00-0039648",
-      "name": "David Martin-Robinson",
-      "position": "TE",
-      "team": "TEN",
-      "ecr": 97.67
+      "ecr": 91.8
     },
     {
       "player_id": "00-0038643",
       "name": "Brayden Willis",
       "position": "TE",
       "team": "SF",
-      "ecr": 97.83
+      "ecr": 96.0
     },
     {
-      "player_id": "00-0036590",
-      "name": "Quintin Morris",
+      "player_id": "00-0041170",
+      "name": "Hayden Large",
       "position": "TE",
-      "team": "JAX",
-      "ecr": 98.17
+      "team": "CHI",
+      "ecr": 90.5
     },
     {
-      "player_id": "00-0033246",
-      "name": "Johnny Mundt",
-      "position": "TE",
-      "team": "PHI",
-      "ecr": 99.5
-    },
-    {
-      "player_id": "00-0032394",
-      "name": "Nick Vannett",
-      "position": "TE",
-      "team": "BAL",
-      "ecr": 100.67
-    },
-    {
-      "player_id": "00-0041314",
-      "name": "Tanner Arkin",
-      "position": "TE",
-      "team": "GB",
-      "ecr": 101.8
-    },
-    {
-      "player_id": "00-0036876",
-      "name": "Kylen Granson",
+      "player_id": "00-0039648",
+      "name": "David Martin-Robinson",
       "position": "TE",
       "team": "TEN",
-      "ecr": 100.25
+      "ecr": 95.6
     },
     {
       "player_id": "00-0039631",
       "name": "Cam Grandy",
       "position": "TE",
       "team": "CIN",
-      "ecr": 103.6
-    },
-    {
-      "player_id": "00-0039305",
-      "name": "Jack Westover",
-      "position": "TE",
-      "team": "NE",
-      "ecr": 100.33
-    },
-    {
-      "player_id": "00-0037311",
-      "name": "Ko Kieft",
-      "position": "TE",
-      "team": "TB",
-      "ecr": 105.25
+      "ecr": 96.2
     },
     {
       "player_id": "00-0036741",
       "name": "Jack Stoll",
       "position": "TE",
       "team": "LA",
-      "ecr": 105.5
+      "ecr": 94.0
     },
     {
-      "player_id": "00-0038564",
-      "name": "Cameron Latu",
+      "player_id": "00-0031484",
+      "name": "Chris Manhertz",
+      "position": "TE",
+      "team": "NYG",
+      "ecr": 97.4
+    },
+    {
+      "player_id": "00-0036590",
+      "name": "Quintin Morris",
+      "position": "TE",
+      "team": "JAX",
+      "ecr": 98.0
+    },
+    {
+      "player_id": "00-0032394",
+      "name": "Nick Vannett",
+      "position": "TE",
+      "team": "BAL",
+      "ecr": 98.0
+    },
+    {
+      "player_id": "00-0041314",
+      "name": "Tanner Arkin",
+      "position": "TE",
+      "team": "GB",
+      "ecr": 98.4
+    },
+    {
+      "player_id": "00-0040488",
+      "name": "Carter Runyon",
+      "position": "TE",
+      "team": "LV",
+      "ecr": 86.0
+    },
+    {
+      "player_id": "00-0033246",
+      "name": "Johnny Mundt",
+      "position": "TE",
+      "team": "PHI",
+      "ecr": 101.4
+    },
+    {
+      "player_id": "00-0036876",
+      "name": "Kylen Granson",
+      "position": "TE",
+      "team": "TEN",
+      "ecr": 99.0
+    },
+    {
+      "player_id": "00-0039305",
+      "name": "Jack Westover",
       "position": "TE",
       "team": "NE",
-      "ecr": 106.25
-    },
-    {
-      "player_id": "00-0037340",
-      "name": "Zaire Mitchell-Paden",
-      "position": "TE",
-      "team": "CLE",
-      "ecr": 107.25
+      "ecr": 97.0
     },
     {
       "player_id": "00-0037306",
       "name": "John FitzPatrick",
       "position": "TE",
       "team": "KC",
-      "ecr": 106.33
+      "ecr": 101.0
+    },
+    {
+      "player_id": "00-0038564",
+      "name": "Cameron Latu",
+      "position": "TE",
+      "team": "NE",
+      "ecr": 104.67
+    },
+    {
+      "player_id": "00-0037311",
+      "name": "Ko Kieft",
+      "position": "TE",
+      "team": "TB",
+      "ecr": 105.67
+    },
+    {
+      "player_id": "00-0037340",
+      "name": "Zaire Mitchell-Paden",
+      "position": "TE",
+      "team": "CLE",
+      "ecr": 106.67
     },
     {
       "player_id": "00-0039686",
       "name": "Colson Yankoff",
       "position": "TE",
       "team": "WAS",
-      "ecr": 109.5
+      "ecr": 107.33
     }
   ],
   "coverage": {
-    "matched": 480,
+    "matched": 472,
     "unmatched": [
       {
         "name": "Joshua Pitsenberger",
@@ -3382,12 +3326,12 @@
         "reason": "unmatched"
       },
       {
-        "name": "Max Bredeson",
+        "name": "Gregory Desrosiers",
         "position": "RB",
         "reason": "unmatched"
       },
       {
-        "name": "Gregory Desrosiers",
+        "name": "Max Bredeson",
         "position": "RB",
         "reason": "unmatched"
       },
@@ -3402,17 +3346,17 @@
         "reason": "ambiguous"
       },
       {
+        "name": "Mitch Tinsley",
+        "position": "WR",
+        "reason": "unmatched"
+      },
+      {
         "name": "Isaiah Williams",
         "position": "WR",
         "reason": "ambiguous"
       },
       {
         "name": "Qadir Ismail",
-        "position": "WR",
-        "reason": "unmatched"
-      },
-      {
-        "name": "Mitch Tinsley",
         "position": "WR",
         "reason": "unmatched"
       },
