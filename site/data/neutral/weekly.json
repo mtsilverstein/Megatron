@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 17,
   "data_through": "2026-wk16",
-  "generated_at": "2026-12-29T13:43:00+00:00",
-  "batch_id": "2026-12-29T13:43:00+00:00|2026-wk16|w17",
+  "generated_at": "2026-12-29T22:46:07+00:00",
+  "batch_id": "2026-12-29T22:46:07+00:00|2026-wk16|w17",
   "schema_version": 1,
   "kind": "neutral_weekly",
   "model": "transformer",
@@ -41413,75 +41413,6 @@
           "p10": -0.25,
           "p50": 0.04,
           "p90": 2.16
-        }
-      }
-    },
-    {
-      "player_id": "00-0038930",
-      "name": "Carlos Washington",
-      "team": "MIA",
-      "opponent": "BUF",
-      "position": "RB",
-      "is_home": true,
-      "stat_quantiles": {
-        "p10": {
-          "passing_yards": -0.21720776601409772,
-          "passing_tds": -0.01442155877646369,
-          "passing_interceptions": -0.009457576842814822,
-          "carries": -0.040774056765811084,
-          "rushing_yards": -0.2873338052668132,
-          "rushing_tds": -0.011690451425669593,
-          "targets": 0.1093570896040098,
-          "receptions": 0.05412470280231904,
-          "receiving_yards": 0.08894244217985753,
-          "receiving_tds": -0.010312539373990145,
-          "fumbles_lost": -0.014355304443468461,
-          "passing_pick_sixes": 0.0
-        },
-        "p50": {
-          "passing_yards": -0.06080250069499016,
-          "passing_tds": -0.0019625325221568346,
-          "passing_interceptions": 0.0024287609849125147,
-          "carries": 0.12184729427099228,
-          "rushing_yards": 0.01977304182946682,
-          "rushing_tds": -0.000468606740469113,
-          "targets": 0.40135452151298523,
-          "receptions": 0.236416295170784,
-          "receiving_yards": 0.4382270276546478,
-          "receiving_tds": 0.0005002981051802635,
-          "fumbles_lost": -0.0004887844552285969,
-          "passing_pick_sixes": 0.0
-        },
-        "p90": {
-          "passing_yards": 0.2857393847197418,
-          "passing_tds": 0.009352468210330867,
-          "passing_interceptions": 0.006645446421447848,
-          "carries": 1.5681894398140273,
-          "rushing_yards": 5.696532304213548,
-          "rushing_tds": 0.025962260857132158,
-          "targets": 1.4987052152115048,
-          "receptions": 1.2472104129477657,
-          "receiving_yards": 9.030228008080087,
-          "receiving_tds": 0.06625663255504222,
-          "fumbles_lost": 0.01573711379250231,
-          "passing_pick_sixes": 0.0
-        }
-      },
-      "points": {
-        "ppr": {
-          "p10": -0.21,
-          "p50": 0.27,
-          "p90": 3.37
-        },
-        "half_ppr": {
-          "p10": -0.24,
-          "p50": 0.15,
-          "p90": 2.75
-        },
-        "standard": {
-          "p10": -0.26,
-          "p50": 0.03,
-          "p90": 2.12
         }
       }
     },
