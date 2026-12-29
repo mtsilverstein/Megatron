@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "week": 16,
-  "data_through": "2026-wk15",
-  "generated_at": "2026-12-29T01:28:51+00:00",
-  "batch_id": "2026-12-29T01:28:51+00:00|2026-wk15|w16",
+  "week": 17,
+  "data_through": "2026-wk16",
+  "generated_at": "2026-12-29T13:43:00+00:00",
+  "batch_id": "2026-12-29T13:43:00+00:00|2026-wk16|w17",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -12,9 +12,9 @@
     "scoring": "PPR"
   },
   "crosswalk": {
-    "matched_gsis": 137,
-    "matched_crosswalk": 541,
-    "matched_name": 8,
+    "matched_gsis": 139,
+    "matched_crosswalk": 546,
+    "matched_name": 9,
     "unmatched": 1
   },
   "players": [
@@ -335,11 +335,11 @@
       "sleeper_id": "3258",
       "name": "Nick Vannett",
       "team": "BAL",
-      "position": null,
+      "position": "TE",
       "bye": 13,
       "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
+      "identity_only": false,
+      "reason": null,
       "match": "gsis"
     },
     {
@@ -803,11 +803,11 @@
       "sleeper_id": "4018",
       "name": "Joe Mixon",
       "team": "SEA",
-      "position": null,
+      "position": "RB",
       "bye": 11,
       "ecr": 376,
-      "identity_only": true,
-      "reason": "no_projection",
+      "identity_only": false,
+      "reason": null,
       "match": "gsis"
     },
     {
@@ -3755,11 +3755,11 @@
       "sleeper_id": "8114",
       "name": "Erik Ezukanma",
       "team": "PHI",
-      "position": null,
+      "position": "WR",
       "bye": 10,
       "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
@@ -6767,11 +6767,11 @@
       "sleeper_id": "12511",
       "name": "Will Howard",
       "team": "PIT",
-      "position": null,
+      "position": "QB",
       "bye": 9,
       "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
@@ -7040,15 +7040,15 @@
     },
     {
       "player_id": "00-0040302",
-      "sleeper_id": null,
-      "name": null,
+      "sleeper_id": "12865",
+      "name": "AJ Henning",
       "team": "MIA",
-      "position": null,
+      "position": "WR",
       "bye": 6,
       "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
-      "match": null
+      "identity_only": false,
+      "reason": null,
+      "match": "name"
     },
     {
       "player_id": "00-0040311",
@@ -7271,11 +7271,11 @@
       "sleeper_id": "12460",
       "name": "Antwane Wells Jr.",
       "team": "ATL",
-      "position": null,
+      "position": "WR",
       "bye": 11,
       "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
@@ -7283,11 +7283,11 @@
       "sleeper_id": "12803",
       "name": "Luke Grimm",
       "team": "LAC",
-      "position": null,
+      "position": "WR",
       "bye": 7,
       "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {
@@ -9959,11 +9959,11 @@
       "sleeper_id": "13289",
       "name": "Drew Allar",
       "team": "PIT",
-      "position": null,
+      "position": "QB",
       "bye": 9,
       "ecr": 508,
-      "identity_only": true,
-      "reason": "no_projection",
+      "identity_only": false,
+      "reason": null,
       "match": "crosswalk"
     },
     {

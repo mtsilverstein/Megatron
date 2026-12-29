@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "week": 16,
-  "generated_at": "2026-12-29T01:28:46+00:00",
+  "week": 17,
+  "generated_at": "2026-12-29T13:42:51+00:00",
   "teams": [
     "ARI",
     "ATL",
@@ -38,84 +38,84 @@
   ],
   "games": [
     {
-      "home": "PHI",
-      "away": "HOU",
-      "kickoff": "2026-12-25T01:15:00+00:00"
-    },
-    {
-      "home": "CHI",
-      "away": "GB",
-      "kickoff": "2026-12-25T18:00:00+00:00"
-    },
-    {
-      "home": "DEN",
-      "away": "BUF",
-      "kickoff": "2026-12-25T21:30:00+00:00"
-    },
-    {
-      "home": "SEA",
-      "away": "LA",
-      "kickoff": "2026-12-26T01:15:00+00:00"
+      "home": "CIN",
+      "away": "BAL",
+      "kickoff": "2027-01-01T01:15:00+00:00"
     },
     {
       "home": "ATL",
-      "away": "TB",
-      "kickoff": "2026-12-27T18:00:00+00:00"
+      "away": "NO",
+      "kickoff": "2027-01-03T18:00:00+00:00"
     },
     {
-      "home": "BAL",
-      "away": "CLE",
-      "kickoff": "2026-12-27T18:00:00+00:00"
+      "home": "CAR",
+      "away": "SEA",
+      "kickoff": "2027-01-03T18:00:00+00:00"
     },
     {
-      "home": "IND",
-      "away": "CIN",
-      "kickoff": "2026-12-26T21:30:00+00:00"
-    },
-    {
-      "home": "MIA",
-      "away": "LAC",
-      "kickoff": "2026-12-27T18:00:00+00:00"
-    },
-    {
-      "home": "MIN",
-      "away": "WAS",
-      "kickoff": "2026-12-27T01:00:00+00:00"
-    },
-    {
-      "home": "NO",
-      "away": "ARI",
-      "kickoff": "2026-12-27T18:00:00+00:00"
-    },
-    {
-      "home": "NYJ",
-      "away": "NE",
-      "kickoff": "2026-12-27T18:00:00+00:00"
-    },
-    {
-      "home": "PIT",
-      "away": "CAR",
-      "kickoff": "2026-12-27T18:00:00+00:00"
-    },
-    {
-      "home": "LV",
-      "away": "TEN",
-      "kickoff": "2026-12-27T21:05:00+00:00"
-    },
-    {
-      "home": "KC",
-      "away": "SF",
-      "kickoff": "2026-12-27T21:25:00+00:00"
+      "home": "CLE",
+      "away": "IND",
+      "kickoff": "2027-01-03T18:00:00+00:00"
     },
     {
       "home": "DAL",
-      "away": "JAX",
-      "kickoff": "2026-12-28T01:20:00+00:00"
+      "away": "NYG",
+      "kickoff": "2027-01-03T18:00:00+00:00"
     },
     {
-      "home": "DET",
-      "away": "NYG",
-      "kickoff": "2026-12-29T01:15:00+00:00"
+      "home": "JAX",
+      "away": "WAS",
+      "kickoff": "2027-01-02T21:30:00+00:00"
+    },
+    {
+      "home": "LAC",
+      "away": "KC",
+      "kickoff": "2027-01-03T01:00:00+00:00"
+    },
+    {
+      "home": "MIA",
+      "away": "BUF",
+      "kickoff": "2027-01-03T18:00:00+00:00"
+    },
+    {
+      "home": "NE",
+      "away": "DEN",
+      "kickoff": "2027-01-04T01:20:00+00:00"
+    },
+    {
+      "home": "NYJ",
+      "away": "MIN",
+      "kickoff": "2027-01-03T18:00:00+00:00"
+    },
+    {
+      "home": "TB",
+      "away": "LA",
+      "kickoff": "2027-01-03T18:00:00+00:00"
+    },
+    {
+      "home": "TEN",
+      "away": "PIT",
+      "kickoff": "2027-01-03T18:00:00+00:00"
+    },
+    {
+      "home": "ARI",
+      "away": "LV",
+      "kickoff": "2027-01-03T21:05:00+00:00"
+    },
+    {
+      "home": "CHI",
+      "away": "DET",
+      "kickoff": "2027-01-03T21:25:00+00:00"
+    },
+    {
+      "home": "SF",
+      "away": "PHI",
+      "kickoff": "2027-01-03T21:25:00+00:00"
+    },
+    {
+      "home": "GB",
+      "away": "HOU",
+      "kickoff": "2027-01-05T01:15:00+00:00"
     }
   ],
   "source": "https://nflreadr.nflverse.com/articles/dictionary_schedules.html"
