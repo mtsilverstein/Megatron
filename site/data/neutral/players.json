@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 17,
   "data_through": "2026-wk16",
-  "generated_at": "2026-12-30T12:58:16+00:00",
-  "batch_id": "2026-12-30T12:58:16+00:00|2026-wk16|w17",
+  "generated_at": "2026-12-30T22:50:14+00:00",
+  "batch_id": "2026-12-30T22:50:14+00:00|2026-wk16|w17",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -13,7 +13,7 @@
   },
   "crosswalk": {
     "matched_gsis": 139,
-    "matched_crosswalk": 548,
+    "matched_crosswalk": 546,
     "matched_name": 9,
     "unmatched": 1
   },
@@ -3163,18 +3163,6 @@
       "match": "crosswalk"
     },
     {
-      "player_id": "00-0037267",
-      "sleeper_id": "8143",
-      "name": "Jerome Ford",
-      "team": "ARI",
-      "position": "RB",
-      "bye": 14,
-      "ecr": 328,
-      "identity_only": false,
-      "reason": null,
-      "match": "crosswalk"
-    },
-    {
       "player_id": "00-0037276",
       "sleeper_id": "8230",
       "name": "Ty Chandler",
@@ -4081,18 +4069,6 @@
       "team": "LV",
       "position": "RB",
       "bye": 13,
-      "ecr": null,
-      "identity_only": false,
-      "reason": null,
-      "match": "crosswalk"
-    },
-    {
-      "player_id": "00-0038465",
-      "sleeper_id": "11210",
-      "name": "Malik Heath",
-      "team": "WAS",
-      "position": "WR",
-      "bye": 7,
       "ecr": null,
       "identity_only": false,
       "reason": null,
@@ -5569,18 +5545,6 @@
       "team": "BAL",
       "position": null,
       "bye": 13,
-      "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
-      "match": "crosswalk"
-    },
-    {
-      "player_id": "00-0039466",
-      "sleeper_id": "12036",
-      "name": "Ian Wheeler",
-      "team": "LAC",
-      "position": null,
-      "bye": 7,
       "ecr": null,
       "identity_only": true,
       "reason": "no_projection",
