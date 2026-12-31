@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 17,
   "data_through": "2026-wk16",
-  "generated_at": "2026-12-31T13:16:57+00:00",
-  "batch_id": "2026-12-31T13:16:57+00:00|2026-wk16|w17",
+  "generated_at": "2026-12-31T22:44:20+00:00",
+  "batch_id": "2026-12-31T22:44:20+00:00|2026-wk16|w17",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -13,7 +13,7 @@
   },
   "crosswalk": {
     "matched_gsis": 139,
-    "matched_crosswalk": 547,
+    "matched_crosswalk": 546,
     "matched_name": 9,
     "unmatched": 1
   },
@@ -3349,18 +3349,6 @@
       "team": "CHI",
       "position": "WR",
       "bye": 10,
-      "ecr": null,
-      "identity_only": false,
-      "reason": null,
-      "match": "crosswalk"
-    },
-    {
-      "player_id": "00-0037382",
-      "sleeper_id": "8756",
-      "name": "Brandon Johnson",
-      "team": "PIT",
-      "position": "WR",
-      "bye": 9,
       "ecr": null,
       "identity_only": false,
       "reason": null,
@@ -9149,18 +9137,6 @@
       "identity_only": true,
       "reason": "no_projection",
       "match": null
-    },
-    {
-      "player_id": "00-0041216",
-      "sleeper_id": "13356",
-      "name": "Trebor Pe\u00f1a",
-      "team": "JAX",
-      "position": null,
-      "bye": 7,
-      "ecr": null,
-      "identity_only": true,
-      "reason": "no_projection",
-      "match": "crosswalk"
     },
     {
       "player_id": "00-0041217",
