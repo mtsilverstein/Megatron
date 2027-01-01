@@ -6,7 +6,7 @@
   "week": 17,
   "snapshot_at": "2026-12-31",
   "snapshot_precision": "date",
-  "retrieved_at": "2027-01-01T13:49:14.653998+00:00",
+  "retrieved_at": "2027-01-01T22:50:12.927851+00:00",
   "source": "FantasyPros via DynastyProcess/nflverse free weekly mirror",
   "source_url": "https://github.com/dynastyprocess/data/blob/master/files/fp_latest_weekly.csv",
   "period_attribution": "inferred_from_schedule_opponents",
