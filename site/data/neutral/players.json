@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 17,
   "data_through": "2026-wk16",
-  "generated_at": "2027-01-01T22:49:48+00:00",
-  "batch_id": "2027-01-01T22:49:48+00:00|2026-wk16|w17",
+  "generated_at": "2027-01-02T12:24:58+00:00",
+  "batch_id": "2027-01-02T12:24:58+00:00|2026-wk16|w17",
   "schema_version": 1,
   "kind": "neutral_players",
   "ecr_source": {
@@ -13,7 +13,7 @@
   },
   "crosswalk": {
     "matched_gsis": 138,
-    "matched_crosswalk": 545,
+    "matched_crosswalk": 546,
     "matched_name": 9,
     "unmatched": 1
   },
@@ -3148,6 +3148,18 @@
       "ecr": 134,
       "identity_only": false,
       "reason": null,
+      "match": "crosswalk"
+    },
+    {
+      "player_id": "00-0037267",
+      "sleeper_id": "8143",
+      "name": "Jerome Ford",
+      "team": "ARI",
+      "position": "RB",
+      "bye": 14,
+      "ecr": 328,
+      "identity_only": true,
+      "reason": "team_disagrees",
       "match": "crosswalk"
     },
     {
